@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>7 DIY Measurement Mistakes to Avoid | BuildMath</title>
   <meta name="description" content="Avoid costly renovation shortages caused by mixing decimal feet with inches, ignoring slab depth variance, skipping primer, or bad rounding.">
   <link rel="canonical" href="https://buildmath.site/guides/common-diy-measurement-mistakes/">
@@ -15,7 +16,8 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
   <meta property="og:site_name" content="BuildMath.site">
   <meta property="og:locale" content="en_US">
@@ -26,11 +28,13 @@
   <meta property="og:image" content="https://buildmath.site/assets/images/guide-diy-mistakes.webp">
   <meta property="og:image:width" content="720">
   <meta property="og:image:height" content="420">
+  <meta property="og:image:alt" content="Visual guide contrasting common measurement errors vs correct conversions for feet-inches, area conversion, rounding, and slab thickness">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="7 DIY Measurement Mistakes to Avoid | BuildMath">
   <meta name="twitter:description" content="Avoid costly renovation shortages caused by mixing decimal feet with inches, ignoring slab depth variance, skipping primer, or bad rounding.">
   <meta name="twitter:image" content="https://buildmath.site/assets/images/guide-diy-mistakes.webp">
+  <meta name="twitter:image:alt" content="Visual guide contrasting common measurement errors vs correct conversions for feet-inches, area conversion, rounding, and slab thickness">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
@@ -63,6 +67,45 @@
         "@id": "https://buildmath.site/#organization"
       },
       "image": "https://buildmath.site/assets/images/guide-diy-mistakes.webp"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://buildmath.site/#organization",
+      "name": "BuildMath.site",
+      "url": "https://buildmath.site",
+      "description": "Free international construction and DIY home improvement calculators and measurement guides.",
+      "publishingPrinciples": "https://buildmath.site/about/",
+      "sameAs": [
+        "https://github.com/abderrahmane-elfajri/buildmath"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@buildmath.site",
+        "contactType": "customer support",
+        "url": "https://buildmath.site/contact/"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://buildmath.site/assets/images/logo-mark.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://buildmath.site/#website",
+      "url": "https://buildmath.site",
+      "name": "BuildMath.site",
+      "description": "Free international home improvement calculators and DIY measurement tutorials.",
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://buildmath.site/calculators/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
     },
     {
       "@type": "WebPage",
@@ -205,7 +248,7 @@
     <div class="article-layout">
       <article class="prose">
         <figure style="margin: 0 0 1.5rem 0;">
-          <img src="../../assets/images/guide-diy-mistakes.webp" alt="Visual guide contrasting common measurement errors vs correct conversions for feet-inches, area conversion, rounding, and slab thickness" width="720" height="420" loading="lazy" style="border-radius: 0.75rem; border: 1px solid var(--color-border-subtle);">
+          <img src="../../assets/images/guide-diy-mistakes.webp" alt="Visual guide contrasting common measurement errors vs correct conversions for feet-inches, area conversion, rounding, and slab thickness" width="720" height="420" fetchpriority="high" decoding="async" style="border-radius: 0.75rem; border: 1px solid var(--color-border-subtle);">
         </figure>
         <nav class="toc-box" aria-label="On this page">
           <h2>In This Guide</h2>

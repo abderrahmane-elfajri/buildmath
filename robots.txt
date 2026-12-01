@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /components/
 Disallow: /scratch/
+Disallow: /data/
 
 Sitemap: https://buildmath.site/sitemap.xml

@@ -408,8 +408,14 @@ function buildHomepage() {
       </div>
       <a class="btn btn--ghost btn--sm" href="/guides/">All 16 Guides</a>
     </div>
-    <div class="grid grid-3">
+    <div class="grid grid-3" style="margin-bottom: 1.5rem;">
       ${featuredGuides.map(renderGuideCard).join("\n")}
+    </div>
+    <div class="sidebar-panel" style="margin-bottom: 0;">
+      <strong class="home-guides-index-title" style="display: block; margin-bottom: 0.6rem; font-size: var(--text-sm); color: var(--color-navy-950);">Browse All 16 Topic Guides</strong>
+      <div class="cat-chip-links" aria-label="All 16 educational guides">
+        ${guides.map((g) => `<a class="cat-chip" href="${g.url}">${escapeHtml(g.title)}</a>`).join("\n        ")}
+      </div>
     </div>
   </div>
 </section>
@@ -505,6 +511,23 @@ function buildDirectory() {
 </section>
 `;
 
+  const directorySchema = {
+    "@type": "CollectionPage",
+    "@id": "https://buildmath.site/calculators/#collection",
+    name: "Home Improvement Calculators Directory",
+    url: "https://buildmath.site/calculators/",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: calculators.length,
+      itemListElement: calculators.map((c, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: c.name,
+        url: `https://buildmath.site${c.url}`
+      }))
+    }
+  };
+
   writePage(
     "calculators/index.html",
     renderDocument({
@@ -513,6 +536,7 @@ function buildDirectory() {
         "Browse 12 free construction calculators for tile, paint, flooring, concrete, gravel, mulch, siding, insulation, and unit conversions.",
       canonicalPath: "/calculators/",
       scripts: ["/assets/js/directory.js"],
+      schemaGraph: [directorySchema],
       breadcrumbs: [
         { name: "Home", url: "/" },
         { name: "Calculators", url: "/calculators/" }
@@ -608,12 +632,42 @@ function buildCategories() {
 </section>
 `;
 
+    const categoryCollectionSchema = {
+      "@type": "CollectionPage",
+      "@id": `https://buildmath.site${cat.url}#collection`,
+      name: `${cat.name} Calculators`,
+      url: `https://buildmath.site${cat.url}`,
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: catCalcs.length + catGuides.length,
+        itemListElement: [
+          ...catCalcs.map((c, idx) => ({
+            "@type": "ListItem",
+            position: idx + 1,
+            name: c.name,
+            url: `https://buildmath.site${c.url}`
+          })),
+          ...catGuides.map((g, idx) => ({
+            "@type": "ListItem",
+            position: catCalcs.length + idx + 1,
+            name: g.title,
+            url: `https://buildmath.site${g.url}`
+          }))
+        ]
+      }
+    };
+
     writePage(
       `categories/${cat.slug}/index.html`,
       renderDocument({
         title: extra.seoTitle,
         description: extra.seoDesc,
         canonicalPath: cat.url,
+        ogImage: img.src,
+        ogImageWidth: 640,
+        ogImageHeight: 400,
+        ogImageAlt: img.alt,
+        schemaGraph: [categoryCollectionSchema],
         breadcrumbs: [
           { name: "Home", url: "/" },
           { name: "Calculators", url: "/calculators/" },

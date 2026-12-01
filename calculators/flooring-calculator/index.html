@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Flooring Calculator — Planks, Boxes &amp; Waste | BuildMath</title>
   <meta name="description" content="Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.">
   <link rel="canonical" href="https://buildmath.site/calculators/flooring-calculator/">
@@ -15,7 +16,8 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
   <meta property="og:site_name" content="BuildMath.site">
   <meta property="og:locale" content="en_US">
@@ -23,14 +25,16 @@
   <meta property="og:title" content="Flooring Calculator — Planks, Boxes &amp; Waste | BuildMath">
   <meta property="og:description" content="Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.">
   <meta property="og:url" content="https://buildmath.site/calculators/flooring-calculator/">
-  <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
-  <meta property="og:image:width" content="760">
-  <meta property="og:image:height" content="540">
+  <meta property="og:image" content="https://buildmath.site/assets/images/guide-flooring-stagger.webp">
+  <meta property="og:image:width" content="720">
+  <meta property="og:image:height" content="420">
+  <meta property="og:image:alt" content="Hardwood and luxury vinyl plank staggered end-joint installation diagram">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Flooring Calculator — Planks, Boxes &amp; Waste | BuildMath">
   <meta name="twitter:description" content="Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.">
-  <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta name="twitter:image" content="https://buildmath.site/assets/images/guide-flooring-stagger.webp">
+  <meta name="twitter:image:alt" content="Hardwood and luxury vinyl plank staggered end-joint installation diagram">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
@@ -49,14 +53,67 @@
       "description": "Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
+      "isAccessibleForFree": true,
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-01T08:00:00Z",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
+      "screenshot": "https://buildmath.site/assets/images/guide-flooring-stagger.webp",
+      "featureList": [
+        "Dual Imperial (ft/in) and Metric (m/cm) calculation engine",
+        "Dynamic blueprint schematic diagram preview",
+        "Waste, compaction, and box/bag yield breakdown",
+        "Multi-item saved Job Takeoff list with CSV export",
+        "Optional unit cost estimator in USD, EUR, GBP, CAD, and MAD"
+      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD"
       },
+      "creator": {
+        "@id": "https://buildmath.site/#organization"
+      },
       "publisher": {
         "@id": "https://buildmath.site/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://buildmath.site/#organization",
+      "name": "BuildMath.site",
+      "url": "https://buildmath.site",
+      "description": "Free international construction and DIY home improvement calculators and measurement guides.",
+      "publishingPrinciples": "https://buildmath.site/about/",
+      "sameAs": [
+        "https://github.com/abderrahmane-elfajri/buildmath"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@buildmath.site",
+        "contactType": "customer support",
+        "url": "https://buildmath.site/contact/"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://buildmath.site/assets/images/logo-mark.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://buildmath.site/#website",
+      "url": "https://buildmath.site",
+      "name": "BuildMath.site",
+      "description": "Free international home improvement calculators and DIY measurement tutorials.",
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://buildmath.site/calculators/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
     },
     {
@@ -399,6 +456,15 @@ Cartons Needed = ceil(Total Material Area / Coverage per Carton)</div>
               <p>Yes—order underlayment equal to 100% of net area plus roughly 5% for seam trims unless your planks have pre-attached acoustic backing.</p>
             </div>
           </details>
+        </div>
+
+        <div class="sidebar-panel scenario-box" style="margin-top: 1.5rem; margin-bottom: 1.5rem; background: var(--color-surface-muted);">
+          <strong class="scenario-box-title" style="display: block; margin-bottom: 0.55rem; font-size: var(--text-sm); color: var(--color-navy-950);">Popular Project Size Presets</strong>
+          <div class="cat-chip-links" aria-label="Popular project presets">
+            <a class="cat-chip" href="index.html?unit=imperial&room-length=12&room-width=10&box-coverage=20&waste-pct=10">12x10 ft Bedroom (10% Straight LVP)</a>
+            <a class="cat-chip" href="index.html?unit=imperial&room-length=20&room-width=15&box-coverage=24&waste-pct=12">20x15 ft Living Room (12% Alcove Cut)</a>
+            <a class="cat-chip" href="index.html?unit=imperial&room-length=30&room-width=20&box-coverage=22&waste-pct=15">30x20 ft Open Floor (15% Diagonal)</a>
+          </div>
         </div>
 
         <div class="callout callout--amber">

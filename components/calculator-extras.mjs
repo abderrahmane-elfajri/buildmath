@@ -3,6 +3,15 @@ export const calculatorExtras = {
     seoTitle: "Tile Calculator — Tiles, Boxes & Waste | BuildMath",
     seoDesc:
       "Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.",
+    ogImage: "/assets/images/guide-tile-patterns.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Grid, staggered running-bond, and diagonal herringbone ceramic tile waste diagram",
+    scenarios: [
+      { label: "8x5 ft Bathroom Floor (10% waste)", query: "unit=imperial&area-length=8&area-width=5&tile-length=12&tile-width=12&waste-pct=10" },
+      { label: "10x3 ft Kitchen Backsplash (12% waste)", query: "unit=imperial&area-length=10&area-width=3&tile-length=3&tile-width=6&waste-pct=12" },
+      { label: "15x12 ft Kitchen 12x24 Tile (15% waste)", query: "unit=imperial&area-length=15&area-width=12&tile-length=12&tile-width=24&waste-pct=15" }
+    ],
     chartTitle: "Common Tile Sizes & Typical Carton Coverage",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Nominal Tile Size</th><th>Metric Equivalent</th><th>Approx. Area / Tile</th><th>Suggested Waste %</th></tr></thead>
@@ -39,6 +48,15 @@ export const calculatorExtras = {
     seoTitle: "Paint Calculator — Gallons, Liters & Coats | BuildMath",
     seoDesc:
       "Calculate gallons and liters of interior or exterior paint for walls and ceilings with custom coats, spread rates, and opening deductions.",
+    ogImage: "/assets/images/guide-door-window-deduct.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Wall elevation showing standard door and window paint coverage deductions",
+    scenarios: [
+      { label: "12x10 ft Bedroom (2 Coats, Walls Only)", query: "unit=imperial&room-length=12&room-width=10&wall-height=8&coats=2&doors=1&windows=1&include-ceiling=0" },
+      { label: "18x14 ft Living Room (Walls + Ceiling)", query: "unit=imperial&room-length=18&room-width=14&wall-height=9&coats=2&doors=2&windows=2&include-ceiling=1" },
+      { label: "24x20 ft Open Space (9 ft Ceilings)", query: "unit=imperial&room-length=24&room-width=20&wall-height=9&coats=2&doors=2&windows=3&include-ceiling=0" }
+    ],
     chartTitle: "Typical Paint Spread Rates by Surface Texture",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Wall / Substrate Type</th><th>Imperial Spread Rate</th><th>Metric Spread Rate</th><th>Primer Guidance</th></tr></thead>
@@ -74,6 +92,15 @@ export const calculatorExtras = {
     seoTitle: "Flooring Calculator — Planks, Boxes & Waste | BuildMath",
     seoDesc:
       "Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.",
+    ogImage: "/assets/images/guide-flooring-stagger.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Hardwood and luxury vinyl plank staggered end-joint installation diagram",
+    scenarios: [
+      { label: "12x10 ft Bedroom (10% Straight LVP)", query: "unit=imperial&room-length=12&room-width=10&box-coverage=20&waste-pct=10" },
+      { label: "20x15 ft Living Room (12% Alcove Cut)", query: "unit=imperial&room-length=20&room-width=15&box-coverage=24&waste-pct=12" },
+      { label: "30x20 ft Open Floor (15% Diagonal)", query: "unit=imperial&room-length=30&room-width=20&box-coverage=22&waste-pct=15" }
+    ],
     chartTitle: "Recommended Flooring Waste by Installation Layout",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Layout / Room Shape</th><th>Waste Margin</th><th>Typical Causes of Scrap</th></tr></thead>
@@ -109,6 +136,15 @@ export const calculatorExtras = {
     seoTitle: "Concrete Calculator — Yards, m³ & Bags | BuildMath",
     seoDesc:
       "Estimate cubic yards, cubic meters, and pre-mixed concrete bag counts (40, 50, 60, 80 lb or 20, 25 kg) for slabs, footings, and columns.",
+    ogImage: "/assets/images/guide-concrete-bags.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Pre-mixed 80 lb, 60 lb, 50 lb, and 40 lb concrete bag yield chart per cubic yard",
+    scenarios: [
+      { label: "10x10 ft Shed Slab (4 in, 80 lb Bags)", query: "unit=imperial&shape=slab&quantity=1&length=10&width=10&thickness=4&bag-size=80lb" },
+      { label: "12x12 ft Patio Pad (4 in, 60 lb Bags)", query: "unit=imperial&shape=slab&quantity=1&length=12&width=12&thickness=4&bag-size=60lb" },
+      { label: "20x20 ft Garage Slab (6 in Thick)", query: "unit=imperial&shape=slab&quantity=1&length=20&width=20&thickness=6&bag-size=80lb" }
+    ],
     chartTitle: "Pre-Mixed Concrete Bag Yields & Yard Equivalents",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Bag Weight</th><th>Yield per Bag</th><th>Bags per 1 yd³</th><th>Bags per 1 m³</th></tr></thead>
@@ -145,6 +181,15 @@ export const calculatorExtras = {
     seoTitle: "Wallpaper Calculator — Rolls & Repeat Math | BuildMath",
     seoDesc:
       "Calculate exact wallpaper rolls, vertical strips, and drop-match allowances by total wall width, ceiling height, and pattern repeat.",
+    ogImage: "/assets/images/guide-wallpaper-repeat.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Wallpaper vertical drop strips showing pattern repeat and trim allowance math",
+    scenarios: [
+      { label: "12x8 ft Accent Wall (0 in Repeat)", query: "unit=imperial&wall-width=12&wall-height=8&deduct-width=0&pattern-repeat=0" },
+      { label: "44x8 ft Full Bedroom (18 in Match)", query: "unit=imperial&wall-width=44&wall-height=8&deduct-width=3&pattern-repeat=18" },
+      { label: "16x9 ft Dining Wall (24 in Repeat)", query: "unit=imperial&wall-width=16&wall-height=9&deduct-width=0&pattern-repeat=24" }
+    ],
     chartTitle: "Standard Wallpaper Bolt Dimensions & Pattern Match Losses",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Roll Format</th><th>Typical Width</th><th>Roll Length</th><th>Drop Strategy</th></tr></thead>
@@ -180,6 +225,15 @@ export const calculatorExtras = {
     seoTitle: "Gravel Calculator — Volume, Tons & Tonnes | BuildMath",
     seoDesc:
       "Calculate crushed stone, pea gravel, and driveway subbase volume in cubic yards, cubic meters, short tons, and metric tonnes with ease.",
+    ogImage: "/assets/images/guide-gravel-compaction.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Loose aggregate vs vibratory plate compacted driveway and patio gravel depth diagram",
+    scenarios: [
+      { label: "20x3 ft Garden Path (3 in, 10% Margin)", query: "unit=imperial&length=20&width=3&depth=3&compaction-pct=10" },
+      { label: "12x12 ft Patio Base (4 in, 15% Compact)", query: "unit=imperial&length=12&width=12&depth=4&compaction-pct=15" },
+      { label: "40x12 ft Driveway Pad (6 in, 15% Compact)", query: "unit=imperial&length=40&width=12&depth=6&compaction-pct=15" }
+    ],
     chartTitle: "Recommended Crushed Stone Depths & Bulk Weights",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Project Application</th><th>Recommended Depth</th><th>Compaction Margin</th><th>Typical Density</th></tr></thead>
@@ -215,6 +269,15 @@ export const calculatorExtras = {
     seoTitle: "Mulch Calculator — Cubic Yards, m³ & Bags | BuildMath",
     seoDesc:
       "Estimate cubic yards, cubic meters, and 2 cu ft / 50 L bags of mulch needed for landscaping and garden beds by length, width, and depth.",
+    ogImage: "/assets/images/guide-mulch-depth.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Landscape mulch bed depth comparison at 2 inches vs 3 inches and bulk bag math",
+    scenarios: [
+      { label: "20x4 ft Front Border Bed (3 in Deep)", query: "unit=imperial&length=20&width=4&depth=3" },
+      { label: "30x6 ft Seasonal Refresh (2 in Deep)", query: "unit=imperial&length=30&width=6&depth=2" },
+      { label: "24x12 ft Bulk Mulch Zone (3 in Deep)", query: "unit=imperial&length=24&width=12&depth=3" }
+    ],
     chartTitle: "Mulch Coverage per Cubic Yard & Bag Breakdown",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Layer Depth</th><th>Coverage / 1 yd³</th><th>Coverage / 1 m³</th><th>2 cu ft Bags / 1 yd³</th></tr></thead>
@@ -250,6 +313,15 @@ export const calculatorExtras = {
     seoTitle: "Room Area Calculator — L-Shape & Zones | BuildMath",
     seoDesc:
       "Calculate total net square footage and square meters for rectangular, L-shaped, alcove, and multi-zone rooms with island deductions.",
+    ogImage: "/assets/images/guide-room-measure.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "L-shaped room split into Zone 1 and Zone 2 rectangles with island area deduction",
+    scenarios: [
+      { label: "Standard Floor Plan (0 Deduction)", query: "unit=imperial&deduct-area=0" },
+      { label: "Kitchen with 6x3 ft Island Deducted", query: "unit=imperial&deduct-area=18" },
+      { label: "Room with 8x4 ft Built-In Deducted", query: "unit=imperial&deduct-area=32" }
+    ],
     chartTitle: "Common Residential Room Footprints & Metric Equivalents",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Typical Space</th><th>Common Dimensions</th><th>Imperial Area</th><th>Metric Area</th></tr></thead>
@@ -285,6 +357,15 @@ export const calculatorExtras = {
     seoTitle: "Sq Ft to Sq Meters Converter (ft² ↔ m²) | BuildMath",
     seoDesc:
       "Convert accurately between square feet (sq ft) and square meters (m²), square yards, square inches, and acres with reference tables.",
+    ogImage: "/assets/images/guide-unit-conversions.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Square feet to square meters and linear feet area scaling conversion diagram",
+    scenarios: [
+      { label: "Convert 100 sq ft (Small Bedroom)", query: "unit=imperial&area-value=100" },
+      { label: "Convert 250 sq ft (Primary Suite)", query: "unit=imperial&area-value=250" },
+      { label: "Convert 1,000 sq ft (Whole Floor)", query: "unit=imperial&area-value=1000" }
+    ],
     chartTitle: "Quick Field Conversion Chart (sq ft ↔ m²)",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Square Feet (sq ft)</th><th>Square Meters (m²)</th><th>Square Yards (sq yd)</th></tr></thead>
@@ -322,6 +403,15 @@ export const calculatorExtras = {
     seoTitle: "Cubic Yard Calculator — yd³, m³ & Liters | BuildMath",
     seoDesc:
       "Calculate bulk volume in cubic yards, cubic feet, cubic meters, and liters for topsoil, sand, concrete, mulch, and trench excavations.",
+    ogImage: "/assets/images/guide-bulk-vs-bags.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Cubic yard bulk truckload vs retail bag yield and cost comparison diagram",
+    scenarios: [
+      { label: "100 sq ft Soil Topdress (4 in Deep)", query: "unit=imperial&shape=rect&quantity=1&length=10&width=10&depth=4&depth-unit=in" },
+      { label: "24x2 ft Utility Trench (12 in Deep)", query: "unit=imperial&shape=rect&quantity=1&length=24&width=2&depth=12&depth-unit=in" },
+      { label: "6 Post Footings (12 in Wide x 3 ft)", query: "unit=imperial&shape=cylinder&quantity=6&diameter=1&depth=3&depth-unit=ft" }
+    ],
     chartTitle: "Cubic Yard & Cubic Meter Volume Reference",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Area Size</th><th>At 3 in (7.5 cm)</th><th>At 4 in (10 cm)</th><th>At 6 in (15 cm)</th></tr></thead>
@@ -356,6 +446,15 @@ export const calculatorExtras = {
     seoTitle: "Siding Calculator — Wall Area & Squares | BuildMath",
     seoDesc:
       "Calculate exterior siding squares (100 sq ft), square meters, and cartons with triangular gable peaks, doors, windows, and waste margin.",
+    ogImage: "/assets/images/guide-gable-wall.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "Exterior facade rectangular wall and triangular roof gable area calculation diagram",
+    scenarios: [
+      { label: "40x9 ft Single Side Wall (0 Gables)", query: "unit=imperial&wall-width=40&wall-height=9&gable-count=0" },
+      { label: "140x9 ft Ranch + 2 Roof Gables", query: "unit=imperial&wall-width=140&wall-height=9&gable-count=2&gable-width=28&gable-height=7" },
+      { label: "180x18 ft Two-Story + 2 Gables", query: "unit=imperial&wall-width=180&wall-height=18&gable-count=2&gable-width=32&gable-height=8" }
+    ],
     chartTitle: "Siding Coverage Units & Cut-Waste Benchmarks",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Facade Style</th><th>Suggested Waste %</th><th>Unit Reference</th></tr></thead>
@@ -390,6 +489,15 @@ export const calculatorExtras = {
     seoTitle: "Insulation Calculator — Batts, Rolls & Bays | BuildMath",
     seoDesc:
       "Calculate fiberglass or mineral wool batt packs, attic rolls, and stud bays for 16 in / 24 in OC (400 / 600 mm) framing with cut margins.",
+    ogImage: "/assets/images/guide-insulation-spacing.webp",
+    ogWidth: 720,
+    ogHeight: 420,
+    ogImageAlt: "16 inch and 24 inch on-center stud framing batt width comparison diagram",
+    scenarios: [
+      { label: "40x8 ft 2x4 Wall (16 in OC Studs)", query: "unit=imperial&area-length=40&area-width=8&stud-spacing=16in&pack-coverage=40&deduct-pct=12" },
+      { label: "60x9 ft Exterior Wall (24 in OC Framing)", query: "unit=imperial&area-length=60&area-width=9&stud-spacing=24in&pack-coverage=60&deduct-pct=12" },
+      { label: "30x20 ft Open Attic (0% Deduct)", query: "unit=imperial&area-length=30&area-width=20&stud-spacing=24in&pack-coverage=48&deduct-pct=0" }
+    ],
     chartTitle: "Framing Spacing & Typical Insulation Pack Coverage",
     chartHtml: `<div class="table-wrap"><table>
       <thead><tr><th>Framing Spacing</th><th>Metric OC</th><th>Standard Batt Width</th><th>Typical Pack Coverage</th></tr></thead>

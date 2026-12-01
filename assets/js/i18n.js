@@ -436,7 +436,9 @@
           "Apply to Tile": "Appliquer au Carrelage",
           "Apply to Flooring": "Appliquer au Sol / Parquet",
           "Apply to Insulation": "Appliquer à l'Isolation",
-          "Export CSV": "Exporter CSV"
+          "Export CSV": "Exporter CSV",
+          "Browse All 16 Topic Guides": "Parcourir les 16 guides pratiques",
+          "Popular Project Size Presets": "Formats de projets courants"
     },
     es: {
           "Skip to main content": "Ir al contenido principal",
@@ -866,7 +868,9 @@
           "Apply to Tile": "Aplicar a Cerámica",
           "Apply to Flooring": "Aplicar a Pisos",
           "Apply to Insulation": "Aplicar a Aislamiento",
-          "Export CSV": "Exportar CSV"
+          "Export CSV": "Exportar CSV",
+          "Browse All 16 Topic Guides": "Explorar las 16 guías prácticas",
+          "Popular Project Size Presets": "Tamaños de proyecto populares"
     },
     ar: {
           "Skip to main content": "تخطَّ إلى المحتوى الرئيسي",
@@ -1296,7 +1300,9 @@
           "Apply to Tile": "تطبيق على البلاط",
           "Apply to Flooring": "تطبيق على الأرضيات",
           "Apply to Insulation": "تطبيق على العزل",
-          "Export CSV": "تصدير CSV"
+          "Export CSV": "تصدير CSV",
+          "Browse All 16 Topic Guides": "تصفح جميع الأدلة العملية (16)",
+          "Popular Project Size Presets": "أحجام مشاريع شائعة"
     }
   };
 
@@ -1792,6 +1798,8 @@
       "main .toc-box h2",
       "main .sidebar-panel h2",
       "main .sidebar-panel h3",
+      "main .home-guides-index-title",
+      "main .scenario-box-title",
       "main .prose h2",
       "main .prose h3",
       "#mn-consent-banner h2",

@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Mulch Calculator — Cubic Yards, m³ &amp; Bags | BuildMath</title>
   <meta name="description" content="Estimate cubic yards, cubic meters, and 2 cu ft / 50 L bags of mulch needed for landscaping and garden beds by length, width, and depth.">
   <link rel="canonical" href="https://buildmath.site/calculators/mulch-calculator/">
@@ -15,7 +16,8 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
   <meta property="og:site_name" content="BuildMath.site">
   <meta property="og:locale" content="en_US">
@@ -23,14 +25,16 @@
   <meta property="og:title" content="Mulch Calculator — Cubic Yards, m³ &amp; Bags | BuildMath">
   <meta property="og:description" content="Estimate cubic yards, cubic meters, and 2 cu ft / 50 L bags of mulch needed for landscaping and garden beds by length, width, and depth.">
   <meta property="og:url" content="https://buildmath.site/calculators/mulch-calculator/">
-  <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
-  <meta property="og:image:width" content="760">
-  <meta property="og:image:height" content="540">
+  <meta property="og:image" content="https://buildmath.site/assets/images/guide-mulch-depth.webp">
+  <meta property="og:image:width" content="720">
+  <meta property="og:image:height" content="420">
+  <meta property="og:image:alt" content="Landscape mulch bed depth comparison at 2 inches vs 3 inches and bulk bag math">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Mulch Calculator — Cubic Yards, m³ &amp; Bags | BuildMath">
   <meta name="twitter:description" content="Estimate cubic yards, cubic meters, and 2 cu ft / 50 L bags of mulch needed for landscaping and garden beds by length, width, and depth.">
-  <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta name="twitter:image" content="https://buildmath.site/assets/images/guide-mulch-depth.webp">
+  <meta name="twitter:image:alt" content="Landscape mulch bed depth comparison at 2 inches vs 3 inches and bulk bag math">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
@@ -49,14 +53,67 @@
       "description": "Estimate cubic yards, cubic meters, and 2 cu ft / 50 L bags of mulch needed for landscaping and garden beds by length, width, and depth.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
+      "isAccessibleForFree": true,
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-01T08:00:00Z",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
+      "screenshot": "https://buildmath.site/assets/images/guide-mulch-depth.webp",
+      "featureList": [
+        "Dual Imperial (ft/in) and Metric (m/cm) calculation engine",
+        "Dynamic blueprint schematic diagram preview",
+        "Waste, compaction, and box/bag yield breakdown",
+        "Multi-item saved Job Takeoff list with CSV export",
+        "Optional unit cost estimator in USD, EUR, GBP, CAD, and MAD"
+      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD"
       },
+      "creator": {
+        "@id": "https://buildmath.site/#organization"
+      },
       "publisher": {
         "@id": "https://buildmath.site/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://buildmath.site/#organization",
+      "name": "BuildMath.site",
+      "url": "https://buildmath.site",
+      "description": "Free international construction and DIY home improvement calculators and measurement guides.",
+      "publishingPrinciples": "https://buildmath.site/about/",
+      "sameAs": [
+        "https://github.com/abderrahmane-elfajri/buildmath"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@buildmath.site",
+        "contactType": "customer support",
+        "url": "https://buildmath.site/contact/"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://buildmath.site/assets/images/logo-mark.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://buildmath.site/#website",
+      "url": "https://buildmath.site",
+      "name": "BuildMath.site",
+      "description": "Free international home improvement calculators and DIY measurement tutorials.",
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://buildmath.site/calculators/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
     },
     {
@@ -401,6 +458,15 @@ Cubic Meters = Cubic Yards &times; 0.764555</div>
               <p>Above roughly 2 to 2.5 cubic yards (27–34 bags), dump delivery from a local landscape yard is typically much faster and lower cost per yard.</p>
             </div>
           </details>
+        </div>
+
+        <div class="sidebar-panel scenario-box" style="margin-top: 1.5rem; margin-bottom: 1.5rem; background: var(--color-surface-muted);">
+          <strong class="scenario-box-title" style="display: block; margin-bottom: 0.55rem; font-size: var(--text-sm); color: var(--color-navy-950);">Popular Project Size Presets</strong>
+          <div class="cat-chip-links" aria-label="Popular project presets">
+            <a class="cat-chip" href="index.html?unit=imperial&length=20&width=4&depth=3">20x4 ft Front Border Bed (3 in Deep)</a>
+            <a class="cat-chip" href="index.html?unit=imperial&length=30&width=6&depth=2">30x6 ft Seasonal Refresh (2 in Deep)</a>
+            <a class="cat-chip" href="index.html?unit=imperial&length=24&width=12&depth=3">24x12 ft Bulk Mulch Zone (3 in Deep)</a>
+          </div>
         </div>
 
         <div class="callout callout--amber">

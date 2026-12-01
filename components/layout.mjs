@@ -57,6 +57,15 @@ export const ORG_SCHEMA = {
   "@id": `${SITE_URL}/#organization`,
   name: "BuildMath.site",
   url: SITE_URL,
+  description: "Free international construction and DIY home improvement calculators and measurement guides.",
+  publishingPrinciples: `${SITE_URL}/about/`,
+  sameAs: ["https://github.com/abderrahmane-elfajri/buildmath"],
+  contactPoint: {
+    "@type": "ContactPoint",
+    email: "hello@buildmath.site",
+    contactType: "customer support",
+    url: `${SITE_URL}/contact/`
+  },
   logo: {
     "@type": "ImageObject",
     url: `${SITE_URL}/assets/images/logo-mark.webp`
@@ -88,6 +97,7 @@ export function renderDocument({
   ogImage = "/assets/images/hero-blueprint.webp",
   ogImageWidth = 760,
   ogImageHeight = 540,
+  ogImageAlt = "BuildMath architectural material takeoff and measurement diagram",
   noindex = false,
   stylesheets = [],
   scripts = [],
@@ -98,6 +108,12 @@ export function renderDocument({
 }) {
   const canonicalUrl = `${SITE_URL}${canonicalPath}`;
   const fullGraph = [...schemaGraph];
+  if (!noindex && !fullGraph.some((node) => node && node["@type"] === "Organization")) {
+    fullGraph.push(ORG_SCHEMA);
+  }
+  if (!noindex && !fullGraph.some((node) => node && node["@type"] === "WebSite")) {
+    fullGraph.push(WEBSITE_SCHEMA);
+  }
   if (!fullGraph.some((node) => node && node["@type"] === "WebPage")) {
     fullGraph.push({
       "@type": "WebPage",
@@ -156,6 +172,7 @@ export function renderDocument({
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 ${baseTag404}  <meta name="theme-color" content="#09182b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
 ${robotsMeta}  <link rel="canonical" href="${canonicalUrl}">
@@ -167,7 +184,8 @@ ${robotsMeta}  <link rel="canonical" href="${canonicalUrl}">
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
   <meta property="og:site_name" content="BuildMath.site">
   <meta property="og:locale" content="en_US">
@@ -178,11 +196,13 @@ ${robotsMeta}  <link rel="canonical" href="${canonicalUrl}">
   <meta property="og:image" content="${SITE_URL}${ogImage}">
   <meta property="og:image:width" content="${ogImageWidth}">
   <meta property="og:image:height" content="${ogImageHeight}">
+  <meta property="og:image:alt" content="${escapeHtml(ogImageAlt)}">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(title)}">
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <meta name="twitter:image" content="${SITE_URL}${ogImage}">
+  <meta name="twitter:image:alt" content="${escapeHtml(ogImageAlt)}">
 
   <link rel="stylesheet" href="/assets/css/tokens.css">
   <link rel="stylesheet" href="/assets/css/base.css">

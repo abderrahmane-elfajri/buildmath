@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Paint, Wallpaper &amp; Siding Calculators | BuildMath</title>
   <meta name="description" content="Estimate interior wall paint gallons, patterned wallpaper rolls, exterior siding squares, and insulation batts with opening deductions.">
   <link rel="canonical" href="https://buildmath.site/categories/paint-and-walls/">
@@ -15,7 +16,8 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
   <meta property="og:site_name" content="BuildMath.site">
   <meta property="og:locale" content="en_US">
@@ -23,14 +25,16 @@
   <meta property="og:title" content="Paint, Wallpaper &amp; Siding Calculators | BuildMath">
   <meta property="og:description" content="Estimate interior wall paint gallons, patterned wallpaper rolls, exterior siding squares, and insulation batts with opening deductions.">
   <meta property="og:url" content="https://buildmath.site/categories/paint-and-walls/">
-  <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
-  <meta property="og:image:width" content="760">
-  <meta property="og:image:height" content="540">
+  <meta property="og:image" content="https://buildmath.site/assets/images/cat-paint.webp">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="400">
+  <meta property="og:image:alt" content="Wall elevation diagram showing door and window cutouts subtracted from gross wall area">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Paint, Wallpaper &amp; Siding Calculators | BuildMath">
   <meta name="twitter:description" content="Estimate interior wall paint gallons, patterned wallpaper rolls, exterior siding squares, and insulation batts with opening deductions.">
-  <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta name="twitter:image" content="https://buildmath.site/assets/images/cat-paint.webp">
+  <meta name="twitter:image:alt" content="Wall elevation diagram showing door and window cutouts subtracted from gross wall area">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
@@ -41,6 +45,111 @@
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://buildmath.site/categories/paint-and-walls/#collection",
+      "name": "Paint & Walls Calculators",
+      "url": "https://buildmath.site/categories/paint-and-walls/",
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 9,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Paint Calculator",
+            "url": "https://buildmath.site/calculators/paint-calculator/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Wallpaper Calculator",
+            "url": "https://buildmath.site/calculators/wallpaper-calculator/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Siding Calculator",
+            "url": "https://buildmath.site/calculators/siding-calculator/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Insulation Calculator",
+            "url": "https://buildmath.site/calculators/insulation-calculator/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "How Much Paint Do I Need? Coverage Math, Coats, and Surface Porosity",
+            "url": "https://buildmath.site/guides/how-much-paint-do-i-need/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Wallpaper Pattern Repeat Explained: Straight Match vs. Drop Match Math",
+            "url": "https://buildmath.site/guides/wallpaper-pattern-repeat-explained/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Estimating Exterior Siding Including Gable Triangles and Window Openings",
+            "url": "https://buildmath.site/guides/estimating-siding-with-gable-walls/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Home Insulation Coverage, Framing Spacing, and R-Value Basics",
+            "url": "https://buildmath.site/guides/home-insulation-coverage-and-r-value-basics/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "When and How to Deduct Doors and Windows in Wall Material Estimates",
+            "url": "https://buildmath.site/guides/how-to-deduct-doors-and-windows-accurately/"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://buildmath.site/#organization",
+      "name": "BuildMath.site",
+      "url": "https://buildmath.site",
+      "description": "Free international construction and DIY home improvement calculators and measurement guides.",
+      "publishingPrinciples": "https://buildmath.site/about/",
+      "sameAs": [
+        "https://github.com/abderrahmane-elfajri/buildmath"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@buildmath.site",
+        "contactType": "customer support",
+        "url": "https://buildmath.site/contact/"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://buildmath.site/assets/images/logo-mark.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://buildmath.site/#website",
+      "url": "https://buildmath.site",
+      "name": "BuildMath.site",
+      "description": "Free international home improvement calculators and DIY measurement tutorials.",
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://buildmath.site/calculators/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
     {
       "@type": "WebPage",
       "@id": "https://buildmath.site/categories/paint-and-walls/#webpage",

@@ -69,6 +69,23 @@ function buildGuidesHub() {
 </section>
 `;
 
+  const collectionSchema = {
+    "@type": "CollectionPage",
+    "@id": "https://buildmath.site/guides/#collection",
+    name: "DIY Guides & Measurement Tutorials",
+    url: "https://buildmath.site/guides/",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: guides.length,
+      itemListElement: guides.map((g, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: g.title,
+        url: `https://buildmath.site${g.url}`
+      }))
+    }
+  };
+
   writePage(
     "guides/index.html",
     renderDocument({
@@ -77,6 +94,7 @@ function buildGuidesHub() {
         "16 construction and DIY measurement tutorials covering tile waste factors, paint coverage, concrete bags, gravel compaction, and unit conversions.",
       canonicalPath: "/guides/",
       scripts: ["/assets/js/directory.js"],
+      schemaGraph: [collectionSchema],
       breadcrumbs: [
         { name: "Home", url: "/" },
         { name: "Guides", url: "/guides/" }
@@ -123,7 +141,7 @@ function buildIndividualGuides() {
 
     const imageBlock = detail.image
       ? `<figure style="margin: 0 0 1.5rem 0;">
-          <img src="${detail.image.src}" alt="${escapeHtml(detail.image.alt)}" width="${detail.image.width}" height="${detail.image.height}" loading="lazy" style="border-radius: 0.75rem; border: 1px solid var(--color-border-subtle);">
+          <img src="${detail.image.src}" alt="${escapeHtml(detail.image.alt)}" width="${detail.image.width}" height="${detail.image.height}" fetchpriority="high" decoding="async" style="border-radius: 0.75rem; border: 1px solid var(--color-border-subtle);">
         </figure>`
       : "";
 
@@ -264,6 +282,7 @@ function buildIndividualGuides() {
         ogImage: detail.image ? detail.image.src : "/assets/images/hero-blueprint.webp",
         ogImageWidth: imgW,
         ogImageHeight: imgH,
+        ogImageAlt: detail.image ? detail.image.alt : guide.title,
         schemaGraph: [articleSchema],
         faqItems: detail.faqs || [],
         breadcrumbs: [

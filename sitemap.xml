@@ -1,106 +1,175 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://buildmath.site/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/hero-blueprint.webp</image:loc>
+      <image:title>BuildMath Architectural Material Takeoff Blueprint</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/hero-blueprint.webp</image:loc>
+      <image:title>BuildMath 12 Construction Calculators</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/categories/flooring-and-surfaces/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/cat-flooring.webp</image:loc>
+      <image:title>Flooring and Tile Layout Diagram</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/categories/paint-and-walls/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/cat-paint.webp</image:loc>
+      <image:title>Wall Elevation and Openings Diagram</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/categories/concrete-and-outdoor/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/cat-concrete.webp</image:loc>
+      <image:title>Concrete Slab and Gravel Subbase Diagram</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/tile-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-tile-patterns.webp</image:loc>
+      <image:title>Tile Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/paint-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-door-window-deduct.webp</image:loc>
+      <image:title>Paint Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/flooring-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-flooring-stagger.webp</image:loc>
+      <image:title>Flooring Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/concrete-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-concrete-bags.webp</image:loc>
+      <image:title>Concrete Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/wallpaper-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-wallpaper-repeat.webp</image:loc>
+      <image:title>Wallpaper Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/gravel-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-gravel-compaction.webp</image:loc>
+      <image:title>Gravel Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/mulch-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-mulch-depth.webp</image:loc>
+      <image:title>Mulch Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/room-area-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-room-measure.webp</image:loc>
+      <image:title>Room Area Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/square-feet-to-square-meters/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-unit-conversions.webp</image:loc>
+      <image:title>Square Feet to Square Meters Converter</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/cubic-yard-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-bulk-vs-bags.webp</image:loc>
+      <image:title>Cubic Yard Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/siding-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-gable-wall.webp</image:loc>
+      <image:title>Siding Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/calculators/insulation-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-insulation-spacing.webp</image:loc>
+      <image:title>Insulation Calculator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/</loc>
@@ -113,96 +182,160 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-room-measure.webp</image:loc>
+      <image:title>How to Measure a Room Accurately for Flooring, Tile, and Paint</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/understanding-tile-waste-factors/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-tile-patterns.webp</image:loc>
+      <image:title>Understanding Tile Waste Factors by Layout Pattern</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/how-much-paint-do-i-need/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/cat-paint.webp</image:loc>
+      <image:title>How Much Paint Do I Need? Coverage Math, Coats, and Surface Porosity</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/calculating-concrete-bags-for-a-slab/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-concrete-bags.webp</image:loc>
+      <image:title>Calculating Concrete Bags for a Slab: Volume, Yield, and Mixing Margins</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/wallpaper-pattern-repeat-explained/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-wallpaper-repeat.webp</image:loc>
+      <image:title>Wallpaper Pattern Repeat Explained: Straight Match vs. Drop Match Math</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/gravel-depth-and-compaction-guide/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-gravel-compaction.webp</image:loc>
+      <image:title>Gravel Depth, Compaction Ratios, and Tonnage Estimates for Driveways</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/how-deep-should-mulch-be/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-mulch-depth.webp</image:loc>
+      <image:title>How Deep Should Mulch Be? Seasonal Coverage and Bag vs. Bulk Math</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/flooring-expansion-gaps-and-waste/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-flooring-stagger.webp</image:loc>
+      <image:title>Flooring Expansion Gaps, Direction, and Waste Allowance Explained</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/estimating-siding-with-gable-walls/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-gable-wall.webp</image:loc>
+      <image:title>Estimating Exterior Siding Including Gable Triangles and Window Openings</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/home-insulation-coverage-and-r-value-basics/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-insulation-spacing.webp</image:loc>
+      <image:title>Home Insulation Coverage, Framing Spacing, and R-Value Basics</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/imperial-vs-metric-home-improvement-conversions/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-unit-conversions.webp</image:loc>
+      <image:title>Imperial vs. Metric Home Improvement Conversions: A Practical Field Reference</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/how-to-deduct-doors-and-windows-accurately/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-door-window-deduct.webp</image:loc>
+      <image:title>When and How to Deduct Doors and Windows in Wall Material Estimates</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/bulk-materials-vs-bagged-materials/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-bulk-vs-bags.webp</image:loc>
+      <image:title>Bulk Delivery vs. Bagged Materials: Cost and Volume Comparison</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/preparing-accurate-material-takeoffs-for-contractors/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/hero-blueprint.webp</image:loc>
+      <image:title>Preparing Clean Material Takeoffs for Multi-Room Renovations</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/common-diy-measurement-mistakes/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-diy-mistakes.webp</image:loc>
+      <image:title>7 Common DIY Measurement Mistakes That Cause Material Shortages</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/guides/subbase-and-drainage-calculations-for-patios/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://buildmath.site/assets/images/guide-patio-subbase.webp</image:loc>
+      <image:title>Subbase and Drainage Layer Calculations for Patios and Pavers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://buildmath.site/about/</loc>

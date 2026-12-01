@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Siding Calculator — Wall Area &amp; Squares | BuildMath</title>
   <meta name="description" content="Calculate exterior siding squares (100 sq ft), square meters, and cartons with triangular gable peaks, doors, windows, and waste margin.">
   <link rel="canonical" href="https://buildmath.site/calculators/siding-calculator/">
@@ -15,7 +16,8 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
   <meta property="og:site_name" content="BuildMath.site">
   <meta property="og:locale" content="en_US">
@@ -23,14 +25,16 @@
   <meta property="og:title" content="Siding Calculator — Wall Area &amp; Squares | BuildMath">
   <meta property="og:description" content="Calculate exterior siding squares (100 sq ft), square meters, and cartons with triangular gable peaks, doors, windows, and waste margin.">
   <meta property="og:url" content="https://buildmath.site/calculators/siding-calculator/">
-  <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
-  <meta property="og:image:width" content="760">
-  <meta property="og:image:height" content="540">
+  <meta property="og:image" content="https://buildmath.site/assets/images/guide-gable-wall.webp">
+  <meta property="og:image:width" content="720">
+  <meta property="og:image:height" content="420">
+  <meta property="og:image:alt" content="Exterior facade rectangular wall and triangular roof gable area calculation diagram">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Siding Calculator — Wall Area &amp; Squares | BuildMath">
   <meta name="twitter:description" content="Calculate exterior siding squares (100 sq ft), square meters, and cartons with triangular gable peaks, doors, windows, and waste margin.">
-  <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta name="twitter:image" content="https://buildmath.site/assets/images/guide-gable-wall.webp">
+  <meta name="twitter:image:alt" content="Exterior facade rectangular wall and triangular roof gable area calculation diagram">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
@@ -49,14 +53,67 @@
       "description": "Calculate exterior siding squares (100 sq ft), square meters, and cartons with triangular gable peaks, doors, windows, and waste margin.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
+      "isAccessibleForFree": true,
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-01T08:00:00Z",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
+      "screenshot": "https://buildmath.site/assets/images/guide-gable-wall.webp",
+      "featureList": [
+        "Dual Imperial (ft/in) and Metric (m/cm) calculation engine",
+        "Dynamic blueprint schematic diagram preview",
+        "Waste, compaction, and box/bag yield breakdown",
+        "Multi-item saved Job Takeoff list with CSV export",
+        "Optional unit cost estimator in USD, EUR, GBP, CAD, and MAD"
+      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD"
       },
+      "creator": {
+        "@id": "https://buildmath.site/#organization"
+      },
       "publisher": {
         "@id": "https://buildmath.site/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://buildmath.site/#organization",
+      "name": "BuildMath.site",
+      "url": "https://buildmath.site",
+      "description": "Free international construction and DIY home improvement calculators and measurement guides.",
+      "publishingPrinciples": "https://buildmath.site/about/",
+      "sameAs": [
+        "https://github.com/abderrahmane-elfajri/buildmath"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@buildmath.site",
+        "contactType": "customer support",
+        "url": "https://buildmath.site/contact/"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://buildmath.site/assets/images/logo-mark.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://buildmath.site/#website",
+      "url": "https://buildmath.site",
+      "name": "BuildMath.site",
+      "description": "Free international home improvement calculators and DIY measurement tutorials.",
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://buildmath.site/calculators/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
     },
     {
@@ -440,6 +497,15 @@ Siding Squares = Total With Waste (sq ft) / 100</div>
               <p>Panel square footage covers wall cladding; separately total door/window perimeters for J-channel, wall base linear feet for starter strips, and corner heights for corner posts.</p>
             </div>
           </details>
+        </div>
+
+        <div class="sidebar-panel scenario-box" style="margin-top: 1.5rem; margin-bottom: 1.5rem; background: var(--color-surface-muted);">
+          <strong class="scenario-box-title" style="display: block; margin-bottom: 0.55rem; font-size: var(--text-sm); color: var(--color-navy-950);">Popular Project Size Presets</strong>
+          <div class="cat-chip-links" aria-label="Popular project presets">
+            <a class="cat-chip" href="index.html?unit=imperial&wall-width=40&wall-height=9&gable-count=0">40x9 ft Single Side Wall (0 Gables)</a>
+            <a class="cat-chip" href="index.html?unit=imperial&wall-width=140&wall-height=9&gable-count=2&gable-width=28&gable-height=7">140x9 ft Ranch + 2 Roof Gables</a>
+            <a class="cat-chip" href="index.html?unit=imperial&wall-width=180&wall-height=18&gable-count=2&gable-width=32&gable-height=8">180x18 ft Two-Story + 2 Gables</a>
+          </div>
         </div>
 
         <div class="callout callout--amber">

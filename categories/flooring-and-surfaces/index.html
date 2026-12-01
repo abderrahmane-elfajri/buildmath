@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Flooring &amp; Tile Calculators &amp; Guides | BuildMath</title>
   <meta name="description" content="Calculate tile boxes, flooring planks, multi-zone room area, and sq ft to m² conversions accurately with adjustable waste margins.">
   <link rel="canonical" href="https://buildmath.site/categories/flooring-and-surfaces/">
@@ -15,7 +16,8 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
   <meta property="og:site_name" content="BuildMath.site">
   <meta property="og:locale" content="en_US">
@@ -23,14 +25,16 @@
   <meta property="og:title" content="Flooring &amp; Tile Calculators &amp; Guides | BuildMath">
   <meta property="og:description" content="Calculate tile boxes, flooring planks, multi-zone room area, and sq ft to m² conversions accurately with adjustable waste margins.">
   <meta property="og:url" content="https://buildmath.site/categories/flooring-and-surfaces/">
-  <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
-  <meta property="og:image:width" content="760">
-  <meta property="og:image:height" content="540">
+  <meta property="og:image" content="https://buildmath.site/assets/images/cat-flooring.webp">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="400">
+  <meta property="og:image:alt" content="Diagram comparing straight tile grids and staggered flooring planks with waste percentages">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Flooring &amp; Tile Calculators &amp; Guides | BuildMath">
   <meta name="twitter:description" content="Calculate tile boxes, flooring planks, multi-zone room area, and sq ft to m² conversions accurately with adjustable waste margins.">
-  <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta name="twitter:image" content="https://buildmath.site/assets/images/cat-flooring.webp">
+  <meta name="twitter:image:alt" content="Diagram comparing straight tile grids and staggered flooring planks with waste percentages">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
@@ -41,6 +45,111 @@
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://buildmath.site/categories/flooring-and-surfaces/#collection",
+      "name": "Flooring & Surfaces Calculators",
+      "url": "https://buildmath.site/categories/flooring-and-surfaces/",
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 9,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Tile Calculator",
+            "url": "https://buildmath.site/calculators/tile-calculator/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Flooring Calculator",
+            "url": "https://buildmath.site/calculators/flooring-calculator/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Room Area Calculator",
+            "url": "https://buildmath.site/calculators/room-area-calculator/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Square Feet to Square Meters Converter",
+            "url": "https://buildmath.site/calculators/square-feet-to-square-meters/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "How to Measure a Room Accurately for Flooring, Tile, and Paint",
+            "url": "https://buildmath.site/guides/how-to-measure-a-room-accurately/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Understanding Tile Waste Factors by Layout Pattern",
+            "url": "https://buildmath.site/guides/understanding-tile-waste-factors/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Flooring Expansion Gaps, Direction, and Waste Allowance Explained",
+            "url": "https://buildmath.site/guides/flooring-expansion-gaps-and-waste/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Imperial vs. Metric Home Improvement Conversions: A Practical Field Reference",
+            "url": "https://buildmath.site/guides/imperial-vs-metric-home-improvement-conversions/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Preparing Clean Material Takeoffs for Multi-Room Renovations",
+            "url": "https://buildmath.site/guides/preparing-accurate-material-takeoffs-for-contractors/"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://buildmath.site/#organization",
+      "name": "BuildMath.site",
+      "url": "https://buildmath.site",
+      "description": "Free international construction and DIY home improvement calculators and measurement guides.",
+      "publishingPrinciples": "https://buildmath.site/about/",
+      "sameAs": [
+        "https://github.com/abderrahmane-elfajri/buildmath"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@buildmath.site",
+        "contactType": "customer support",
+        "url": "https://buildmath.site/contact/"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://buildmath.site/assets/images/logo-mark.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://buildmath.site/#website",
+      "url": "https://buildmath.site",
+      "name": "BuildMath.site",
+      "description": "Free international home improvement calculators and DIY measurement tutorials.",
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://buildmath.site/calculators/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
     {
       "@type": "WebPage",
       "@id": "https://buildmath.site/categories/flooring-and-surfaces/#webpage",

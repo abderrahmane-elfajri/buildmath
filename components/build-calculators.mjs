@@ -1060,6 +1060,16 @@ calculators.forEach((calc) => {
         </div>`
       : "";
 
+  const scenariosSectionHtml =
+    extra.scenarios && extra.scenarios.length
+      ? `<div class="sidebar-panel scenario-box" style="margin-top: 1.5rem; margin-bottom: 1.5rem; background: var(--color-surface-muted);">
+          <strong class="scenario-box-title" style="display: block; margin-bottom: 0.55rem; font-size: var(--text-sm); color: var(--color-navy-950);">Popular Project Size Presets</strong>
+          <div class="cat-chip-links" aria-label="Popular project presets">
+            ${extra.scenarios.map((s) => `<a class="cat-chip" href="index.html?${s.query}">${escapeHtml(s.label)}</a>`).join("\n            ")}
+          </div>
+        </div>`
+      : "";
+
   const bodyHtml = `
 <section class="page-header page-header--compact">
   <div class="container">
@@ -1193,6 +1203,8 @@ calculators.forEach((calc) => {
 
         ${faqsSectionHtml}
 
+        ${scenariosSectionHtml}
+
         <div class="callout callout--amber">
           <strong>Approximate Estimate Notice:</strong> All calculations assume standard rectangular/cylindrical geometry and uniform site conditions. Read our <a href="/legal/disclaimer/">Estimate Disclaimer</a> for full details.
         </div>
@@ -1222,6 +1234,9 @@ calculators.forEach((calc) => {
 
   const seoTitle = extra.seoTitle || spec.seoTitle;
   const seoDesc = extra.seoDesc || spec.seoDesc;
+  const screenshotUrl = extra.ogImage
+    ? `https://buildmath.site${extra.ogImage}`
+    : "https://buildmath.site/assets/images/hero-blueprint.webp";
 
   const webAppSchema = {
     "@type": "WebApplication",
@@ -1231,12 +1246,24 @@ calculators.forEach((calc) => {
     description: seoDesc,
     applicationCategory: "UtilitiesApplication",
     operatingSystem: "All",
+    isAccessibleForFree: true,
+    inLanguage: "en-US",
+    dateModified: `${new Date().toISOString().slice(0, 10)}T08:00:00Z`,
     browserRequirements: "Requires JavaScript. Works in modern desktop and mobile browsers.",
+    screenshot: screenshotUrl,
+    featureList: [
+      "Dual Imperial (ft/in) and Metric (m/cm) calculation engine",
+      "Dynamic blueprint schematic diagram preview",
+      "Waste, compaction, and box/bag yield breakdown",
+      "Multi-item saved Job Takeoff list with CSV export",
+      "Optional unit cost estimator in USD, EUR, GBP, CAD, and MAD"
+    ],
     offers: {
       "@type": "Offer",
       price: "0",
       priceCurrency: "USD"
     },
+    creator: { "@id": "https://buildmath.site/#organization" },
     publisher: { "@id": "https://buildmath.site/#organization" }
   };
 
@@ -1246,6 +1273,10 @@ calculators.forEach((calc) => {
       title: seoTitle,
       description: seoDesc,
       canonicalPath: calc.url,
+      ogImage: extra.ogImage || "/assets/images/hero-blueprint.webp",
+      ogImageWidth: extra.ogWidth || 760,
+      ogImageHeight: extra.ogHeight || 540,
+      ogImageAlt: extra.ogImageAlt || `${calc.name} diagram and estimator`,
       stylesheets: ["/assets/css/calculator.css"],
       scripts: [
         "/assets/js/calc-formulas.js",

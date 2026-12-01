@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Tile Calculator — Tiles, Boxes &amp; Waste | BuildMath</title>
   <meta name="description" content="Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.">
   <link rel="canonical" href="https://buildmath.site/calculators/tile-calculator/">
@@ -15,7 +16,8 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
   <meta property="og:site_name" content="BuildMath.site">
   <meta property="og:locale" content="en_US">
@@ -23,14 +25,16 @@
   <meta property="og:title" content="Tile Calculator — Tiles, Boxes &amp; Waste | BuildMath">
   <meta property="og:description" content="Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.">
   <meta property="og:url" content="https://buildmath.site/calculators/tile-calculator/">
-  <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
-  <meta property="og:image:width" content="760">
-  <meta property="og:image:height" content="540">
+  <meta property="og:image" content="https://buildmath.site/assets/images/guide-tile-patterns.webp">
+  <meta property="og:image:width" content="720">
+  <meta property="og:image:height" content="420">
+  <meta property="og:image:alt" content="Grid, staggered running-bond, and diagonal herringbone ceramic tile waste diagram">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tile Calculator — Tiles, Boxes &amp; Waste | BuildMath">
   <meta name="twitter:description" content="Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.">
-  <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta name="twitter:image" content="https://buildmath.site/assets/images/guide-tile-patterns.webp">
+  <meta name="twitter:image:alt" content="Grid, staggered running-bond, and diagonal herringbone ceramic tile waste diagram">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
@@ -49,14 +53,67 @@
       "description": "Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
+      "isAccessibleForFree": true,
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-01T08:00:00Z",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
+      "screenshot": "https://buildmath.site/assets/images/guide-tile-patterns.webp",
+      "featureList": [
+        "Dual Imperial (ft/in) and Metric (m/cm) calculation engine",
+        "Dynamic blueprint schematic diagram preview",
+        "Waste, compaction, and box/bag yield breakdown",
+        "Multi-item saved Job Takeoff list with CSV export",
+        "Optional unit cost estimator in USD, EUR, GBP, CAD, and MAD"
+      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD"
       },
+      "creator": {
+        "@id": "https://buildmath.site/#organization"
+      },
       "publisher": {
         "@id": "https://buildmath.site/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://buildmath.site/#organization",
+      "name": "BuildMath.site",
+      "url": "https://buildmath.site",
+      "description": "Free international construction and DIY home improvement calculators and measurement guides.",
+      "publishingPrinciples": "https://buildmath.site/about/",
+      "sameAs": [
+        "https://github.com/abderrahmane-elfajri/buildmath"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@buildmath.site",
+        "contactType": "customer support",
+        "url": "https://buildmath.site/contact/"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://buildmath.site/assets/images/logo-mark.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://buildmath.site/#website",
+      "url": "https://buildmath.site",
+      "name": "BuildMath.site",
+      "description": "Free international home improvement calculators and DIY measurement tutorials.",
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://buildmath.site/calculators/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
     },
     {
@@ -427,6 +484,15 @@ Boxes Needed = ceil(Tiles Needed / Tiles per Box)</div>
               <p>Always verify both printed square footage/meters and piece count on the actual carton label before checkout, then round up to full cartons.</p>
             </div>
           </details>
+        </div>
+
+        <div class="sidebar-panel scenario-box" style="margin-top: 1.5rem; margin-bottom: 1.5rem; background: var(--color-surface-muted);">
+          <strong class="scenario-box-title" style="display: block; margin-bottom: 0.55rem; font-size: var(--text-sm); color: var(--color-navy-950);">Popular Project Size Presets</strong>
+          <div class="cat-chip-links" aria-label="Popular project presets">
+            <a class="cat-chip" href="index.html?unit=imperial&area-length=8&area-width=5&tile-length=12&tile-width=12&waste-pct=10">8x5 ft Bathroom Floor (10% waste)</a>
+            <a class="cat-chip" href="index.html?unit=imperial&area-length=10&area-width=3&tile-length=3&tile-width=6&waste-pct=12">10x3 ft Kitchen Backsplash (12% waste)</a>
+            <a class="cat-chip" href="index.html?unit=imperial&area-length=15&area-width=12&tile-length=12&tile-width=24&waste-pct=15">15x12 ft Kitchen 12x24 Tile (15% waste)</a>
+          </div>
         </div>
 
         <div class="callout callout--amber">

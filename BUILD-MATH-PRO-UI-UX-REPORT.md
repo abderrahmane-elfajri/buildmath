@@ -206,22 +206,28 @@ In response to the `agency-code-reviewer` audit findings, the following engineer
    - Generated 7 custom `720x420` WebP diagrams (`guide-flooring-stagger.webp`, `guide-gravel-compaction.webp`, `guide-unit-conversions.webp`, `guide-door-window-deduct.webp`, `guide-bulk-vs-bags.webp`, `guide-patio-subbase.webp`, `guide-diy-mistakes.webp`) replacing reused thumbnails across guides.
    - Added RFC-4180 UTF-8 CSV download (`Export CSV`) to `.job-takeoff-footer` across all 12 calculators (`calc-core.js`, `i18n.js`).
    - Hardened `@media print` in `assets/css/base.css` to hide `.room-handoff-bar`, `.article-layout > aside`, `#bm-read-progress`, `.toc-box`, and collapsed `.result-budget` / `.job-takeoff-box` drawers.
+6. **Technical SEO, Core Web Vitals, Rich Schema & Internal Link Equity (Round #9):**
+   - **Non-Blocking Fonts & LCP Fix:** Converted the Google Fonts `<link rel="stylesheet">` to non-blocking `media="print" onload="this.media='all'"` with `<noscript>` fallback across all 41 pages (`0` render-blocking font stylesheets), and switched all 16 above-the-fold guide hero diagrams from `loading="lazy"` to `fetchpriority="high" decoding="async"`.
+   - **Self-Contained JSON-LD `@graph` & Rich Entities:** Injected `ORG_SCHEMA` and `WEBSITE_SCHEMA` automatically into every indexable `@graph` (`0` dangling `@id` references), enriched `ORG_SCHEMA` (`description`, `publishingPrinciples`, `sameAs`, `contactPoint`), added `CollectionPage` + `ItemList` across `/calculators/`, `/guides/`, and all 3 `/categories/*/` hubs (`5` hubs), and upgraded all 12 `WebApplication` schemas with `isAccessibleForFree`, `inLanguage`, `screenshot`, `featureList`, `creator`, and `dateModified`.
+   - **Topic-Specific Open Graph & Google Image Sitemap:** Replaced default `hero-blueprint.webp` social cards across all 12 calculators and 3 categories (`0` fallback calculator/category OG cards), added `og:image:alt` and `twitter:image:alt` across all 41 pages + `<meta name="referrer" content="strict-origin-when-cross-origin">`, upgraded `sitemap.xml` with `xmlns:image` (`33` `<image:loc>` entries verified on disk), and added `Disallow: /data/` to `robots.txt`.
+   - **Internal Link Equity & Pre-Filled Project Scenarios:** Added a "Browse All 16 Topic Guides" index panel on the homepage plus 36 interactive query-parameter preset links (3 per calculator across `calculator-extras.mjs`, all verified against form DOM IDs) synchronized with `i18n.js` (`429` keys per language across `FR`, `ES`, and `AR`).
 
 ---
 
 ## 14. Complete Quality Assurance Matrix & Production Sign-Off
 
-The platform has been audited and verified across 15 automated test suites with a **100% pass rate**:
+The platform has been audited and verified across 15+ automated test suites with a **100% pass rate**:
 
 | Quality Dimension | Standard / Test | Verified Status |
 | :--- | :--- | :--- |
-| **Site Structure & Links** | `node components/verify-site.mjs` | **100% PASS** — 41 HTML pages, 2,252 internal assets & links, 40 sitemap URLs |
+| **Site Structure & Links** | `node components/verify-site.mjs` | **100% PASS** — 41 HTML pages, 2,304 internal links/assets, 63 images, 40 sitemap URLs |
 | **SEO Titles & Descriptions** | `node scratch/audit-seo-meta.mjs` | **100% PASS** — 0 titles > 60 chars; 0 descriptions outside 130–155 chars |
+| **CWV, Image Sitemap & OG** | Extended SEO & Schema Audit | **100% PASS** — 0 blocking fonts, 0 lazy LCP heroes, 33 `<image:loc>` entries, 0 dangling `@id`s, 36 validated preset query links |
 | **Form Control Accessibility** | `node scratch/audit-form-labels.mjs` | **100% PASS** — 0 unlabeled controls (100% explicit `<label for="...">` bindings) |
 | **Heading Hierarchy** | `node scratch/audit-a11y-headings.mjs` | **100% PASS** — 0 skipped heading levels (strictly sequential H1 $\to$ H2 $\to$ H3) |
 | **Interactive Button Attributes** | `node scratch/audit-buttons.mjs` | **100% PASS** — 0 untyped buttons (100% explicit `type="button"`) |
 | **Image & Icon Metadata** | `node scratch/audit-images.mjs` | **100% PASS** — 0 CLS risks (all `<img>` have explicit width, height, and alt / `aria-hidden`) |
-| **Structured Data (JSON-LD)** | `node scratch/audit-schema.mjs` | **100% PASS** — Valid `@graph` schemas (`WebPage`, `BreadcrumbList`, `WebApplication`, `Article`, `FAQPage`, `SearchAction`) |
+| **Structured Data (JSON-LD)** | `node scratch/audit-schema.mjs` | **100% PASS** — Valid `@graph` schemas (`Organization`, `WebSite`, `WebPage`, `CollectionPage`, `BreadcrumbList`, `WebApplication`, `Article`, `FAQPage`, `SearchAction`) |
 | **Stylesheets & Syntax** | `node scratch/audit-css.mjs` | **100% PASS** — 0 CSS syntax errors, balanced braces, clean design tokens |
 | **Navigation & In-Page Anchors** | `node scratch/audit-anchors.mjs` | **100% PASS** — 0 broken internal anchor links |
 | **Mathematical Formulas** | `node scratch/test-formulas.mjs` | **100% PASS** — All 12 calculators verified against strict boundary checks |
@@ -229,6 +235,6 @@ The platform has been audited and verified across 15 automated test suites with 
 | **SVG Blueprint Generators** | `node scratch/test-diagrams.mjs` | **100% PASS** — 72 stress test configurations (0 `NaN`, 0 `Infinity`, clamped ratios) |
 | **Virtual Decimal Keypads** | `node scratch/audit-inputmode.mjs` | **100% PASS** — 96/96 numeric measurement inputs equipped with `inputmode="decimal"` |
 | **JavaScript Syntax Check** | `node --check` | **100% PASS** — 0 syntax errors across all `.js` and `.mjs` scripts |
-| **i18n & RTL Synchronization** | `node scratch/audit-i18n.mjs` | **100% PASS** — 427 keys per language with 1:1 parity across `FR`, `ES`, and `AR` |
+| **i18n & RTL Synchronization** | `node scratch/audit-i18n.mjs` | **100% PASS** — 429 keys per language with 1:1 parity across `FR`, `ES`, and `AR` |
 
 > **Scope Note:** Live browser DevTools MCP automation was unavailable in this host environment (`DevToolsActivePort` / Chrome remote debugging disabled). Visual desktop/mobile viewport inspection (`320px`, `375px`, `768px`, `1280px`) in both LTR and Arabic RTL modes, live print preview, and Google Lighthouse audits must be verified in a live HTTP preview / staging URL before go-live (see `BUILD-MATH-DEPLOYMENT-CHECKLIST.md`).

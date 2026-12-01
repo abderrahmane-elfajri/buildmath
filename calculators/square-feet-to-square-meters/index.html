@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Sq Ft to Sq Meters Converter (ft² ↔ m²) | BuildMath</title>
   <meta name="description" content="Convert accurately between square feet (sq ft) and square meters (m²), square yards, square inches, and acres with reference tables.">
   <link rel="canonical" href="https://buildmath.site/calculators/square-feet-to-square-meters/">
@@ -15,7 +16,8 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
   <meta property="og:site_name" content="BuildMath.site">
   <meta property="og:locale" content="en_US">
@@ -23,14 +25,16 @@
   <meta property="og:title" content="Sq Ft to Sq Meters Converter (ft² ↔ m²) | BuildMath">
   <meta property="og:description" content="Convert accurately between square feet (sq ft) and square meters (m²), square yards, square inches, and acres with reference tables.">
   <meta property="og:url" content="https://buildmath.site/calculators/square-feet-to-square-meters/">
-  <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
-  <meta property="og:image:width" content="760">
-  <meta property="og:image:height" content="540">
+  <meta property="og:image" content="https://buildmath.site/assets/images/guide-unit-conversions.webp">
+  <meta property="og:image:width" content="720">
+  <meta property="og:image:height" content="420">
+  <meta property="og:image:alt" content="Square feet to square meters and linear feet area scaling conversion diagram">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Sq Ft to Sq Meters Converter (ft² ↔ m²) | BuildMath">
   <meta name="twitter:description" content="Convert accurately between square feet (sq ft) and square meters (m²), square yards, square inches, and acres with reference tables.">
-  <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta name="twitter:image" content="https://buildmath.site/assets/images/guide-unit-conversions.webp">
+  <meta name="twitter:image:alt" content="Square feet to square meters and linear feet area scaling conversion diagram">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
@@ -49,14 +53,67 @@
       "description": "Convert accurately between square feet (sq ft) and square meters (m²), square yards, square inches, and acres with reference tables.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
+      "isAccessibleForFree": true,
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-01T08:00:00Z",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
+      "screenshot": "https://buildmath.site/assets/images/guide-unit-conversions.webp",
+      "featureList": [
+        "Dual Imperial (ft/in) and Metric (m/cm) calculation engine",
+        "Dynamic blueprint schematic diagram preview",
+        "Waste, compaction, and box/bag yield breakdown",
+        "Multi-item saved Job Takeoff list with CSV export",
+        "Optional unit cost estimator in USD, EUR, GBP, CAD, and MAD"
+      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD"
       },
+      "creator": {
+        "@id": "https://buildmath.site/#organization"
+      },
       "publisher": {
         "@id": "https://buildmath.site/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://buildmath.site/#organization",
+      "name": "BuildMath.site",
+      "url": "https://buildmath.site",
+      "description": "Free international construction and DIY home improvement calculators and measurement guides.",
+      "publishingPrinciples": "https://buildmath.site/about/",
+      "sameAs": [
+        "https://github.com/abderrahmane-elfajri/buildmath"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@buildmath.site",
+        "contactType": "customer support",
+        "url": "https://buildmath.site/contact/"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://buildmath.site/assets/images/logo-mark.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://buildmath.site/#website",
+      "url": "https://buildmath.site",
+      "name": "BuildMath.site",
+      "description": "Free international home improvement calculators and DIY measurement tutorials.",
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://buildmath.site/calculators/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
     },
     {
@@ -355,6 +412,15 @@
               <p>International porcelain tile and engineered wood cartons print net metric coverage (such as 1.44 m²). Multiplying m² × 10.764 converts carton coverage into sq ft.</p>
             </div>
           </details>
+        </div>
+
+        <div class="sidebar-panel scenario-box" style="margin-top: 1.5rem; margin-bottom: 1.5rem; background: var(--color-surface-muted);">
+          <strong class="scenario-box-title" style="display: block; margin-bottom: 0.55rem; font-size: var(--text-sm); color: var(--color-navy-950);">Popular Project Size Presets</strong>
+          <div class="cat-chip-links" aria-label="Popular project presets">
+            <a class="cat-chip" href="index.html?unit=imperial&area-value=100">Convert 100 sq ft (Small Bedroom)</a>
+            <a class="cat-chip" href="index.html?unit=imperial&area-value=250">Convert 250 sq ft (Primary Suite)</a>
+            <a class="cat-chip" href="index.html?unit=imperial&area-value=1000">Convert 1,000 sq ft (Whole Floor)</a>
+          </div>
         </div>
 
         <div class="callout callout--amber">
