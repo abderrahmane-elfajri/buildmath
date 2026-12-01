@@ -22,9 +22,15 @@ window.BuildMathConfig = Object.freeze({
   adsensePublisherId: "", // format: "ca-pub-XXXXXXXXXXXXXXXX"
   adSlots: {
     homeTop: "",
-    directoryTop: "",
+    homeBottom: "",
+    directoryBottom: "",
+    categoryBottom: "",
     calculatorBottom: "",
+    calculatorSidebar: "",
+    calculatorEnd: "",
+    guideTop: "",
     guideMid: "",
+    guideMid2: "",
     guideSidebar: "",
     guideBottom: ""
   },
@@ -34,6 +40,7 @@ window.BuildMathConfig = Object.freeze({
     storageKey: "bm_consent_v1",
     eeaCmpManaged: false,
     requireConsentForAnalytics: true,
-    requireConsentForPersonalizedAds: true
+    requireConsentForPersonalizedAds: true,
+    requireExplicitConsentForAnyAds: false
   }
 });

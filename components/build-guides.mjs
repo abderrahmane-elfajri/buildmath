@@ -63,6 +63,8 @@ function buildGuidesHub() {
     <div class="callout callout--amber" data-filter-empty hidden>
       No tutorials matched your filter. Try clearing the search box or choosing <strong>All</strong>.
     </div>
+
+    ${renderAdSlot("directoryBottom", "mn-ad-zone--inarticle")}
   </div>
 </section>
 `;
@@ -70,9 +72,9 @@ function buildGuidesHub() {
   writePage(
     "guides/index.html",
     renderDocument({
-      title: "DIY Guides & Home Improvement Tutorials | BuildMath.site",
+      title: "DIY Guides & Measurement Tutorials | BuildMath",
       description:
-        "16 original home improvement measurement guides covering tile waste factors, paint spread rates, concrete bag math, gravel compaction, and unit conversions.",
+        "16 construction and DIY measurement tutorials covering tile waste factors, paint coverage, concrete bags, gravel compaction, and unit conversions.",
       canonicalPath: "/guides/",
       scripts: ["/assets/js/directory.js"],
       breadcrumbs: [
@@ -94,7 +96,7 @@ function slugifyHeading(text) {
 }
 
 function buildIndividualGuides() {
-  guides.forEach((guide, idx) => {
+  guides.forEach((guide) => {
     const detail = allContent[guide.slug];
     if (!detail) throw new Error(`Missing guide content for ${guide.slug}`);
 
@@ -106,14 +108,16 @@ function buildIndividualGuides() {
 
     const tocEntries = [];
     let h2Count = 0;
-    const midAdHtml = renderAdSlot("guideMid");
+    const midAdHtml = renderAdSlot("guideMid", "mn-ad-zone--inarticle");
+    const mid2AdHtml = renderAdSlot("guideMid2", "mn-ad-zone--inarticle");
     const totalH2 = (detail.sections.match(/<h2>/g) || []).length;
 
     const sectionsHtml = detail.sections.replace(/<h2>(.*?)<\/h2>/g, (_, headingHtml) => {
       h2Count += 1;
       const id = `sec-${slugifyHeading(headingHtml) || h2Count}`;
       tocEntries.push({ id, title: headingHtml.replace(/<[^>]+>/g, "") });
-      const midBreak = totalH2 >= 3 && h2Count === totalH2 ? `${midAdHtml}\n      ` : "";
+      // Inject guideMid after 2 full content sections (~35-45% depth) rather than crowding the bottom
+      const midBreak = totalH2 >= 4 && h2Count === 3 ? `${midAdHtml}\n      ` : "";
       return `${midBreak}<h2 id="${id}">${headingHtml}</h2>`;
     });
 
@@ -134,7 +138,8 @@ function buildIndividualGuides() {
     }
 
     const faqsHtml = detail.faqs && detail.faqs.length
-      ? `<h2 id="sec-faq">Frequently Asked Questions</h2>
+      ? `${totalH2 >= 4 ? mid2AdHtml : ""}
+         <h2 id="sec-faq">Frequently Asked Questions</h2>
          <div class="faq-list">
            ${detail.faqs
              .map(
@@ -161,6 +166,12 @@ function buildIndividualGuides() {
         </nav>`
       : "";
 
+    const plainText = `${detail.sections} ${faqsHtml}`
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    const wordCount = plainText.split(" ").filter(Boolean).length;
+
     const bodyHtml = `
 <div id="bm-read-progress" class="read-progress" aria-hidden="true"></div>
 <section class="page-header">
@@ -186,10 +197,10 @@ function buildIndividualGuides() {
         ${sourcesHtml}
 
         <div class="callout">
-          <strong>Editorial &amp; Author Information:</strong> Prepared and formula-checked by the <strong>BuildMath.site Editorial Team</strong>. Every calculation example is verified against our <a href="/about/">Editorial &amp; Formula Methodology</a>. Project results are approximate planning estimates—always inspect packaging specs and local building codes.
+          <strong>Editorial &amp; Author Information:</strong> Prepared and formula-checked by the <strong>BuildMath Engineering &amp; Estimating Desk</strong>. Every calculation example is verified against our <a href="/about/">Editorial &amp; Formula Methodology</a>. Project results are approximate planning estimates—always inspect packaging specs and local building codes.
         </div>
 
-        ${renderAdSlot("guideBottom")}
+        ${renderAdSlot("guideBottom", "mn-ad-zone--inarticle")}
       </article>
 
       <aside>
@@ -200,33 +211,42 @@ function buildIndividualGuides() {
           </ul>
         </div>
 
-        ${renderAdSlot("guideSidebar", "mn-ad-zone--sidebar")}
-
         <div class="sidebar-panel">
           <h3>More in ${escapeHtml(guide.categoryName)}</h3>
           <ul class="sidebar-links">
             ${otherGuides.map((g) => `<li><a href="${g.url}">${escapeHtml(g.title)}</a></li>`).join("\n            ")}
           </ul>
         </div>
+
+        ${renderAdSlot("guideSidebar", "mn-ad-zone--sidebar")}
       </aside>
     </div>
   </div>
 </section>
 `;
 
+    const seoTitle = guide.seoTitle || `${guide.title} | BuildMath`;
+    const seoDesc = guide.seoDesc || guide.excerpt;
+    const imgW = detail.image ? detail.image.width : 760;
+    const imgH = detail.image ? detail.image.height : 540;
+
     const articleSchema = {
       "@type": "Article",
       "@id": `https://buildmath.site${guide.url}#article`,
       headline: guide.title,
-      description: guide.excerpt,
+      description: seoDesc,
       inLanguage: "en-US",
-      mainEntityOfPage: `https://buildmath.site${guide.url}`,
+      wordCount,
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": `https://buildmath.site${guide.url}#webpage`
+      },
       datePublished: `${guide.published}T08:00:00Z`,
-      dateModified: `${guide.published}T08:00:00Z`,
+      dateModified: `${new Date().toISOString().slice(0, 10)}T08:00:00Z`,
       author: {
         "@type": "Organization",
         "@id": "https://buildmath.site/#organization",
-        name: "BuildMath.site Editorial Team"
+        name: "BuildMath Engineering & Estimating Desk"
       },
       publisher: { "@id": "https://buildmath.site/#organization" },
       image: detail.image
@@ -237,12 +257,15 @@ function buildIndividualGuides() {
     writePage(
       `guides/${guide.slug}/index.html`,
       renderDocument({
-        title: `${guide.title} | BuildMath.site`,
-        description: guide.excerpt,
+        title: seoTitle,
+        description: seoDesc,
         canonicalPath: guide.url,
         ogType: "article",
         ogImage: detail.image ? detail.image.src : "/assets/images/hero-blueprint.webp",
+        ogImageWidth: imgW,
+        ogImageHeight: imgH,
         schemaGraph: [articleSchema],
+        faqItems: detail.faqs || [],
         breadcrumbs: [
           { name: "Home", url: "/" },
           { name: "Guides", url: "/guides/" },

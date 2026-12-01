@@ -141,6 +141,17 @@
         if (res.error) return res;
         const unitName = unitSystem === "metric" ? "m²" : "sq ft";
         const zoneSummary = res.zoneAreas.map((a, i) => `Z${i + 1}: ${formatNumber(a, 1)} ${unitName}`).join(" | ");
+        const areaInActiveUnit = unitSystem === "metric" ? res.netSqM : res.netSqFt;
+        const baseSide = areaInActiveUnit >= 100 ? 10 : 4;
+        const estLen = Number((areaInActiveUnit / baseSide).toFixed(2));
+        const lang = window.BuildMathI18n ? window.BuildMathI18n.getLang() : "en";
+        const langQ = lang !== "en" ? `&lang=${encodeURIComponent(lang)}` : "";
+        const handoffTile = document.getElementById("bm-handoff-tile");
+        const handoffFloor = document.getElementById("bm-handoff-flooring");
+        const handoffInsul = document.getElementById("bm-handoff-insulation");
+        if (handoffTile) handoffTile.href = `../tile-calculator/index.html?unit=${unitSystem}&area-length=${estLen}&area-width=${baseSide}${langQ}`;
+        if (handoffFloor) handoffFloor.href = `../flooring-calculator/index.html?unit=${unitSystem}&room-length=${estLen}&room-width=${baseSide}${langQ}`;
+        if (handoffInsul) handoffInsul.href = `../insulation-calculator/index.html?unit=${unitSystem}&area-length=${estLen}&area-width=${baseSide}${langQ}`;
         return {
           heroValue: `${formatNumber(res.netSqFt, 2)} sq ft (${formatNumber(res.netSqM, 2)} m²)`,
           heroSub: `Combined total across ${zones.length} ${zones.length === 1 ? "zone" : "zones"} minus any deductions`,

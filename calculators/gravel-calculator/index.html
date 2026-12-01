@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
-  <title>Gravel Calculator — Crushed Stone Volume &amp; Weight (Tons/Tonnes) | BuildMath.site</title>
-  <meta name="description" content="Estimate cubic yards, cubic meters, short tons, and metric tonnes of crushed stone, driveway gravel, or pea gravel by length, width, and depth.">
+  <title>Gravel Calculator — Volume, Tons &amp; Tonnes | BuildMath</title>
+  <meta name="description" content="Calculate crushed stone, pea gravel, and driveway subbase volume in cubic yards, cubic meters, short tons, and metric tonnes with ease.">
   <link rel="canonical" href="https://buildmath.site/calculators/gravel-calculator/">
   <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
-  <link rel="alternate icon" type="image/png" href="../../assets/images/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../../assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/apple-touch-icon.png">
   <link rel="manifest" href="../../site.webmanifest">
   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -18,15 +18,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 
   <meta property="og:site_name" content="BuildMath.site">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Gravel Calculator — Crushed Stone Volume &amp; Weight (Tons/Tonnes) | BuildMath.site">
-  <meta property="og:description" content="Estimate cubic yards, cubic meters, short tons, and metric tonnes of crushed stone, driveway gravel, or pea gravel by length, width, and depth.">
+  <meta property="og:title" content="Gravel Calculator — Volume, Tons &amp; Tonnes | BuildMath">
+  <meta property="og:description" content="Calculate crushed stone, pea gravel, and driveway subbase volume in cubic yards, cubic meters, short tons, and metric tonnes with ease.">
   <meta property="og:url" content="https://buildmath.site/calculators/gravel-calculator/">
   <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta property="og:image:width" content="760">
+  <meta property="og:image:height" content="540">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Gravel Calculator — Crushed Stone Volume &amp; Weight (Tons/Tonnes) | BuildMath.site">
-  <meta name="twitter:description" content="Estimate cubic yards, cubic meters, short tons, and metric tonnes of crushed stone, driveway gravel, or pea gravel by length, width, and depth.">
+  <meta name="twitter:title" content="Gravel Calculator — Volume, Tons &amp; Tonnes | BuildMath">
+  <meta name="twitter:description" content="Calculate crushed stone, pea gravel, and driveway subbase volume in cubic yards, cubic meters, short tons, and metric tonnes with ease.">
   <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
@@ -43,7 +46,7 @@
       "@id": "https://buildmath.site/calculators/gravel-calculator/#webapp",
       "name": "Gravel Calculator — BuildMath.site",
       "url": "https://buildmath.site/calculators/gravel-calculator/",
-      "description": "Estimate cubic yards, cubic meters, short tons, and metric tonnes of crushed stone, driveway gravel, or pea gravel by length, width, and depth.",
+      "description": "Calculate crushed stone, pea gravel, and driveway subbase volume in cubic yards, cubic meters, short tons, and metric tonnes with ease.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
@@ -60,12 +63,42 @@
       "@type": "WebPage",
       "@id": "https://buildmath.site/calculators/gravel-calculator/#webpage",
       "url": "https://buildmath.site/calculators/gravel-calculator/",
-      "name": "Gravel Calculator — Crushed Stone Volume & Weight (Tons/Tonnes) | BuildMath.site",
-      "description": "Estimate cubic yards, cubic meters, short tons, and metric tonnes of crushed stone, driveway gravel, or pea gravel by length, width, and depth.",
+      "name": "Gravel Calculator — Volume, Tons & Tonnes | BuildMath",
+      "description": "Calculate crushed stone, pea gravel, and driveway subbase volume in cubic yards, cubic meters, short tons, and metric tonnes with ease.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://buildmath.site/#website"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://buildmath.site/calculators/gravel-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does 1 cubic yard of gravel weigh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dry-to-damp crushed limestone or granite averages 1.35 to 1.50 US short tons (2,700–3,000 lb) per cubic yard, or roughly 1,600–1,780 kg per cubic meter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much area does 1 ton of gravel cover at 3 inches deep?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At 1.40 tons per cubic yard, 1 ton (~0.71 yd³) covers roughly 77 sq ft at 3 inches deep, or about 58 sq ft at 4 inches deep."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why include a compaction percentage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plate compactors settle loose crushed aggregate by 10%–15% to achieve load-bearing density, so ordering exact net depth leaves the surface low."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -226,6 +259,8 @@
           </div>
         </form>
 
+        
+
         <details class="ft-in-helper">
           <summary>Feet &amp; Inches Quick Decimal Helper (ft' in&quot; &rarr; Decimal ft)</summary>
           <div class="ft-in-grid">
@@ -269,20 +304,31 @@
           <summary>Optional Material Cost Estimator</summary>
           <div class="result-budget-body">
             <div>
-              <label for="mn-unit-price">Unit Price ($ / &euro; / &pound; per recommended unit)</label>
+              <label for="mn-unit-currency">Currency</label>
+              <select id="mn-unit-currency">
+                <option value="$" selected>USD $</option>
+                <option value="€">EUR €</option>
+                <option value="£">GBP £</option>
+                <option value="CAD $">CAD $</option>
+                <option value="MAD ">MAD</option>
+              </select>
+            </div>
+            <div>
+              <label for="mn-unit-price">Unit Price per Recommended Unit</label>
               <input id="mn-unit-price" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 42.50">
             </div>
             <div class="result-budget-total">
               <span>Estimated Material Cost</span>
-              <strong id="mn-budget-total">0.00</strong>
+              <strong id="mn-budget-total">$0.00</strong>
             </div>
           </div>
         </details>
         <details class="job-takeoff-box">
-          <summary class="job-takeoff-head">Saved Job Takeoff List (<span id="mn-job-count">0</span>)</summary>
+          <summary class="job-takeoff-head"><span><span class="job-takeoff-title">Saved Job Takeoff List</span> (<span id="mn-job-count">0</span>)</span></summary>
           <ul id="mn-job-list" class="job-takeoff-items"></ul>
           <div class="job-takeoff-footer">
             <button id="mn-job-copy-all" type="button" class="btn-copy-result">Copy All Items</button>
+            <button id="mn-job-export-csv" type="button" class="btn-share-result">Export CSV</button>
             <button id="mn-job-clear" type="button" class="btn-print-result">Clear List</button>
           </div>
         </details>
@@ -293,7 +339,7 @@
     </div>
 
     <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
-<aside class="mn-ad-zone" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
   <div class="mn-ad-frame">
     <span class="mn-ad-label">Advertisement</span>
     <div class="mn-ad-inner"></div>
@@ -319,15 +365,64 @@ Estimated Weight (kg) = Total Volume (m³) &times; Bulk Density (kg/m³)</div>
       </ol>
     
 
+        <h2>Quick-Reference Material Chart</h2>
+        <p>Recommended Crushed Stone Depths &amp; Bulk Weights</p>
+        <div class="table-wrap"><table>
+      <thead><tr><th>Project Application</th><th>Recommended Depth</th><th>Compaction Margin</th><th>Typical Density</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Walkways & Garden Paths</strong></td><td>2–3 in (5–7.5 cm)</td><td>10%</td><td>~1.35 tons/yd³ (1,600 kg/m³)</td></tr>
+        <tr><td><strong>Patio / Paver Subbase</strong></td><td>4–6 in (10–15 cm)</td><td>12%–15%</td><td>~1.40 tons/yd³ (1,660 kg/m³)</td></tr>
+        <tr><td><strong>Residential Driveway Base</strong></td><td>6–8 in (15–20 cm)</td><td>15%</td><td>~1.45–1.50 tons/yd³ (1,780 kg/m³)</td></tr>
+        <tr><td><strong>French Drain Stone Trench</strong></td><td>12+ in (30+ cm)</td><td>5%–10%</td><td>Open-graded #57 stone</td></tr>
+      </tbody>
+    </table></div>
+
         <h2>Practical Tips Before You Buy</h2>
         <ul>
           <li>Moisture content and stone size change bulk weight; ask your quarry for the exact ton-per-yard conversion of the specific aggregate.</li>
           <li>Always place geotextile fabric under driveway subbases over clay soil to prevent stone migration.</li>
         </ul>
 
+        <h2>Common Estimating Mistakes</h2>
+        <ul>
+          <li>Ordering loose gravel volume equal to excavated depth—vibratory plate compaction compresses crushed base stone by 10%–15%.</li>
+          <li>Using smooth round pea gravel for driveways or paver bases; rounded stones roll under load instead of locking like angular crushed rock.</li>
+          <li>Skipping geotextile filter fabric over wet clay soil, allowing mud to pump upward into the gravel over time.</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How much does 1 cubic yard of gravel weigh?</summary>
+            <div class="faq-answer">
+              <p>Dry-to-damp crushed limestone or granite averages 1.35 to 1.50 US short tons (2,700–3,000 lb) per cubic yard, or roughly 1,600–1,780 kg per cubic meter.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>How much area does 1 ton of gravel cover at 3 inches deep?</summary>
+            <div class="faq-answer">
+              <p>At 1.40 tons per cubic yard, 1 ton (~0.71 yd³) covers roughly 77 sq ft at 3 inches deep, or about 58 sq ft at 4 inches deep.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Why include a compaction percentage?</summary>
+            <div class="faq-answer">
+              <p>Plate compactors settle loose crushed aggregate by 10%–15% to achieve load-bearing density, so ordering exact net depth leaves the surface low.</p>
+            </div>
+          </details>
+        </div>
+
         <div class="callout callout--amber">
           <strong>Approximate Estimate Notice:</strong> All calculations assume standard rectangular/cylindrical geometry and uniform site conditions. Read our <a href="../../legal/disclaimer/index.html">Estimate Disclaimer</a> for full details.
         </div>
+
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorEnd" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </article>
 
       <aside>
@@ -347,6 +442,13 @@ Estimated Weight (kg) = Total Volume (m³) &times; Bulk Density (kg/m³)</div>
             <li><a href="../../guides/bulk-materials-vs-bagged-materials/index.html">Bulk Delivery vs. Bagged Materials: Cost and Volume Comparison</a></li>
           </ul>
         </div>
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--sidebar" data-ad-slot-key="calculatorSidebar" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </aside>
     </div>
   </div>

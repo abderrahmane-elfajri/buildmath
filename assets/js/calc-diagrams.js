@@ -12,6 +12,12 @@
       .replace(/>/g, "&gt;");
   }
 
+  function tr(text) {
+    return typeof window !== "undefined" && window.BuildMathI18n && window.BuildMathI18n.translateDynamic
+      ? window.BuildMathI18n.translateDynamic(text)
+      : text;
+  }
+
   function unitShort(unitSystem) {
     return unitSystem === "metric" ? "m" : "ft";
   }
@@ -60,7 +66,7 @@
       <line x1="${x0 + boxW}" y1="${y0 - 14}" x2="${x0 + boxW}" y2="${y0 - 6}" stroke="#94a3b8" stroke-width="1"/>
       <text x="${x0 + boxW / 2}" y="${y0 - 14}" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle">${esc(safeL)} ${unit}</text>
       <text x="${x0 - 10}" y="${y0 + boxH / 2 + 4}" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="end">${esc(safeW)} ${unit}</text>
-      ${wastePct > 0 ? `<text x="348" y="138" fill="#fbbf24" font-size="10" text-anchor="end">+${esc(wastePct)}% cut buffer</text>` : ""}
+      ${wastePct > 0 ? `<text x="348" y="138" fill="#fbbf24" font-size="10" text-anchor="end">${esc(tr(`+${wastePct}% cut buffer`))}</text>` : ""}
     </svg>`;
   }
 
@@ -71,9 +77,9 @@
         <path d="M122 40v68c0 9 26 16 58 16s58-7 58-16V40" fill="rgba(56,189,248,0.08)" stroke="#38bdf8" stroke-width="1.6"/>
         <ellipse cx="180" cy="108" rx="58" ry="16" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1" stroke-dasharray="3 3"/>
         <line x1="122" y1="40" x2="238" y2="40" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 2"/>
-        <text x="180" y="20" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle">Diameter: ${esc(diam)} ${depthUnit}</text>
-        <text x="252" y="78" fill="#fbbf24" font-size="11" font-weight="700">Height: ${esc(depth)} ${dimUnit}</text>
-        ${qty > 1 ? `<text x="348" y="138" fill="#cbd5e1" font-size="10" text-anchor="end">&times; ${esc(qty)} columns</text>` : ""}
+        <text x="180" y="20" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle">${esc(tr(`Diameter: ${diam} ${depthUnit}`))}</text>
+        <text x="252" y="78" fill="#fbbf24" font-size="11" font-weight="700">${esc(tr(`Height: ${depth} ${dimUnit}`))}</text>
+        ${qty > 1 ? `<text x="348" y="138" fill="#cbd5e1" font-size="10" text-anchor="end">${esc(tr(`× ${qty} columns`))}</text>` : ""}
       </svg>`;
     }
     return `<svg viewBox="0 0 360 148" width="360" height="148" role="img" aria-label="3D ${esc(labelMode)} volume cross-section">
@@ -83,7 +89,7 @@
       <text x="157" y="118" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle">${esc(len)} ${dimUnit}</text>
       <text x="262" y="54" fill="#cbd5e1" font-size="11" font-weight="600">${esc(wid)} ${dimUnit}</text>
       <text x="78" y="80" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="end">${esc(depth)} ${depthUnit}</text>
-      ${qty > 1 ? `<text x="348" y="138" fill="#cbd5e1" font-size="10" text-anchor="end">&times; ${esc(qty)} sections</text>` : ""}
+      ${qty > 1 ? `<text x="348" y="138" fill="#cbd5e1" font-size="10" text-anchor="end">${esc(tr(`× ${qty} sections`))}</text>` : ""}
     </svg>`;
   }
 
@@ -112,9 +118,9 @@
     return `<svg viewBox="0 0 360 148" width="360" height="148" role="img" aria-label="Wall elevation schematic">
       <rect x="85" y="48" width="190" height="74" fill="rgba(56,189,248,0.1)" stroke="#38bdf8" stroke-width="1.6"/>
       ${extras}
-      <text x="180" y="139" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle">${esc(width)} ${unit} span</text>
+      <text x="180" y="139" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle">${esc(tr(`${width} ${unit} span`))}</text>
       <text x="74" y="90" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="end">${esc(height)} ${unit}</text>
-      ${gables > 0 ? `<text x="348" y="24" fill="#fbbf24" font-size="10" text-anchor="end">${esc(gables)} gable(s)</text>` : ""}
+      ${gables > 0 ? `<text x="348" y="24" fill="#fbbf24" font-size="10" text-anchor="end">${esc(tr(`${gables} gable(s)`))}</text>` : ""}
     </svg>`;
   }
 

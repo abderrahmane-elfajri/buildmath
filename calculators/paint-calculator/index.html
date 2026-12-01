@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
-  <title>Paint Calculator (Gallons &amp; Liters) with Door &amp; Window Deductions | BuildMath.site</title>
-  <meta name="description" content="Calculate how many gallons or liters of paint you need for interior walls and ceilings, with customizable coats and door/window deductions.">
+  <title>Paint Calculator — Gallons, Liters &amp; Coats | BuildMath</title>
+  <meta name="description" content="Calculate gallons and liters of interior or exterior paint for walls and ceilings with custom coats, spread rates, and opening deductions.">
   <link rel="canonical" href="https://buildmath.site/calculators/paint-calculator/">
   <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
-  <link rel="alternate icon" type="image/png" href="../../assets/images/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../../assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/apple-touch-icon.png">
   <link rel="manifest" href="../../site.webmanifest">
   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -18,15 +18,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 
   <meta property="og:site_name" content="BuildMath.site">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Paint Calculator (Gallons &amp; Liters) with Door &amp; Window Deductions | BuildMath.site">
-  <meta property="og:description" content="Calculate how many gallons or liters of paint you need for interior walls and ceilings, with customizable coats and door/window deductions.">
+  <meta property="og:title" content="Paint Calculator — Gallons, Liters &amp; Coats | BuildMath">
+  <meta property="og:description" content="Calculate gallons and liters of interior or exterior paint for walls and ceilings with custom coats, spread rates, and opening deductions.">
   <meta property="og:url" content="https://buildmath.site/calculators/paint-calculator/">
   <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta property="og:image:width" content="760">
+  <meta property="og:image:height" content="540">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Paint Calculator (Gallons &amp; Liters) with Door &amp; Window Deductions | BuildMath.site">
-  <meta name="twitter:description" content="Calculate how many gallons or liters of paint you need for interior walls and ceilings, with customizable coats and door/window deductions.">
+  <meta name="twitter:title" content="Paint Calculator — Gallons, Liters &amp; Coats | BuildMath">
+  <meta name="twitter:description" content="Calculate gallons and liters of interior or exterior paint for walls and ceilings with custom coats, spread rates, and opening deductions.">
   <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
@@ -43,7 +46,7 @@
       "@id": "https://buildmath.site/calculators/paint-calculator/#webapp",
       "name": "Paint Calculator — BuildMath.site",
       "url": "https://buildmath.site/calculators/paint-calculator/",
-      "description": "Calculate how many gallons or liters of paint you need for interior walls and ceilings, with customizable coats and door/window deductions.",
+      "description": "Calculate gallons and liters of interior or exterior paint for walls and ceilings with custom coats, spread rates, and opening deductions.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
@@ -60,12 +63,42 @@
       "@type": "WebPage",
       "@id": "https://buildmath.site/calculators/paint-calculator/#webpage",
       "url": "https://buildmath.site/calculators/paint-calculator/",
-      "name": "Paint Calculator (Gallons & Liters) with Door & Window Deductions | BuildMath.site",
-      "description": "Calculate how many gallons or liters of paint you need for interior walls and ceilings, with customizable coats and door/window deductions.",
+      "name": "Paint Calculator — Gallons, Liters & Coats | BuildMath",
+      "description": "Calculate gallons and liters of interior or exterior paint for walls and ceilings with custom coats, spread rates, and opening deductions.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://buildmath.site/#website"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://buildmath.site/calculators/paint-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many coats of paint should I budget for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plan 2 full finish coats for uniform color richness, sheen consistency, and washability. Dramatic color changes or bare drywall often need 1 dedicated primer coat plus 2 finish coats."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much area do standard interior doors and windows deduct?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard interior door deducts roughly 21 sq ft (1.95 m²) and an average residential window deducts about 15 sq ft (1.40 m²)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I round up partial gallons or buy a 5-gallon pail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you need 2.2 gallons, buy 3 single gallons or 2 gallons plus 1 quart. Projects exceeding 4 gallons of the exact same wall sheen usually save money with a 5-gallon (18.9 L) bucket."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -253,6 +286,8 @@
           </div>
         </form>
 
+        
+
         <details class="ft-in-helper">
           <summary>Feet &amp; Inches Quick Decimal Helper (ft' in&quot; &rarr; Decimal ft)</summary>
           <div class="ft-in-grid">
@@ -296,20 +331,31 @@
           <summary>Optional Material Cost Estimator</summary>
           <div class="result-budget-body">
             <div>
-              <label for="mn-unit-price">Unit Price ($ / &euro; / &pound; per recommended unit)</label>
+              <label for="mn-unit-currency">Currency</label>
+              <select id="mn-unit-currency">
+                <option value="$" selected>USD $</option>
+                <option value="€">EUR €</option>
+                <option value="£">GBP £</option>
+                <option value="CAD $">CAD $</option>
+                <option value="MAD ">MAD</option>
+              </select>
+            </div>
+            <div>
+              <label for="mn-unit-price">Unit Price per Recommended Unit</label>
               <input id="mn-unit-price" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 42.50">
             </div>
             <div class="result-budget-total">
               <span>Estimated Material Cost</span>
-              <strong id="mn-budget-total">0.00</strong>
+              <strong id="mn-budget-total">$0.00</strong>
             </div>
           </div>
         </details>
         <details class="job-takeoff-box">
-          <summary class="job-takeoff-head">Saved Job Takeoff List (<span id="mn-job-count">0</span>)</summary>
+          <summary class="job-takeoff-head"><span><span class="job-takeoff-title">Saved Job Takeoff List</span> (<span id="mn-job-count">0</span>)</span></summary>
           <ul id="mn-job-list" class="job-takeoff-items"></ul>
           <div class="job-takeoff-footer">
             <button id="mn-job-copy-all" type="button" class="btn-copy-result">Copy All Items</button>
+            <button id="mn-job-export-csv" type="button" class="btn-share-result">Export CSV</button>
             <button id="mn-job-clear" type="button" class="btn-print-result">Clear List</button>
           </div>
         </details>
@@ -320,7 +366,7 @@
     </div>
 
     <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
-<aside class="mn-ad-zone" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
   <div class="mn-ad-frame">
     <span class="mn-ad-label">Advertisement</span>
     <div class="mn-ad-inner"></div>
@@ -347,15 +393,64 @@ Paint Required = (Net Paintable Area &times; Coats) / Spread Rate</div>
       </ol>
     
 
+        <h2>Quick-Reference Material Chart</h2>
+        <p>Typical Paint Spread Rates by Surface Texture</p>
+        <div class="table-wrap"><table>
+      <thead><tr><th>Wall / Substrate Type</th><th>Imperial Spread Rate</th><th>Metric Spread Rate</th><th>Primer Guidance</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Previously Painted Smooth Drywall</strong></td><td>350–400 sq ft / gal</td><td>8.6–9.8 m² / L</td><td>Spot prime repairs only</td></tr>
+        <tr><td><strong>New Bare Drywall / Skim Coat</strong></td><td>250–300 sq ft / gal</td><td>6.1–7.4 m² / L</td><td>1 coat PVA drywall primer required</td></tr>
+        <tr><td><strong>Light Textured / Orange Peel</strong></td><td>300–350 sq ft / gal</td><td>7.4–8.6 m² / L</td><td>Use 3/8"–1/2" nap roller</td></tr>
+        <tr><td><strong>Rough Masonry / Brick / Stucco</strong></td><td>150–250 sq ft / gal</td><td>3.7–6.1 m² / L</td><td>Block filler + elastomer recommended</td></tr>
+      </tbody>
+    </table></div>
+
         <h2>Practical Tips Before You Buy</h2>
         <ul>
           <li>Bare drywall, plaster, or textured masonry absorbs more paint—use dedicated primer first so finish coats hit label spread rates.</li>
           <li>Deep accent colors or drastic light-to-dark shifts often need an extra coat.</li>
         </ul>
 
+        <h2>Common Estimating Mistakes</h2>
+        <ul>
+          <li>Counting paint-and-primer-in-one cans at full 400 sq ft/gal rates over fresh drywall mud—unprimed gypsum absorbs up to 30% more coating.</li>
+          <li>Forgetting to keep ceiling paint separate (flat ceiling white usually comes in its own dedicated buckets rather than wall eggshell or satin).</li>
+          <li>Underestimating coverage jumps when switching from dark navy/red walls to bright off-white.</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How many coats of paint should I budget for?</summary>
+            <div class="faq-answer">
+              <p>Plan 2 full finish coats for uniform color richness, sheen consistency, and washability. Dramatic color changes or bare drywall often need 1 dedicated primer coat plus 2 finish coats.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>How much area do standard interior doors and windows deduct?</summary>
+            <div class="faq-answer">
+              <p>A standard interior door deducts roughly 21 sq ft (1.95 m²) and an average residential window deducts about 15 sq ft (1.40 m²).</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Should I round up partial gallons or buy a 5-gallon pail?</summary>
+            <div class="faq-answer">
+              <p>If you need 2.2 gallons, buy 3 single gallons or 2 gallons plus 1 quart. Projects exceeding 4 gallons of the exact same wall sheen usually save money with a 5-gallon (18.9 L) bucket.</p>
+            </div>
+          </details>
+        </div>
+
         <div class="callout callout--amber">
           <strong>Approximate Estimate Notice:</strong> All calculations assume standard rectangular/cylindrical geometry and uniform site conditions. Read our <a href="../../legal/disclaimer/index.html">Estimate Disclaimer</a> for full details.
         </div>
+
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorEnd" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </article>
 
       <aside>
@@ -375,6 +470,13 @@ Paint Required = (Net Paintable Area &times; Coats) / Spread Rate</div>
             <li><a href="../../guides/common-diy-measurement-mistakes/index.html">7 Common DIY Measurement Mistakes That Cause Material Shortages</a></li>
           </ul>
         </div>
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--sidebar" data-ad-slot-key="calculatorSidebar" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </aside>
     </div>
   </div>

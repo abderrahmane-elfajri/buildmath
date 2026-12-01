@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
-  <title>BuildMath — Free Construction Calculators &amp; Material Estimators</title>
-  <meta name="description" content="Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use calculators in Imperial and Metric units.">
+  <title>BuildMath — Free Construction Calculators &amp; Estimators</title>
+  <meta name="description" content="Estimate tile, paint, flooring, concrete, gravel, and siding quantities accurately in Imperial and Metric units with free blueprints.">
   <link rel="canonical" href="https://buildmath.site/">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
-  <link rel="alternate icon" type="image/png" href="assets/images/favicon.png">
-  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -18,15 +18,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 
   <meta property="og:site_name" content="BuildMath.site">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="BuildMath — Free Construction Calculators &amp; Material Estimators">
-  <meta property="og:description" content="Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use calculators in Imperial and Metric units.">
+  <meta property="og:title" content="BuildMath — Free Construction Calculators &amp; Estimators">
+  <meta property="og:description" content="Estimate tile, paint, flooring, concrete, gravel, and siding quantities accurately in Imperial and Metric units with free blueprints.">
   <meta property="og:url" content="https://buildmath.site/">
   <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta property="og:image:width" content="760">
+  <meta property="og:image:height" content="540">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BuildMath — Free Construction Calculators &amp; Material Estimators">
-  <meta name="twitter:description" content="Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use calculators in Imperial and Metric units.">
+  <meta name="twitter:title" content="BuildMath — Free Construction Calculators &amp; Estimators">
+  <meta name="twitter:description" content="Estimate tile, paint, flooring, concrete, gravel, and siding quantities accurately in Imperial and Metric units with free blueprints.">
   <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
 
   <link rel="stylesheet" href="assets/css/tokens.css">
@@ -56,18 +59,64 @@
       "description": "Free international home improvement calculators and DIY measurement tutorials.",
       "publisher": {
         "@id": "https://buildmath.site/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://buildmath.site/calculators/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
     },
     {
       "@type": "WebPage",
       "@id": "https://buildmath.site/#webpage",
       "url": "https://buildmath.site/",
-      "name": "BuildMath — Free Construction Calculators & Material Estimators",
-      "description": "Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use calculators in Imperial and Metric units.",
+      "name": "BuildMath — Free Construction Calculators & Estimators",
+      "description": "Estimate tile, paint, flooring, concrete, gravel, and siding quantities accurately in Imperial and Metric units with free blueprints.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://buildmath.site/#website"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://buildmath.site/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are BuildMath calculators free to use for commercial contractors and DIY homeowners?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every calculator and measurement guide on BuildMath.site is completely free to use with no account, login, or subscription required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I switch between feet/inches and metric meters/centimeters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every tool includes an instant Imperial and Metric unit switcher at the top of the workbench, along with a collapsible feet-and-inches decimal helper for tape-measure conversions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do the calculators include waste percentages and round up container counts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Real construction installs incur perimeter cuts, diagonal scrap, pattern repeats, and irregular subgrades. BuildMath lets you configure the waste percentage and rounds material units up to whole boxes, cans, bags, or bundles so you are less likely to run short mid-project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I rely solely on these estimates when ordering structural materials?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use BuildMath results for practical planning and budgeting, then confirm final quantities against manufacturer coverage labels, structural drawings, and local building codes before placing bulk orders."
+          }
+        }
+      ]
     }
   ]
 }
@@ -391,7 +440,7 @@
 
 <div class="container">
   <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
-<aside class="mn-ad-zone" data-ad-slot-key="homeTop" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="homeTop" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
   <div class="mn-ad-frame">
     <span class="mn-ad-label">Advertisement</span>
     <div class="mn-ad-inner"></div>
@@ -601,7 +650,7 @@
     <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
     <div class="card-meta" style="margin-bottom: 0;">
       <span class="pill">Flooring &amp; Surfaces</span>
-      <span>6 min read</span>
+      <span>5 min read</span>
     </div>
   </div>
   <h3 class="card-title"><a href="guides/how-to-measure-a-room-accurately/index.html">How to Measure a Room Accurately for Flooring, Tile, and Paint</a></h3>
@@ -616,7 +665,7 @@
     <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
     <div class="card-meta" style="margin-bottom: 0;">
       <span class="pill">Flooring &amp; Surfaces</span>
-      <span>7 min read</span>
+      <span>5 min read</span>
     </div>
   </div>
   <h3 class="card-title"><a href="guides/understanding-tile-waste-factors/index.html">Understanding Tile Waste Factors by Layout Pattern</a></h3>
@@ -631,7 +680,7 @@
     <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
     <div class="card-meta" style="margin-bottom: 0;">
       <span class="pill">Paint &amp; Walls</span>
-      <span>6 min read</span>
+      <span>5 min read</span>
     </div>
   </div>
   <h3 class="card-title"><a href="guides/how-much-paint-do-i-need/index.html">How Much Paint Do I Need? Coverage Math, Coats, and Surface Porosity</a></h3>
@@ -646,7 +695,7 @@
     <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
     <div class="card-meta" style="margin-bottom: 0;">
       <span class="pill">Concrete &amp; Outdoor</span>
-      <span>7 min read</span>
+      <span>4 min read</span>
     </div>
   </div>
   <h3 class="card-title"><a href="guides/calculating-concrete-bags-for-a-slab/index.html">Calculating Concrete Bags for a Slab: Volume, Yield, and Mixing Margins</a></h3>
@@ -661,7 +710,7 @@
     <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
     <div class="card-meta" style="margin-bottom: 0;">
       <span class="pill">Paint &amp; Walls</span>
-      <span>6 min read</span>
+      <span>4 min read</span>
     </div>
   </div>
   <h3 class="card-title"><a href="guides/wallpaper-pattern-repeat-explained/index.html">Wallpaper Pattern Repeat Explained: Straight Match vs. Drop Match Math</a></h3>
@@ -676,7 +725,7 @@
     <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
     <div class="card-meta" style="margin-bottom: 0;">
       <span class="pill">Concrete &amp; Outdoor</span>
-      <span>6 min read</span>
+      <span>4 min read</span>
     </div>
   </div>
   <h3 class="card-title"><a href="guides/gravel-depth-and-compaction-guide/index.html">Gravel Depth, Compaction Ratios, and Tonnage Estimates for Driveways</a></h3>
@@ -689,6 +738,16 @@
     </div>
   </div>
 </section>
+
+<div class="container">
+  <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="homeBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
+</div>
 
 <section class="section">
   <div class="container">

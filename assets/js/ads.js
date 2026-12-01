@@ -1,8 +1,9 @@
 /**
  * BuildMath.site AdSense Integration Layer
  * - Remains strictly disabled unless config.adsEnabled === true AND valid non-placeholder IDs are provided.
+ * - Prevents TagError on mobile/hidden slots (e.g., .mn-ad-zone--sidebar below 960px).
+ * - Respects Consent Mode v2 & optional strict opt-in gating.
  * - Never renders fake ads or interferes with calculator usability.
- * - Collapses ad containers cleanly when unconfigured, unconsented, or blocked.
  */
 (function () {
   const cfg = window.BuildMathConfig || {};
@@ -27,8 +28,9 @@
     if (!cfg.adsEnabled) return false;
     if (!isValidPublisherId(cfg.adsensePublisherId)) return false;
 
+    const consentCfg = cfg.consent || {};
     const consent = window.BuildMathConsent ? window.BuildMathConsent.getState() : null;
-    if (cfg.consent && cfg.consent.requireConsentForPersonalizedAds) {
+    if (consentCfg.requireExplicitConsentForAnyAds) {
       if (!consent || !consent.decided) return false;
     }
     return true;
@@ -50,16 +52,24 @@
     document.head.appendChild(script);
   }
 
+  function isSidebarHiddenViewport(zone) {
+    if (!zone.classList.contains("mn-ad-zone--sidebar")) return false;
+    return window.matchMedia && window.matchMedia("(max-width: 959px)").matches;
+  }
+
   function activateConfiguredSlots() {
     if (!canServeAds()) {
       disableAllZones();
       return;
     }
 
+    const consentCfg = cfg.consent || {};
     const consent = window.BuildMathConsent ? window.BuildMathConsent.getState() : { advertising: false };
     window.adsbygoogle = window.adsbygoogle || [];
-    if (!consent.advertising) {
+    if (consentCfg.requireConsentForPersonalizedAds !== false && (!consent || !consent.advertising)) {
       window.adsbygoogle.requestNonPersonalizedAds = 1;
+    } else {
+      window.adsbygoogle.requestNonPersonalizedAds = 0;
     }
 
     let activeCount = 0;
@@ -68,13 +78,20 @@
       const slotId = cfg.adSlots ? cfg.adSlots[key] : "";
       const inner = zone.querySelector(".mn-ad-inner");
 
-      if (!isValidSlotId(slotId) || !inner) {
+      if (!isValidSlotId(slotId) || !inner || isSidebarHiddenViewport(zone)) {
         zone.setAttribute("data-ad-state", "disabled");
         zone.hidden = true;
         return;
       }
 
       if (zone.getAttribute("data-ad-state") === "active") return;
+
+      zone.hidden = false;
+      if (window.getComputedStyle(zone).display === "none") {
+        zone.setAttribute("data-ad-state", "disabled");
+        zone.hidden = true;
+        return;
+      }
 
       inner.innerHTML = "";
       const ins = document.createElement("ins");
@@ -88,7 +105,6 @@
       inner.appendChild(ins);
 
       zone.setAttribute("data-ad-state", "active");
-      zone.hidden = false;
       activeCount += 1;
 
       try {

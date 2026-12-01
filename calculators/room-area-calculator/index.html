@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
-  <title>Room Area Calculator — Multi-Zone &amp; L-Shaped Square Footage | BuildMath.site</title>
-  <meta name="description" content="Calculate total square footage and square meters for rectangular, L-shaped, or multi-zone rooms with closets and obstructions.">
+  <title>Room Area Calculator — L-Shape &amp; Zones | BuildMath</title>
+  <meta name="description" content="Calculate total net square footage and square meters for rectangular, L-shaped, alcove, and multi-zone rooms with island deductions.">
   <link rel="canonical" href="https://buildmath.site/calculators/room-area-calculator/">
   <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
-  <link rel="alternate icon" type="image/png" href="../../assets/images/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../../assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/apple-touch-icon.png">
   <link rel="manifest" href="../../site.webmanifest">
   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -18,15 +18,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 
   <meta property="og:site_name" content="BuildMath.site">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Room Area Calculator — Multi-Zone &amp; L-Shaped Square Footage | BuildMath.site">
-  <meta property="og:description" content="Calculate total square footage and square meters for rectangular, L-shaped, or multi-zone rooms with closets and obstructions.">
+  <meta property="og:title" content="Room Area Calculator — L-Shape &amp; Zones | BuildMath">
+  <meta property="og:description" content="Calculate total net square footage and square meters for rectangular, L-shaped, alcove, and multi-zone rooms with island deductions.">
   <meta property="og:url" content="https://buildmath.site/calculators/room-area-calculator/">
   <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta property="og:image:width" content="760">
+  <meta property="og:image:height" content="540">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Room Area Calculator — Multi-Zone &amp; L-Shaped Square Footage | BuildMath.site">
-  <meta name="twitter:description" content="Calculate total square footage and square meters for rectangular, L-shaped, or multi-zone rooms with closets and obstructions.">
+  <meta name="twitter:title" content="Room Area Calculator — L-Shape &amp; Zones | BuildMath">
+  <meta name="twitter:description" content="Calculate total net square footage and square meters for rectangular, L-shaped, alcove, and multi-zone rooms with island deductions.">
   <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
@@ -43,7 +46,7 @@
       "@id": "https://buildmath.site/calculators/room-area-calculator/#webapp",
       "name": "Room Area Calculator — BuildMath.site",
       "url": "https://buildmath.site/calculators/room-area-calculator/",
-      "description": "Calculate total square footage and square meters for rectangular, L-shaped, or multi-zone rooms with closets and obstructions.",
+      "description": "Calculate total net square footage and square meters for rectangular, L-shaped, alcove, and multi-zone rooms with island deductions.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
@@ -60,12 +63,42 @@
       "@type": "WebPage",
       "@id": "https://buildmath.site/calculators/room-area-calculator/#webpage",
       "url": "https://buildmath.site/calculators/room-area-calculator/",
-      "name": "Room Area Calculator — Multi-Zone & L-Shaped Square Footage | BuildMath.site",
-      "description": "Calculate total square footage and square meters for rectangular, L-shaped, or multi-zone rooms with closets and obstructions.",
+      "name": "Room Area Calculator — L-Shape & Zones | BuildMath",
+      "description": "Calculate total net square footage and square meters for rectangular, L-shaped, alcove, and multi-zone rooms with island deductions.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://buildmath.site/#website"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://buildmath.site/calculators/room-area-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I measure an L-shaped room cleanly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Split the floor plan along an imaginary straight line into two separate non-overlapping rectangles (Zone 1 and Zone 2), enter both into the Room Area Calculator, and add closets as Zone 3."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should kitchen islands be entered as deductions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only deduct fixed cabinets, islands, or fireplace hearths if flooring/tile stops cleanly at their perimeter trim rather than running underneath."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add extra waste percentage on top of room area?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep your Room Area Calculator output strictly net, then pass that net area into our Tile, Flooring, or Insulation calculators where trade waste percentages are applied once."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -195,6 +228,15 @@
           </div>
         </form>
 
+        <div class="room-handoff-bar">
+          <span class="room-handoff-title">Use Area In Another Calculator</span>
+          <div class="room-handoff-links">
+            <a id="bm-handoff-tile" class="btn btn--ghost btn--sm" href="../../calculators/tile-calculator/index.html">Apply to Tile</a>
+            <a id="bm-handoff-flooring" class="btn btn--ghost btn--sm" href="../../calculators/flooring-calculator/index.html">Apply to Flooring</a>
+            <a id="bm-handoff-insulation" class="btn btn--ghost btn--sm" href="../../calculators/insulation-calculator/index.html">Apply to Insulation</a>
+          </div>
+        </div>
+
         <details class="ft-in-helper">
           <summary>Feet &amp; Inches Quick Decimal Helper (ft' in&quot; &rarr; Decimal ft)</summary>
           <div class="ft-in-grid">
@@ -238,20 +280,31 @@
           <summary>Optional Material Cost Estimator</summary>
           <div class="result-budget-body">
             <div>
-              <label for="mn-unit-price">Unit Price ($ / &euro; / &pound; per recommended unit)</label>
+              <label for="mn-unit-currency">Currency</label>
+              <select id="mn-unit-currency">
+                <option value="$" selected>USD $</option>
+                <option value="€">EUR €</option>
+                <option value="£">GBP £</option>
+                <option value="CAD $">CAD $</option>
+                <option value="MAD ">MAD</option>
+              </select>
+            </div>
+            <div>
+              <label for="mn-unit-price">Unit Price per Recommended Unit</label>
               <input id="mn-unit-price" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 42.50">
             </div>
             <div class="result-budget-total">
               <span>Estimated Material Cost</span>
-              <strong id="mn-budget-total">0.00</strong>
+              <strong id="mn-budget-total">$0.00</strong>
             </div>
           </div>
         </details>
         <details class="job-takeoff-box">
-          <summary class="job-takeoff-head">Saved Job Takeoff List (<span id="mn-job-count">0</span>)</summary>
+          <summary class="job-takeoff-head"><span><span class="job-takeoff-title">Saved Job Takeoff List</span> (<span id="mn-job-count">0</span>)</span></summary>
           <ul id="mn-job-list" class="job-takeoff-items"></ul>
           <div class="job-takeoff-footer">
             <button id="mn-job-copy-all" type="button" class="btn-copy-result">Copy All Items</button>
+            <button id="mn-job-export-csv" type="button" class="btn-share-result">Export CSV</button>
             <button id="mn-job-clear" type="button" class="btn-print-result">Clear List</button>
           </div>
         </details>
@@ -262,7 +315,7 @@
     </div>
 
     <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
-<aside class="mn-ad-zone" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
   <div class="mn-ad-frame">
     <span class="mn-ad-label">Advertisement</span>
     <div class="mn-ad-inner"></div>
@@ -287,15 +340,64 @@
       </ol>
     
 
+        <h2>Quick-Reference Material Chart</h2>
+        <p>Common Residential Room Footprints &amp; Metric Equivalents</p>
+        <div class="table-wrap"><table>
+      <thead><tr><th>Typical Space</th><th>Common Dimensions</th><th>Imperial Area</th><th>Metric Area</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Powder Room / Half Bath</strong></td><td>5 &times; 8 ft</td><td>40 sq ft</td><td>3.72 m²</td></tr>
+        <tr><td><strong>Standard Bedroom</strong></td><td>12 &times; 10 ft</td><td>120 sq ft</td><td>11.15 m²</td></tr>
+        <tr><td><strong>Primary Suite + Alcove</strong></td><td>(14 &times; 12) + (6 &times; 5) ft</td><td>210 sq ft</td><td>19.51 m²</td></tr>
+        <tr><td><strong>Two-Car Garage</strong></td><td>20 &times; 22 ft</td><td>440 sq ft</td><td>40.88 m²</td></tr>
+      </tbody>
+    </table></div>
+
         <h2>Practical Tips Before You Buy</h2>
         <ul>
           <li>Sketch your floor plan on paper first and label each rectangle so nothing is counted twice.</li>
           <li>Keep kitchen islands as deductions only if flooring will not run underneath them.</li>
         </ul>
 
+        <h2>Common Estimating Mistakes</h2>
+        <ul>
+          <li>Overlapping Zone 1 and Zone 2 rectangles at inside L-corners—mark masking tape on the floor so shared corners aren't counted twice.</li>
+          <li>Deducting built-in islands or vanities when installers actually plan to run continuous flooring or tile underneath.</li>
+          <li>Entering inches directly after a decimal point (e.g., typing 12.6 for 12 ft 6 in instead of 12.5 ft).</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How do I measure an L-shaped room cleanly?</summary>
+            <div class="faq-answer">
+              <p>Split the floor plan along an imaginary straight line into two separate non-overlapping rectangles (Zone 1 and Zone 2), enter both into the Room Area Calculator, and add closets as Zone 3.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Should kitchen islands be entered as deductions?</summary>
+            <div class="faq-answer">
+              <p>Only deduct fixed cabinets, islands, or fireplace hearths if flooring/tile stops cleanly at their perimeter trim rather than running underneath.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Can I add extra waste percentage on top of room area?</summary>
+            <div class="faq-answer">
+              <p>Keep your Room Area Calculator output strictly net, then pass that net area into our Tile, Flooring, or Insulation calculators where trade waste percentages are applied once.</p>
+            </div>
+          </details>
+        </div>
+
         <div class="callout callout--amber">
           <strong>Approximate Estimate Notice:</strong> All calculations assume standard rectangular/cylindrical geometry and uniform site conditions. Read our <a href="../../legal/disclaimer/index.html">Estimate Disclaimer</a> for full details.
         </div>
+
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorEnd" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </article>
 
       <aside>
@@ -315,6 +417,13 @@
             <li><a href="../../guides/imperial-vs-metric-home-improvement-conversions/index.html">Imperial vs. Metric Home Improvement Conversions: A Practical Field Reference</a></li>
           </ul>
         </div>
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--sidebar" data-ad-slot-key="calculatorSidebar" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </aside>
     </div>
   </div>

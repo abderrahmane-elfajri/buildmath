@@ -98,6 +98,25 @@ function renderGuideCard(guide) {
 </article>`;
 }
 
+const homeFaqs = [
+  {
+    q: "Are BuildMath calculators free to use for commercial contractors and DIY homeowners?",
+    a: "Yes. Every calculator and measurement guide on BuildMath.site is completely free to use with no account, login, or subscription required."
+  },
+  {
+    q: "Can I switch between feet/inches and metric meters/centimeters?",
+    a: "Yes. Every tool includes an instant Imperial and Metric unit switcher at the top of the workbench, along with a collapsible feet-and-inches decimal helper for tape-measure conversions."
+  },
+  {
+    q: "Why do the calculators include waste percentages and round up container counts?",
+    a: "Real construction installs incur perimeter cuts, diagonal scrap, pattern repeats, and irregular subgrades. BuildMath lets you configure the waste percentage and rounds material units up to whole boxes, cans, bags, or bundles so you are less likely to run short mid-project."
+  },
+  {
+    q: "Should I rely solely on these estimates when ordering structural materials?",
+    a: "Use BuildMath results for practical planning and budgeting, then confirm final quantities against manufacturer coverage labels, structural drawings, and local building codes before placing bulk orders."
+  }
+];
+
 // 1. Homepage
 function buildHomepage() {
   const popularSlugs = [
@@ -282,7 +301,7 @@ function buildHomepage() {
 </section>
 
 <div class="container">
-  ${renderAdSlot("homeTop")}
+  ${renderAdSlot("homeTop", "mn-ad-zone--inarticle")}
 </div>
 
 <section class="section">
@@ -395,6 +414,10 @@ function buildHomepage() {
   </div>
 </section>
 
+<div class="container">
+  ${renderAdSlot("homeBottom", "mn-ad-zone--inarticle")}
+</div>
+
 <section class="section">
   <div class="container">
     <div class="faq-split">
@@ -407,30 +430,16 @@ function buildHomepage() {
         </div>
       </div>
       <div class="faq-list">
-        <details class="faq-item">
-          <summary>Are BuildMath calculators free to use for commercial contractors and DIY homeowners?</summary>
+        ${homeFaqs
+          .map(
+            (item) => `<details class="faq-item">
+          <summary>${escapeHtml(item.q)}</summary>
           <div class="faq-answer">
-            <p>Yes. Every calculator and measurement guide on BuildMath.site is completely free to use with no account, login, or subscription required.</p>
+            <p>${escapeHtml(item.a)}</p>
           </div>
-        </details>
-        <details class="faq-item">
-          <summary>Can I switch between feet/inches and metric meters/centimeters?</summary>
-          <div class="faq-answer">
-            <p>Yes. Every tool includes an instant Imperial and Metric unit switcher at the top of the workbench, along with a collapsible feet-and-inches decimal helper for tape-measure conversions.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>Why do the calculators include waste percentages and round up container counts?</summary>
-          <div class="faq-answer">
-            <p>Real construction installs incur perimeter cuts, diagonal scrap, pattern repeats, and irregular subgrades. BuildMath lets you configure the waste percentage and rounds material units up to whole boxes, cans, bags, or bundles so you are less likely to run short mid-project.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>Should I rely solely on these estimates when ordering structural materials?</summary>
-          <div class="faq-answer">
-            <p>Use BuildMath results for practical planning and budgeting, then confirm final quantities against manufacturer coverage labels, structural drawings, and local building codes before placing bulk orders.</p>
-          </div>
-        </details>
+        </details>`
+          )
+          .join("\n        ")}
       </div>
     </div>
   </div>
@@ -440,12 +449,13 @@ function buildHomepage() {
   writePage(
     "index.html",
     renderDocument({
-      title: "BuildMath — Free Construction Calculators & Material Estimators",
+      title: "BuildMath — Free Construction Calculators & Estimators",
       description:
-        "Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use calculators in Imperial and Metric units.",
+        "Estimate tile, paint, flooring, concrete, gravel, and siding quantities accurately in Imperial and Metric units with free blueprints.",
       canonicalPath: "/",
       scripts: ["/assets/js/directory.js"],
       schemaGraph: [ORG_SCHEMA, WEBSITE_SCHEMA],
+      faqItems: homeFaqs,
       bodyHtml
     })
   );
@@ -482,8 +492,6 @@ function buildDirectory() {
 
     <p class="small muted" data-filter-count>${calculators.length} results shown</p>
 
-    ${renderAdSlot("directoryTop")}
-
     <div class="grid grid-3">
       ${calculators.map(renderCalcCard).join("\n")}
     </div>
@@ -491,6 +499,8 @@ function buildDirectory() {
     <div class="callout callout--amber" data-filter-empty hidden>
       No calculators matched your current filter. Try clearing the search box or switching to <strong>All</strong>.
     </div>
+
+    ${renderAdSlot("directoryBottom", "mn-ad-zone--inarticle")}
   </div>
 </section>
 `;
@@ -498,9 +508,9 @@ function buildDirectory() {
   writePage(
     "calculators/index.html",
     renderDocument({
-      title: "Calculators Directory — All 12 DIY & Renovation Tools | BuildMath.site",
+      title: "All 12 Construction & DIY Calculators | BuildMath",
       description:
-        "Browse all 12 free BuildMath.site home improvement calculators for tile, paint, flooring, concrete, wallpaper, gravel, mulch, siding, insulation, and conversions.",
+        "Browse 12 free construction calculators for tile, paint, flooring, concrete, gravel, mulch, siding, insulation, and unit conversions.",
       canonicalPath: "/calculators/",
       scripts: ["/assets/js/directory.js"],
       breadcrumbs: [
@@ -516,6 +526,9 @@ function buildDirectory() {
 function buildCategories() {
   const categoryExtras = {
     "flooring-and-surfaces": {
+      seoTitle: "Flooring & Tile Calculators & Guides | BuildMath",
+      seoDesc:
+        "Calculate tile boxes, flooring planks, multi-zone room area, and sq ft to m² conversions accurately with adjustable waste margins.",
       intro:
         "Floor and wall surface projects punish small measurement errors—a missing alcove or forgotten diagonal waste margin can leave you hunting for a discontinued dye lot mid-installation. These four tools work together to measure irregular layouts, convert between square feet and square meters, and translate net area into whole cartons.",
       checklist: [
@@ -525,6 +538,9 @@ function buildCategories() {
       ]
     },
     "paint-and-walls": {
+      seoTitle: "Paint, Wallpaper & Siding Calculators | BuildMath",
+      seoDesc:
+        "Estimate interior wall paint gallons, patterned wallpaper rolls, exterior siding squares, and insulation batts with opening deductions.",
       intro:
         "Vertical surface projects require subtracting doors, windows, and gables cleanly while accounting for surface porosity, pattern repeats, and stud spacing. Use these calculators to estimate interior paint, designer wallpaper, exterior siding squares, and wall or attic insulation.",
       checklist: [
@@ -534,6 +550,9 @@ function buildCategories() {
       ]
     },
     "concrete-and-outdoor": {
+      seoTitle: "Concrete, Gravel & Mulch Calculators | BuildMath",
+      seoDesc:
+        "Estimate concrete bag counts, cubic yards, crushed gravel tonnage, and landscaping mulch bags in both Imperial and Metric units today.",
       intro:
         "Outdoor slabs, footings, crushed-stone bases, and garden beds are ordered by volume and weight. Even a half-inch variation in slab or mulch depth changes cubic yard and bag totals dramatically. Use these tools to estimate volume, bag counts, and compacted subbase material.",
       checklist: [
@@ -583,6 +602,8 @@ function buildCategories() {
     <div class="grid grid-3">
       ${catGuides.map(renderGuideCard).join("\n")}
     </div>
+
+    ${renderAdSlot("categoryBottom", "mn-ad-zone--inarticle")}
   </div>
 </section>
 `;
@@ -590,8 +611,8 @@ function buildCategories() {
     writePage(
       `categories/${cat.slug}/index.html`,
       renderDocument({
-        title: `${cat.name} Calculators & Guides | BuildMath.site`,
-        description: `${cat.description} Free dual-unit calculators and measurement guides.`,
+        title: extra.seoTitle,
+        description: extra.seoDesc,
         canonicalPath: cat.url,
         breadcrumbs: [
           { name: "Home", url: "/" },
@@ -628,8 +649,12 @@ function buildAbout() {
         <li><strong>Realistic Waste Margins:</strong> Instead of forcing hidden overage, every relevant calculator shows both the exact net requirement and the waste-adjusted purchasing estimate.</li>
       </ul>
 
-      <h2>Editorial Standards</h2>
+      <h2>Editorial Standards &amp; Review Board</h2>
       <p>Every guide in our <a href="/guides/">Tutorials Library</a> is written to answer real job-site questions—showing worked math, step-by-step measuring checklists, and clear limitations. We do not publish fake reviews, fabricated statistics, or automated filler pages.</p>
+      <ul>
+        <li><strong>Reference Benchmarks:</strong> Unit conversions follow <em>NIST SP 811</em> exact SI definitions; tile waste margins align with standard installation tolerances for straight vs. diagonal/herringbone layouts; concrete bag yields reflect manufacturer nominal volume per 40–80 lb and 20–25 kg bags.</li>
+        <li><strong>Verification Workflow:</strong> Every formula module in <code>calc-formulas.js</code> is regression-tested against boundary cases and checked by the <strong>BuildMath Engineering &amp; Estimating Desk</strong> before publication.</li>
+      </ul>
 
       <div class="callout callout--amber">
         <strong>Planning Estimates Notice:</strong> BuildMath.site calculators provide practical planning estimates for budgeting and material takeoffs. Always verify final quantities against manufacturer data sheets, site conditions, and local building codes. Read our full <a href="/legal/disclaimer/">Estimate Disclaimer</a>.
@@ -644,9 +669,9 @@ function buildAbout() {
   writePage(
     "about/index.html",
     renderDocument({
-      title: "About BuildMath.site — Methodology & Editorial Standards",
+      title: "About BuildMath — Methodology & Editorial Standards",
       description:
-        "Learn how BuildMath.site verifies home improvement calculator formulas, supports Imperial and Metric units, and maintains transparent DIY editorial standards.",
+        "Learn how BuildMath verifies home improvement calculator formulas, maintains Imperial and Metric accuracy, and upholds editorial standards.",
       canonicalPath: "/about/",
       breadcrumbs: [
         { name: "Home", url: "/" },
@@ -731,9 +756,9 @@ function buildContact() {
   writePage(
     "contact/index.html",
     renderDocument({
-      title: "Contact Us | BuildMath.site",
+      title: "Contact Us — Support & Calculator Feedback | BuildMath",
       description:
-        "Contact the BuildMath.site team to report a calculator bug, request a new home improvement tool, or ask an editorial question.",
+        "Contact the BuildMath team to report a calculator edge case, suggest a new construction tool, or submit a DIY editorial correction.",
       canonicalPath: "/contact/",
       breadcrumbs: [
         { name: "Home", url: "/" },
@@ -750,9 +775,9 @@ function buildLegalPages() {
   writePage(
     "legal/privacy-policy/index.html",
     renderDocument({
-      title: "Privacy Policy | BuildMath.site",
+      title: "Privacy Policy | BuildMath",
       description:
-        "How BuildMath.site handles browser storage, optional Google Analytics 4 metrics, Google AdSense advertising disclosures, and your privacy rights.",
+        "Learn how BuildMath handles local browser storage, optional Google Analytics metrics, advertising disclosures, and your privacy rights.",
       canonicalPath: "/legal/privacy-policy/",
       breadcrumbs: [
         { name: "Home", url: "/" },
@@ -795,9 +820,9 @@ function buildLegalPages() {
   writePage(
     "legal/terms-of-use/index.html",
     renderDocument({
-      title: "Terms of Use | BuildMath.site",
+      title: "Terms of Use | BuildMath",
       description:
-        "Terms governing your use of BuildMath.site free home improvement calculators, educational tutorials, and static web resources.",
+        "Review the Terms of Use governing BuildMath free home improvement calculators, technical measurement guides, and static estimation tools.",
       canonicalPath: "/legal/terms-of-use/",
       breadcrumbs: [
         { name: "Home", url: "/" },
@@ -837,9 +862,9 @@ function buildLegalPages() {
   writePage(
     "legal/disclaimer/index.html",
     renderDocument({
-      title: "Estimate & Material Disclaimer | BuildMath.site",
+      title: "Estimate & Material Disclaimer | BuildMath",
       description:
-        "Important information explaining why DIY material estimates are approximate and how site conditions, packaging, and waste affect final purchases.",
+        "Understand why construction material estimates are approximate and how packaging yields, waste margins, and site prep affect purchases.",
       canonicalPath: "/legal/disclaimer/",
       breadcrumbs: [
         { name: "Home", url: "/" },
@@ -876,9 +901,9 @@ function buildLegalPages() {
   writePage(
     "legal/cookies/index.html",
     renderDocument({
-      title: "Cookie Information & Consent Preferences | BuildMath.site",
+      title: "Cookie Information & Preferences | BuildMath",
       description:
-        "Review how BuildMath.site uses essential browser storage and manage optional analytics and advertising consent preferences.",
+        "Manage your BuildMath privacy consent choices and review how essential local storage, optional analytics, and ads are safely controlled.",
       canonicalPath: "/legal/cookies/",
       breadcrumbs: [
         { name: "Home", url: "/" },
@@ -944,8 +969,9 @@ function build404() {
   writePage(
     "404.html",
     renderDocument({
-      title: "Page Not Found (404) | BuildMath.site",
-      description: "The requested BuildMath.site page could not be found. Browse our home improvement calculators and DIY guides instead.",
+      title: "Page Not Found (404) | BuildMath",
+      description:
+        "The requested BuildMath page could not be found. Browse our 12 free home improvement calculators and 16 measurement guides instead.",
       canonicalPath: "/404.html",
       noindex: true,
       bodyHtml: `

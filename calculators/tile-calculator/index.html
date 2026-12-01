@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
-  <title>Tile Calculator (Imperial &amp; Metric) — Boxes, Tiles &amp; Waste | BuildMath.site</title>
-  <meta name="description" content="Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.">
+  <title>Tile Calculator — Tiles, Boxes &amp; Waste | BuildMath</title>
+  <meta name="description" content="Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.">
   <link rel="canonical" href="https://buildmath.site/calculators/tile-calculator/">
   <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
-  <link rel="alternate icon" type="image/png" href="../../assets/images/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../../assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/apple-touch-icon.png">
   <link rel="manifest" href="../../site.webmanifest">
   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -18,15 +18,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 
   <meta property="og:site_name" content="BuildMath.site">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Tile Calculator (Imperial &amp; Metric) — Boxes, Tiles &amp; Waste | BuildMath.site">
-  <meta property="og:description" content="Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.">
+  <meta property="og:title" content="Tile Calculator — Tiles, Boxes &amp; Waste | BuildMath">
+  <meta property="og:description" content="Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.">
   <meta property="og:url" content="https://buildmath.site/calculators/tile-calculator/">
   <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta property="og:image:width" content="760">
+  <meta property="og:image:height" content="540">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Tile Calculator (Imperial &amp; Metric) — Boxes, Tiles &amp; Waste | BuildMath.site">
-  <meta name="twitter:description" content="Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.">
+  <meta name="twitter:title" content="Tile Calculator — Tiles, Boxes &amp; Waste | BuildMath">
+  <meta name="twitter:description" content="Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.">
   <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
@@ -43,7 +46,7 @@
       "@id": "https://buildmath.site/calculators/tile-calculator/#webapp",
       "name": "Tile Calculator — BuildMath.site",
       "url": "https://buildmath.site/calculators/tile-calculator/",
-      "description": "Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.",
+      "description": "Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
@@ -60,12 +63,42 @@
       "@type": "WebPage",
       "@id": "https://buildmath.site/calculators/tile-calculator/#webpage",
       "url": "https://buildmath.site/calculators/tile-calculator/",
-      "name": "Tile Calculator (Imperial & Metric) — Boxes, Tiles & Waste | BuildMath.site",
-      "description": "Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.",
+      "name": "Tile Calculator — Tiles, Boxes & Waste | BuildMath",
+      "description": "Calculate exact tile counts, carton quantities, grout-joint allowances, and pattern waste percentages for floors, walls, and backsplashes.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://buildmath.site/#website"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://buildmath.site/calculators/tile-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much extra tile should I order for waste and spares?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Order 10% extra for standard straight grid layouts, 12% for running-bond staggered rows, and 15%–20% for diagonal, herringbone, or large-format 24×48 inch planks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does grout line width change the tile count significantly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes for small formats like 3×6 inch subway or mosaic sheets, where a 1/8 inch (3 mm) joint adds 4%–8% spacing; on large 24×24 inch tiles the difference is minor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I check square footage or piece count on tile cartons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Always verify both printed square footage/meters and piece count on the actual carton label before checkout, then round up to full cartons."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -239,6 +272,8 @@
           </div>
         </form>
 
+        
+
         <details class="ft-in-helper">
           <summary>Feet &amp; Inches Quick Decimal Helper (ft' in&quot; &rarr; Decimal ft)</summary>
           <div class="ft-in-grid">
@@ -282,20 +317,31 @@
           <summary>Optional Material Cost Estimator</summary>
           <div class="result-budget-body">
             <div>
-              <label for="mn-unit-price">Unit Price ($ / &euro; / &pound; per recommended unit)</label>
+              <label for="mn-unit-currency">Currency</label>
+              <select id="mn-unit-currency">
+                <option value="$" selected>USD $</option>
+                <option value="€">EUR €</option>
+                <option value="£">GBP £</option>
+                <option value="CAD $">CAD $</option>
+                <option value="MAD ">MAD</option>
+              </select>
+            </div>
+            <div>
+              <label for="mn-unit-price">Unit Price per Recommended Unit</label>
               <input id="mn-unit-price" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 42.50">
             </div>
             <div class="result-budget-total">
               <span>Estimated Material Cost</span>
-              <strong id="mn-budget-total">0.00</strong>
+              <strong id="mn-budget-total">$0.00</strong>
             </div>
           </div>
         </details>
         <details class="job-takeoff-box">
-          <summary class="job-takeoff-head">Saved Job Takeoff List (<span id="mn-job-count">0</span>)</summary>
+          <summary class="job-takeoff-head"><span><span class="job-takeoff-title">Saved Job Takeoff List</span> (<span id="mn-job-count">0</span>)</span></summary>
           <ul id="mn-job-list" class="job-takeoff-items"></ul>
           <div class="job-takeoff-footer">
             <button id="mn-job-copy-all" type="button" class="btn-copy-result">Copy All Items</button>
+            <button id="mn-job-export-csv" type="button" class="btn-share-result">Export CSV</button>
             <button id="mn-job-clear" type="button" class="btn-print-result">Clear List</button>
           </div>
         </details>
@@ -306,7 +352,7 @@
     </div>
 
     <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
-<aside class="mn-ad-zone" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
   <div class="mn-ad-frame">
     <span class="mn-ad-label">Advertisement</span>
     <div class="mn-ad-inner"></div>
@@ -335,15 +381,65 @@ Boxes Needed = ceil(Tiles Needed / Tiles per Box)</div>
       </ol>
     
 
+        <h2>Quick-Reference Material Chart</h2>
+        <p>Common Tile Sizes &amp; Typical Carton Coverage</p>
+        <div class="table-wrap"><table>
+      <thead><tr><th>Nominal Tile Size</th><th>Metric Equivalent</th><th>Approx. Area / Tile</th><th>Suggested Waste %</th></tr></thead>
+      <tbody>
+        <tr><td><strong>12 &times; 12 in</strong></td><td>30 &times; 30 cm</td><td>1.00 sq ft (0.09 m²)</td><td>10% straight / 15% diagonal</td></tr>
+        <tr><td><strong>12 &times; 24 in</strong></td><td>30 &times; 60 cm</td><td>2.00 sq ft (0.18 m²)</td><td>10%–15% staggered brick</td></tr>
+        <tr><td><strong>18 &times; 18 in</strong></td><td>45 &times; 45 cm</td><td>2.25 sq ft (0.20 m²)</td><td>12%–15%</td></tr>
+        <tr><td><strong>24 &times; 24 in</strong></td><td>60 &times; 60 cm</td><td>4.00 sq ft (0.36 m²)</td><td>15% large-format rooms</td></tr>
+        <tr><td><strong>3 &times; 6 in Subway</strong></td><td>7.5 &times; 15 cm</td><td>0.125 sq ft (0.011 m²)</td><td>10% grid / 15%–20% herringbone</td></tr>
+      </tbody>
+    </table></div>
+
         <h2>Practical Tips Before You Buy</h2>
         <ul>
           <li>Always buy an extra box or keep spare tiles from the same dye lot for future repairs.</li>
           <li>Large-format planks (such as 24 &times; 48 in) create larger offcuts in narrow rooms—consider 15% waste.</li>
         </ul>
 
+        <h2>Common Estimating Mistakes</h2>
+        <ul>
+          <li>Ordering exact net area without adding perimeter cut waste (even square rooms waste 5%–10% on edge rips).</li>
+          <li>Assuming a nominal '12×24 in' box contains exactly 2.00 sq ft per tile—European metric molds often pack 15.5 sq ft per box rather than 16 sq ft.</li>
+          <li>Mixing boxes from different production dye lots or caliber batches, which creates visible shade lines across wide floors.</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How much extra tile should I order for waste and spares?</summary>
+            <div class="faq-answer">
+              <p>Order 10% extra for standard straight grid layouts, 12% for running-bond staggered rows, and 15%–20% for diagonal, herringbone, or large-format 24×48 inch planks.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Does grout line width change the tile count significantly?</summary>
+            <div class="faq-answer">
+              <p>Yes for small formats like 3×6 inch subway or mosaic sheets, where a 1/8 inch (3 mm) joint adds 4%–8% spacing; on large 24×24 inch tiles the difference is minor.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Should I check square footage or piece count on tile cartons?</summary>
+            <div class="faq-answer">
+              <p>Always verify both printed square footage/meters and piece count on the actual carton label before checkout, then round up to full cartons.</p>
+            </div>
+          </details>
+        </div>
+
         <div class="callout callout--amber">
           <strong>Approximate Estimate Notice:</strong> All calculations assume standard rectangular/cylindrical geometry and uniform site conditions. Read our <a href="../../legal/disclaimer/index.html">Estimate Disclaimer</a> for full details.
         </div>
+
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorEnd" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </article>
 
       <aside>
@@ -363,6 +459,13 @@ Boxes Needed = ceil(Tiles Needed / Tiles per Box)</div>
             <li><a href="../../guides/preparing-accurate-material-takeoffs-for-contractors/index.html">Preparing Clean Material Takeoffs for Multi-Room Renovations</a></li>
           </ul>
         </div>
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--sidebar" data-ad-slot-key="calculatorSidebar" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </aside>
     </div>
   </div>

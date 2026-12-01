@@ -254,7 +254,17 @@
     const launchConcrete = document.getElementById("bm-launch-concrete");
     const launchPaint = document.getElementById("bm-launch-paint");
 
+    const UNIT_STORAGE_KEY = "bm_unit_v1";
     let heroUnit = "imperial";
+    try {
+      const savedUnit = window.localStorage.getItem(UNIT_STORAGE_KEY);
+      if (savedUnit === "metric" || savedUnit === "imperial") heroUnit = savedUnit;
+    } catch {}
+    if (heroUnit === "metric") {
+      if (lenEl) lenEl.value = "4.2";
+      if (widEl) widEl.value = "3.6";
+      unitBtns.forEach((b) => b.setAttribute("aria-pressed", b.getAttribute("data-hero-unit") === "metric" ? "true" : "false"));
+    }
     const presetBtns = Array.from(widget.querySelectorAll(".hero-preset-btn"));
 
     presetBtns.forEach((btn) => {
@@ -345,6 +355,7 @@
           if (widEl) widEl.value = (currW / 0.3048).toFixed(1);
         }
         heroUnit = next;
+        try { window.localStorage.setItem(UNIT_STORAGE_KEY, heroUnit); } catch {}
         unitBtns.forEach((b) => b.setAttribute("aria-pressed", b.getAttribute("data-hero-unit") === heroUnit ? "true" : "false"));
         updateQuickTakeoff();
       });

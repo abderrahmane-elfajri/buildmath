@@ -92,7 +92,28 @@
     }
   }
 
-  function applyConsentState(state) {
+  function syncGoogleConsentMode(state, isInitial = false) {
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag !== "function") {
+      window.gtag = function () {
+        window.dataLayer.push(arguments);
+      };
+    }
+    const payload = {
+      ad_storage: state.advertising ? "granted" : "denied",
+      ad_user_data: state.advertising ? "granted" : "denied",
+      ad_personalization: state.advertising ? "granted" : "denied",
+      analytics_storage: state.analytics ? "granted" : "denied"
+    };
+    if (isInitial) {
+      window.gtag("consent", "default", { ...payload, wait_for_update: 500 });
+    } else {
+      window.gtag("consent", "update", payload);
+    }
+  }
+
+  function applyConsentState(state, isInitial = false) {
+    syncGoogleConsentMode(state, isInitial);
     syncUiInputs(state);
     maybeLoadGa4(state);
   }
@@ -201,7 +222,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     const state = readState();
     bindUi();
-    applyConsentState(state);
+    applyConsentState(state, true);
     showBannerIfNeeded(state);
   });
 

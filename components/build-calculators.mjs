@@ -1,4 +1,5 @@
 import { escapeHtml, loadData, renderAdSlot, renderDocument, writePage } from "./layout.mjs";
+import { calculatorExtras } from "./calculator-extras.mjs";
 
 const calculators = loadData("calculators");
 const guides = loadData("guides");
@@ -1001,6 +1002,7 @@ function enrichFormWithPresets(formHtml, slug) {
 
 calculators.forEach((calc) => {
   const spec = calculatorSpecs[calc.slug];
+  const extra = calculatorExtras[calc.slug] || {};
   if (!spec) throw new Error(`Missing spec for ${calc.slug}`);
 
   const relatedCalcsHtml = (calc.relatedCalculators || [])
@@ -1014,6 +1016,49 @@ calculators.forEach((calc) => {
     .filter(Boolean)
     .map((g) => `<li><a href="${g.url}">${escapeHtml(g.title)}</a></li>`)
     .join("\n            ");
+
+  const roomHandoffHtml =
+    calc.slug === "room-area-calculator"
+      ? `<div class="room-handoff-bar">
+          <span class="room-handoff-title">Use Area In Another Calculator</span>
+          <div class="room-handoff-links">
+            <a id="bm-handoff-tile" class="btn btn--ghost btn--sm" href="/calculators/tile-calculator/">Apply to Tile</a>
+            <a id="bm-handoff-flooring" class="btn btn--ghost btn--sm" href="/calculators/flooring-calculator/">Apply to Flooring</a>
+            <a id="bm-handoff-insulation" class="btn btn--ghost btn--sm" href="/calculators/insulation-calculator/">Apply to Insulation</a>
+          </div>
+        </div>`
+      : "";
+
+  const chartSectionHtml = extra.chartHtml
+    ? `<h2>Quick-Reference Material Chart</h2>
+        <p>${escapeHtml(extra.chartTitle || "Reference specifications")}</p>
+        ${extra.chartHtml}`
+    : "";
+
+  const mistakesSectionHtml =
+    extra.mistakes && extra.mistakes.length
+      ? `<h2>Common Estimating Mistakes</h2>
+        <ul>
+          ${extra.mistakes.map((m) => `<li>${escapeHtml(m)}</li>`).join("\n          ")}
+        </ul>`
+      : "";
+
+  const faqsSectionHtml =
+    extra.faqs && extra.faqs.length
+      ? `<h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          ${extra.faqs
+            .map(
+              (item) => `<details class="faq-item">
+            <summary>${escapeHtml(item.q)}</summary>
+            <div class="faq-answer">
+              <p>${escapeHtml(item.a)}</p>
+            </div>
+          </details>`
+            )
+            .join("\n          ")}
+        </div>`
+      : "";
 
   const bodyHtml = `
 <section class="page-header page-header--compact">
@@ -1043,6 +1088,8 @@ calculators.forEach((calc) => {
             <button type="submit" class="btn btn--primary">Calculate Estimate</button>
           </div>
         </form>
+
+        ${roomHandoffHtml}
 
         ${
           calc.slug === "square-feet-to-square-meters"
@@ -1091,20 +1138,31 @@ calculators.forEach((calc) => {
           <summary>Optional Material Cost Estimator</summary>
           <div class="result-budget-body">
             <div>
-              <label for="mn-unit-price">Unit Price ($ / &euro; / &pound; per recommended unit)</label>
+              <label for="mn-unit-currency">Currency</label>
+              <select id="mn-unit-currency">
+                <option value="$" selected>USD $</option>
+                <option value="€">EUR €</option>
+                <option value="£">GBP £</option>
+                <option value="CAD $">CAD $</option>
+                <option value="MAD ">MAD</option>
+              </select>
+            </div>
+            <div>
+              <label for="mn-unit-price">Unit Price per Recommended Unit</label>
               <input id="mn-unit-price" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 42.50">
             </div>
             <div class="result-budget-total">
               <span>Estimated Material Cost</span>
-              <strong id="mn-budget-total">0.00</strong>
+              <strong id="mn-budget-total">$0.00</strong>
             </div>
           </div>
         </details>
         <details class="job-takeoff-box">
-          <summary class="job-takeoff-head">Saved Job Takeoff List (<span id="mn-job-count">0</span>)</summary>
+          <summary class="job-takeoff-head"><span><span class="job-takeoff-title">Saved Job Takeoff List</span> (<span id="mn-job-count">0</span>)</span></summary>
           <ul id="mn-job-list" class="job-takeoff-items"></ul>
           <div class="job-takeoff-footer">
             <button id="mn-job-copy-all" type="button" class="btn-copy-result">Copy All Items</button>
+            <button id="mn-job-export-csv" type="button" class="btn-share-result">Export CSV</button>
             <button id="mn-job-clear" type="button" class="btn-print-result">Clear List</button>
           </div>
         </details>
@@ -1114,7 +1172,7 @@ calculators.forEach((calc) => {
       </aside>
     </div>
 
-    ${renderAdSlot("calculatorBottom")}
+    ${renderAdSlot("calculatorBottom", "mn-ad-zone--inarticle")}
 
     <div class="article-layout" style="margin-top: 2rem;">
       <article class="prose">
@@ -1124,14 +1182,22 @@ calculators.forEach((calc) => {
         <h2>Worked Practical Example</h2>
         ${spec.exampleHtml}
 
+        ${chartSectionHtml}
+
         <h2>Practical Tips Before You Buy</h2>
         <ul>
           ${spec.tips.map((t) => `<li>${t}</li>`).join("\n          ")}
         </ul>
 
+        ${mistakesSectionHtml}
+
+        ${faqsSectionHtml}
+
         <div class="callout callout--amber">
           <strong>Approximate Estimate Notice:</strong> All calculations assume standard rectangular/cylindrical geometry and uniform site conditions. Read our <a href="/legal/disclaimer/">Estimate Disclaimer</a> for full details.
         </div>
+
+        ${renderAdSlot("calculatorEnd", "mn-ad-zone--inarticle")}
       </article>
 
       <aside>
@@ -1147,18 +1213,22 @@ calculators.forEach((calc) => {
             ${relatedGuidesHtml}
           </ul>
         </div>
+        ${renderAdSlot("calculatorSidebar", "mn-ad-zone--sidebar")}
       </aside>
     </div>
   </div>
 </section>
 `;
 
+  const seoTitle = extra.seoTitle || spec.seoTitle;
+  const seoDesc = extra.seoDesc || spec.seoDesc;
+
   const webAppSchema = {
     "@type": "WebApplication",
     "@id": `https://buildmath.site${calc.url}#webapp`,
     name: `${calc.name} — BuildMath.site`,
     url: `https://buildmath.site${calc.url}`,
-    description: spec.seoDesc,
+    description: seoDesc,
     applicationCategory: "UtilitiesApplication",
     operatingSystem: "All",
     browserRequirements: "Requires JavaScript. Works in modern desktop and mobile browsers.",
@@ -1173,8 +1243,8 @@ calculators.forEach((calc) => {
   writePage(
     `calculators/${calc.slug}/index.html`,
     renderDocument({
-      title: spec.seoTitle,
-      description: spec.seoDesc,
+      title: seoTitle,
+      description: seoDesc,
       canonicalPath: calc.url,
       stylesheets: ["/assets/css/calculator.css"],
       scripts: [
@@ -1184,6 +1254,7 @@ calculators.forEach((calc) => {
         `/assets/js/calculators/${calc.slug}.js`
       ],
       schemaGraph: [webAppSchema],
+      faqItems: extra.faqs || [],
       breadcrumbs: [
         { name: "Home", url: "/" },
         { name: "Calculators", url: "/calculators/" },

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182b">
-  <title>Flooring Calculator — Hardwood, Laminate &amp; Vinyl Plank Boxes | BuildMath.site</title>
-  <meta name="description" content="Calculate floor square footage or square meters, cut-waste allowance, and whole cartons needed for LVP, laminate, and hardwood.">
+  <title>Flooring Calculator — Planks, Boxes &amp; Waste | BuildMath</title>
+  <meta name="description" content="Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.">
   <link rel="canonical" href="https://buildmath.site/calculators/flooring-calculator/">
   <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
-  <link rel="alternate icon" type="image/png" href="../../assets/images/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../../assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/apple-touch-icon.png">
   <link rel="manifest" href="../../site.webmanifest">
   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -18,15 +18,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 
   <meta property="og:site_name" content="BuildMath.site">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Flooring Calculator — Hardwood, Laminate &amp; Vinyl Plank Boxes | BuildMath.site">
-  <meta property="og:description" content="Calculate floor square footage or square meters, cut-waste allowance, and whole cartons needed for LVP, laminate, and hardwood.">
+  <meta property="og:title" content="Flooring Calculator — Planks, Boxes &amp; Waste | BuildMath">
+  <meta property="og:description" content="Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.">
   <meta property="og:url" content="https://buildmath.site/calculators/flooring-calculator/">
   <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+  <meta property="og:image:width" content="760">
+  <meta property="og:image:height" content="540">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Flooring Calculator — Hardwood, Laminate &amp; Vinyl Plank Boxes | BuildMath.site">
-  <meta name="twitter:description" content="Calculate floor square footage or square meters, cut-waste allowance, and whole cartons needed for LVP, laminate, and hardwood.">
+  <meta name="twitter:title" content="Flooring Calculator — Planks, Boxes &amp; Waste | BuildMath">
+  <meta name="twitter:description" content="Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.">
   <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
 
   <link rel="stylesheet" href="../../assets/css/tokens.css">
@@ -43,7 +46,7 @@
       "@id": "https://buildmath.site/calculators/flooring-calculator/#webapp",
       "name": "Flooring Calculator — BuildMath.site",
       "url": "https://buildmath.site/calculators/flooring-calculator/",
-      "description": "Calculate floor square footage or square meters, cut-waste allowance, and whole cartons needed for LVP, laminate, and hardwood.",
+      "description": "Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
       "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
@@ -60,12 +63,42 @@
       "@type": "WebPage",
       "@id": "https://buildmath.site/calculators/flooring-calculator/#webpage",
       "url": "https://buildmath.site/calculators/flooring-calculator/",
-      "name": "Flooring Calculator — Hardwood, Laminate & Vinyl Plank Boxes | BuildMath.site",
-      "description": "Calculate floor square footage or square meters, cut-waste allowance, and whole cartons needed for LVP, laminate, and hardwood.",
+      "name": "Flooring Calculator — Planks, Boxes & Waste | BuildMath",
+      "description": "Estimate square footage, square meters, cut-waste margins, and whole cartons needed for hardwood, laminate, or luxury vinyl plank.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://buildmath.site/#website"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://buildmath.site/calculators/flooring-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I subtract the 1/4 inch expansion gap from my floor measurement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Expansion clearances sit under baseboards and shoe molding, so measure cleanly between finished wall surfaces without deducting the gap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many boxes of vinyl plank or laminate are typically in a room?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most LVP and laminate boxes cover 18–25 sq ft (1.7–2.3 m²). A 160 sq ft bedroom with 10% waste (176 sq ft) requires 9 boxes at 20 sq ft per box."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need extra underlayment beyond the flooring total?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes—order underlayment equal to 100% of net area plus roughly 5% for seam trims unless your planks have pre-attached acoustic backing."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -216,6 +249,8 @@
           </div>
         </form>
 
+        
+
         <details class="ft-in-helper">
           <summary>Feet &amp; Inches Quick Decimal Helper (ft' in&quot; &rarr; Decimal ft)</summary>
           <div class="ft-in-grid">
@@ -259,20 +294,31 @@
           <summary>Optional Material Cost Estimator</summary>
           <div class="result-budget-body">
             <div>
-              <label for="mn-unit-price">Unit Price ($ / &euro; / &pound; per recommended unit)</label>
+              <label for="mn-unit-currency">Currency</label>
+              <select id="mn-unit-currency">
+                <option value="$" selected>USD $</option>
+                <option value="€">EUR €</option>
+                <option value="£">GBP £</option>
+                <option value="CAD $">CAD $</option>
+                <option value="MAD ">MAD</option>
+              </select>
+            </div>
+            <div>
+              <label for="mn-unit-price">Unit Price per Recommended Unit</label>
               <input id="mn-unit-price" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 42.50">
             </div>
             <div class="result-budget-total">
               <span>Estimated Material Cost</span>
-              <strong id="mn-budget-total">0.00</strong>
+              <strong id="mn-budget-total">$0.00</strong>
             </div>
           </div>
         </details>
         <details class="job-takeoff-box">
-          <summary class="job-takeoff-head">Saved Job Takeoff List (<span id="mn-job-count">0</span>)</summary>
+          <summary class="job-takeoff-head"><span><span class="job-takeoff-title">Saved Job Takeoff List</span> (<span id="mn-job-count">0</span>)</span></summary>
           <ul id="mn-job-list" class="job-takeoff-items"></ul>
           <div class="job-takeoff-footer">
             <button id="mn-job-copy-all" type="button" class="btn-copy-result">Copy All Items</button>
+            <button id="mn-job-export-csv" type="button" class="btn-share-result">Export CSV</button>
             <button id="mn-job-clear" type="button" class="btn-print-result">Clear List</button>
           </div>
         </details>
@@ -283,7 +329,7 @@
     </div>
 
     <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
-<aside class="mn-ad-zone" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
   <div class="mn-ad-frame">
     <span class="mn-ad-label">Advertisement</span>
     <div class="mn-ad-inner"></div>
@@ -308,15 +354,64 @@ Cartons Needed = ceil(Total Material Area / Coverage per Carton)</div>
       </ol>
     
 
+        <h2>Quick-Reference Material Chart</h2>
+        <p>Recommended Flooring Waste by Installation Layout</p>
+        <div class="table-wrap"><table>
+      <thead><tr><th>Layout / Room Shape</th><th>Waste Margin</th><th>Typical Causes of Scrap</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Straight Plank in Rectangular Room</strong></td><td>10%</td><td>Starter/end row rips and narrow doorway cuts</td></tr>
+        <tr><td><strong>Multiple Alcoves / Closets / Bay Windows</strong></td><td>12%</td><td>Frequent irregular edge cuts and end-joint staggers</td></tr>
+        <tr><td><strong>Diagonal (45&deg;) Plank / Parquet Pattern</strong></td><td>15%–20%</td><td>Angled corner offcuts cannot be flipped cleanly</td></tr>
+        <tr><td><strong>Long Wide Planks (7&times;60 in+)</strong></td><td>12%–15%</td><td>Strict minimum stagger rules create longer offcuts</td></tr>
+      </tbody>
+    </table></div>
+
         <h2>Practical Tips Before You Buy</h2>
         <ul>
           <li>Include closets and hallway transitions when measuring length and width.</li>
           <li>Do not forget underlayment rolls and perimeter transition molding if your planks do not include attached pad.</li>
         </ul>
 
+        <h2>Common Estimating Mistakes</h2>
+        <ul>
+          <li>Subtracting perimeter expansion gaps (1/4 to 3/8 inch) from room dimensions—baseboards cover expansion space so full wall-to-wall dimensions apply.</li>
+          <li>Using starter offcuts shorter than 8–12 inches (20–30 cm) on click-lock LVP, which weakens locking tongues.</li>
+          <li>Forgetting closets, pantry floors, and stairway landing strips that match the main floor SKU.</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Should I subtract the 1/4 inch expansion gap from my floor measurement?</summary>
+            <div class="faq-answer">
+              <p>No. Expansion clearances sit under baseboards and shoe molding, so measure cleanly between finished wall surfaces without deducting the gap.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>How many boxes of vinyl plank or laminate are typically in a room?</summary>
+            <div class="faq-answer">
+              <p>Most LVP and laminate boxes cover 18–25 sq ft (1.7–2.3 m²). A 160 sq ft bedroom with 10% waste (176 sq ft) requires 9 boxes at 20 sq ft per box.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need extra underlayment beyond the flooring total?</summary>
+            <div class="faq-answer">
+              <p>Yes—order underlayment equal to 100% of net area plus roughly 5% for seam trims unless your planks have pre-attached acoustic backing.</p>
+            </div>
+          </details>
+        </div>
+
         <div class="callout callout--amber">
           <strong>Approximate Estimate Notice:</strong> All calculations assume standard rectangular/cylindrical geometry and uniform site conditions. Read our <a href="../../legal/disclaimer/index.html">Estimate Disclaimer</a> for full details.
         </div>
+
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--inarticle" data-ad-slot-key="calculatorEnd" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </article>
 
       <aside>
@@ -336,6 +431,13 @@ Cartons Needed = ceil(Total Material Area / Coverage per Carton)</div>
             <li><a href="../../guides/preparing-accurate-material-takeoffs-for-contractors/index.html">Preparing Clean Material Takeoffs for Multi-Room Renovations</a></li>
           </ul>
         </div>
+        <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone mn-ad-zone--sidebar" data-ad-slot-key="calculatorSidebar" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
       </aside>
     </div>
   </div>

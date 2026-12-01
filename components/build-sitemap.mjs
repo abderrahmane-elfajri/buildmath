@@ -4,7 +4,7 @@ import { loadData } from "./layout.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const SITE_URL = "https://buildmath.site";
-const LASTMOD = "2026-11-12";
+const LASTMOD = new Date().toISOString().slice(0, 10);
 
 const categories = loadData("categories");
 const calculators = loadData("calculators");
@@ -42,6 +42,8 @@ ${urls
 
 const robotsTxt = `User-agent: *
 Allow: /
+Disallow: /components/
+Disallow: /scratch/
 
 Sitemap: ${SITE_URL}/sitemap.xml
 `;

@@ -55,12 +55,41 @@
     const shareBtn = document.getElementById("mn-share-result");
     const saveJobBtn = document.getElementById("mn-save-job");
     const unitPriceEl = document.getElementById("mn-unit-price");
+    const currencyEl = document.getElementById("mn-unit-currency");
     const budgetTotalEl = document.getElementById("mn-budget-total");
     const calcSlug = form.getAttribute("data-calc-slug") || (window.location.pathname.match(/calculators\/([^/]+)/)?.[1] || "");
 
-    let unitSystem = options.defaultUnit || "imperial";
+    const UNIT_STORAGE_KEY = "bm_unit_v1";
+    function readSavedUnit() {
+      try {
+        const saved = window.localStorage.getItem(UNIT_STORAGE_KEY);
+        return saved === "imperial" || saved === "metric" ? saved : null;
+      } catch {
+        return null;
+      }
+    }
+    function writeSavedUnit(u) {
+      try {
+        window.localStorage.setItem(UNIT_STORAGE_KEY, u);
+      } catch {
+        // Ignore storage restrictions
+      }
+    }
+
+    let unitSystem = readSavedUnit() || options.defaultUnit || "imperial";
     let lastSummaryText = "";
     let lastHeroQty = 0;
+
+    function updateBudgetTotal() {
+      if (!unitPriceEl || !budgetTotalEl) return;
+      const currencySymbol = currencyEl ? currencyEl.value : "$";
+      const rate = Number(unitPriceEl.value);
+      if (Number.isFinite(rate) && rate > 0 && lastHeroQty > 0) {
+        budgetTotalEl.textContent = `${currencySymbol}${formatNumber(lastHeroQty * rate, 2)}`;
+      } else {
+        budgetTotalEl.textContent = `${currencySymbol}0.00`;
+      }
+    }
 
     function numVal(id) {
       const el = form.querySelector(`#${id}`);
@@ -177,14 +206,7 @@
 
       const qtyMatch = String(out.heroValue || "").replace(/,/g, "").match(/[\d.]+/);
       lastHeroQty = qtyMatch ? Number(qtyMatch[0]) || 0 : 0;
-      if (unitPriceEl && budgetTotalEl) {
-        const rate = Number(unitPriceEl.value);
-        if (Number.isFinite(rate) && rate > 0 && lastHeroQty > 0) {
-          budgetTotalEl.textContent = formatNumber(lastHeroQty * rate, 2);
-        } else {
-          budgetTotalEl.textContent = "0.00";
-        }
-      }
+      updateBudgetTotal();
 
       if (window.BuildMathDiagrams && calcSlug) {
         window.BuildMathDiagrams.render({
@@ -243,14 +265,10 @@
     });
 
     if (unitPriceEl && budgetTotalEl) {
-      unitPriceEl.addEventListener("input", () => {
-        const rate = Number(unitPriceEl.value);
-        if (Number.isFinite(rate) && rate > 0 && lastHeroQty > 0) {
-          budgetTotalEl.textContent = formatNumber(lastHeroQty * rate, 2);
-        } else {
-          budgetTotalEl.textContent = "0.00";
-        }
-      });
+      unitPriceEl.addEventListener("input", updateBudgetTotal);
+    }
+    if (currencyEl && budgetTotalEl) {
+      currencyEl.addEventListener("change", updateBudgetTotal);
     }
 
     function setUnitButtonsState() {
@@ -264,6 +282,7 @@
         const nextUnit = btn.getAttribute("data-unit-btn");
         if (!nextUnit || nextUnit === unitSystem) return;
         unitSystem = nextUnit;
+        writeSavedUnit(unitSystem);
         setUnitButtonsState();
         applyUnitLabels();
         if (options.onUnitChange) {
@@ -358,9 +377,9 @@
       if (copyFtBtn) {
         copyFtBtn.addEventListener("click", async () => {
           const ok = await copyTextWithFallback(latestDecimal);
-          copyFtBtn.textContent = ok ? "Copied!" : latestDecimal;
+          copyFtBtn.textContent = ok ? trDyn("Copied!") : latestDecimal;
           setTimeout(() => {
-            copyFtBtn.textContent = "Copy ft";
+            copyFtBtn.textContent = trDyn("Copy ft");
           }, 1500);
         });
       }
@@ -393,6 +412,7 @@
       const listEl = document.getElementById("mn-job-list");
       const countEl = document.getElementById("mn-job-count");
       const copyAllBtn = document.getElementById("mn-job-copy-all");
+      const exportCsvBtn = document.getElementById("mn-job-export-csv");
       const clearBtn = document.getElementById("mn-job-clear");
       if (!listEl || !countEl) return;
 
@@ -486,6 +506,35 @@
           copyAllBtn.textContent = trDyn(ok ? "Copied All!" : "Copy Failed");
           setTimeout(() => {
             copyAllBtn.textContent = trDyn("Copy All Items");
+          }, 1600);
+        });
+      }
+
+      if (exportCsvBtn) {
+        exportCsvBtn.addEventListener("click", () => {
+          const items = readItems();
+          if (items.length === 0) return;
+          const csvCell = (val) => `"${String(val || "").replace(/"/g, '""')}"`;
+          const rows = [
+            ["#", "Tool", "Estimate", "Details"].map(csvCell).join(","),
+            ...items.map((it, i) =>
+              [i + 1, trDyn(it.tool), trDyn(it.heroValue || it.summary || ""), trDyn(it.sub || it.inputs || "")]
+                .map(csvCell)
+                .join(",")
+            )
+          ];
+          const blob = new Blob(["\uFEFF" + rows.join("\r\n")], { type: "text/csv;charset=utf-8;" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = "buildmath-job-takeoff.csv";
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+          exportCsvBtn.textContent = trDyn("Exported!");
+          setTimeout(() => {
+            exportCsvBtn.textContent = trDyn("Export CSV");
           }, 1600);
         });
       }

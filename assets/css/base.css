@@ -257,6 +257,12 @@ tr:last-child td {
   .calc-actions,
   .calc-result-actions,
   .ft-in-helper,
+  .room-handoff-bar,
+  .article-layout > aside,
+  .read-progress,
+  .toc-box,
+  .result-budget:not([open]),
+  .job-takeoff-box:not([open]),
   .skip-link {
     display: none !important;
   }

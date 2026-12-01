@@ -55,5 +55,5 @@ Do **not** enable ad scripts or populate `ads.txt` prior to account & site appro
 4. Populate real IDs in `assets/js/config.js`:
    - `adsEnabled: true`
    - `adsensePublisherId: "ca-pub-XXXXXXXXXXXXXXXX"`
-   - Numeric slot IDs for `homeTop`, `directoryTop`, `calculatorBottom`, `guideMid`, `guideSidebar`, and `guideBottom`.
+   - Numeric slot IDs for `homeTop`, `homeBottom`, `directoryBottom`, `categoryBottom`, `calculatorBottom`, `calculatorSidebar`, `calculatorEnd`, `guideTop`, `guideMid`, `guideMid2`, `guideSidebar`, and `guideBottom`.
 5. Confirm all `.mn-ad-zone` slots load inside their reserved containers with zero CLS shifts and zero overlap near calculator inputs/buttons.

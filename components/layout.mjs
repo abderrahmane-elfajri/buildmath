@@ -69,7 +69,15 @@ export const WEBSITE_SCHEMA = {
   url: SITE_URL,
   name: "BuildMath.site",
   description: "Free international home improvement calculators and DIY measurement tutorials.",
-  publisher: { "@id": `${SITE_URL}/#organization` }
+  publisher: { "@id": `${SITE_URL}/#organization` },
+  potentialAction: {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate: `${SITE_URL}/calculators/?q={search_term_string}`
+    },
+    "query-input": "required name=search_term_string"
+  }
 };
 
 export function renderDocument({
@@ -78,11 +86,14 @@ export function renderDocument({
   canonicalPath,
   ogType = "website",
   ogImage = "/assets/images/hero-blueprint.webp",
+  ogImageWidth = 760,
+  ogImageHeight = 540,
   noindex = false,
   stylesheets = [],
   scripts = [],
   schemaGraph = [],
   breadcrumbs = [],
+  faqItems = [],
   bodyHtml
 }) {
   const canonicalUrl = `${SITE_URL}${canonicalPath}`;
@@ -96,6 +107,20 @@ export function renderDocument({
       description,
       inLanguage: "en-US",
       isPartOf: { "@id": `${SITE_URL}/#website` }
+    });
+  }
+  if (faqItems.length > 0 && !fullGraph.some((node) => node && node["@type"] === "FAQPage")) {
+    fullGraph.push({
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.a
+        }
+      }))
     });
   }
   if (breadcrumbs.length > 0) {
@@ -120,19 +145,23 @@ export function renderDocument({
       : "";
 
   const robotsMeta = noindex ? '  <meta name="robots" content="noindex, follow">\n' : "";
+  const baseTag404 =
+    canonicalPath === "/404.html"
+      ? '  <script>if(location.protocol.indexOf("http")===0){var b=document.createElement("base");b.href="/";document.head.appendChild(b);}</script>\n'
+      : "";
 
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09182b">
+${baseTag404}  <meta name="theme-color" content="#09182b">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
 ${robotsMeta}  <link rel="canonical" href="${canonicalUrl}">
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
-  <link rel="alternate icon" type="image/png" href="/assets/images/favicon.png">
-  <link rel="apple-touch-icon" href="/assets/images/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -141,11 +170,14 @@ ${robotsMeta}  <link rel="canonical" href="${canonicalUrl}">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 
   <meta property="og:site_name" content="BuildMath.site">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="${ogType}">
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
   <meta property="og:url" content="${canonicalUrl}">
   <meta property="og:image" content="${SITE_URL}${ogImage}">
+  <meta property="og:image:width" content="${ogImageWidth}">
+  <meta property="og:image:height" content="${ogImageHeight}">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(title)}">

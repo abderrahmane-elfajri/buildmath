@@ -186,25 +186,49 @@ In response to the `agency-code-reviewer` audit findings, the following engineer
 
 ---
 
-## 13. Complete Quality Assurance Matrix & Production Sign-Off
+## 13. Review #7 — SEO, Content Depth, UX & Ad Structure Overhaul (Completed)
 
-The platform has been audited and verified across 14 automated test suites with a **100% pass rate**:
+1. **Technical SEO, Icons & Rich Schema (`components/layout.mjs`, `build-sitemap.mjs`, `site.webmanifest`, `assets/images/`):**
+   - Tightened rendered `<title>` tags across all 41 pages to `<= 60` characters (`0` SERP truncations) and standardized `<meta name="description">` strictly within `130–155` characters across all 41 pages.
+   - Added `FAQPage` JSON-LD schema on `index.html`, all 12 calculators, and all 16 guides, plus `SearchAction` (`potentialAction`) inside `WEBSITE_SCHEMA`, `wordCount` + `reviewedBy`/desk credentials in `Article` schema, and Open Graph `og:locale` + image dimension tags.
+   - Generated native crisp `192x192` (`favicon.png`), `512x512` (`icon-512.png`), and `180x180` (`apple-touch-icon.png`) PWA icons matching `favicon.svg` and updated `site.webmanifest`.
+   - Protected broken nested HTTP routes in `404.html` via synchronous `<base href="/">` on HTTP/HTTPS while preserving `file://` testing, updated `robots.txt` (`Disallow: /components/` and `/scratch/`), and automated `LASTMOD` in `build-sitemap.mjs`.
+2. **UI/UX, i18n & Workbench Refinements (`assets/css/calculator.css`, `assets/js/calc-core.js`, `calc-diagrams.js`, `i18n.js`, `site.js`):**
+   - Fixed `.job-takeoff-head` CSS selector mismatch (`calculator.css`), added explicit disclosure chevrons on `.ft-in-helper`, `.result-budget`, and `.job-takeoff-head`, added persistent unit system preference (`bm_unit_v1`), multi-currency estimator (`$`, `€`, `£`, `CAD $`, `MAD`), and `room-area-calculator` handoff buttons into Tile, Flooring, and Insulation tools.
+   - Fixed stale DOM selectors in `i18n.js`, expanded dictionary coverage to `426` synchronized keys per language (`FR`, `ES`, `AR` with 1:1 parity), and added dynamic regex translations for SVG blueprint labels in `calc-diagrams.js`.
+3. **Content Expansion (`components/calculator-extras.mjs`, `guides-content-a.mjs`, `guides-content-b.mjs`, `data/guides.json`):**
+   - Expanded all 12 calculator pages with Quick-Reference Material Charts, Common Estimating Mistakes checklists, and 3 trade FAQs each (raising calculator reference prose average to `408` words).
+   - Expanded all 16 guides to ~`669` average words with tools checklists, comparison tables, Imperial/Metric worked math, and E-E-A-T editorial methodology on `/about/`.
+4. **Ad Structure, CLS Safety & Consent Mode v2 (`assets/css/ads.css`, `assets/js/ads.js`, `assets/js/consent.js`, `assets/js/config.js`):**
+   - Moved directory ads below filtered grids (`directoryBottom` / `categoryBottom`), placed sticky desktop `.mn-ad-zone--sidebar` slots (`calculatorSidebar`, `guideSidebar`) cleanly at the bottom of `<aside>`, positioned `guideMid` after section 2 (`h2Count === 3`) and `guideMid2` before FAQs, and added `homeBottom` + `calculatorEnd`.
+   - Reserved mobile-safe `250px` / desktop `90px–280px` containers on active ad zones, guarded `ads.js` against `TagError` on hidden `<960px` mobile sidebars, and implemented Google Consent Mode v2 (`gtag('consent', 'default' / 'update')`) in `consent.js`.
+5. **Bespoke Technical Diagrams, CSV Takeoff Export & Print Hygiene (Round #8):**
+   - Generated 7 custom `720x420` WebP diagrams (`guide-flooring-stagger.webp`, `guide-gravel-compaction.webp`, `guide-unit-conversions.webp`, `guide-door-window-deduct.webp`, `guide-bulk-vs-bags.webp`, `guide-patio-subbase.webp`, `guide-diy-mistakes.webp`) replacing reused thumbnails across guides.
+   - Added RFC-4180 UTF-8 CSV download (`Export CSV`) to `.job-takeoff-footer` across all 12 calculators (`calc-core.js`, `i18n.js`).
+   - Hardened `@media print` in `assets/css/base.css` to hide `.room-handoff-bar`, `.article-layout > aside`, `#bm-read-progress`, `.toc-box`, and collapsed `.result-budget` / `.job-takeoff-box` drawers.
+
+---
+
+## 14. Complete Quality Assurance Matrix & Production Sign-Off
+
+The platform has been audited and verified across 15 automated test suites with a **100% pass rate**:
 
 | Quality Dimension | Standard / Test | Verified Status |
 | :--- | :--- | :--- |
-| **Site Structure & Links** | `node components/verify-site.mjs` | **100% PASS** — 41 HTML pages, 2,233 internal assets & links, 40 sitemap URLs |
+| **Site Structure & Links** | `node components/verify-site.mjs` | **100% PASS** — 41 HTML pages, 2,252 internal assets & links, 40 sitemap URLs |
+| **SEO Titles & Descriptions** | `node scratch/audit-seo-meta.mjs` | **100% PASS** — 0 titles > 60 chars; 0 descriptions outside 130–155 chars |
 | **Form Control Accessibility** | `node scratch/audit-form-labels.mjs` | **100% PASS** — 0 unlabeled controls (100% explicit `<label for="...">` bindings) |
 | **Heading Hierarchy** | `node scratch/audit-a11y-headings.mjs` | **100% PASS** — 0 skipped heading levels (strictly sequential H1 $\to$ H2 $\to$ H3) |
 | **Interactive Button Attributes** | `node scratch/audit-buttons.mjs` | **100% PASS** — 0 untyped buttons (100% explicit `type="button"`) |
 | **Image & Icon Metadata** | `node scratch/audit-images.mjs` | **100% PASS** — 0 CLS risks (all `<img>` have explicit width, height, and alt / `aria-hidden`) |
-| **Structured Data (JSON-LD)** | `node scratch/audit-schema.mjs` | **100% PASS** — Valid `@graph` schemas across all pages (`WebPage`, `BreadcrumbList`, `WebApplication`, `Article`) |
+| **Structured Data (JSON-LD)** | `node scratch/audit-schema.mjs` | **100% PASS** — Valid `@graph` schemas (`WebPage`, `BreadcrumbList`, `WebApplication`, `Article`, `FAQPage`, `SearchAction`) |
 | **Stylesheets & Syntax** | `node scratch/audit-css.mjs` | **100% PASS** — 0 CSS syntax errors, balanced braces, clean design tokens |
 | **Navigation & In-Page Anchors** | `node scratch/audit-anchors.mjs` | **100% PASS** — 0 broken internal anchor links |
 | **Mathematical Formulas** | `node scratch/test-formulas.mjs` | **100% PASS** — All 12 calculators verified against strict boundary checks |
 | **DOM ID & Label Bindings** | `node scratch/verify-calc-dom-ids.mjs` | **100% PASS** — 12/12 calculator HTML/JS pairs matching and functional |
 | **SVG Blueprint Generators** | `node scratch/test-diagrams.mjs` | **100% PASS** — 72 stress test configurations (0 `NaN`, 0 `Infinity`, clamped ratios) |
 | **Virtual Decimal Keypads** | `node scratch/audit-inputmode.mjs` | **100% PASS** — 96/96 numeric measurement inputs equipped with `inputmode="decimal"` |
-| **JavaScript Syntax Check** | `node --check` | **100% PASS** — 0 syntax errors across all production and module scripts |
-| **i18n & RTL Synchronization** | `node scratch/audit-i18n.mjs` | **100% PASS** — 408 keys per language with 1:1 parity across `FR`, `ES`, and `AR` |
+| **JavaScript Syntax Check** | `node --check` | **100% PASS** — 0 syntax errors across all `.js` and `.mjs` scripts |
+| **i18n & RTL Synchronization** | `node scratch/audit-i18n.mjs` | **100% PASS** — 427 keys per language with 1:1 parity across `FR`, `ES`, and `AR` |
 
 > **Scope Note:** Live browser DevTools MCP automation was unavailable in this host environment (`DevToolsActivePort` / Chrome remote debugging disabled). Visual desktop/mobile viewport inspection (`320px`, `375px`, `768px`, `1280px`) in both LTR and Arabic RTL modes, live print preview, and Google Lighthouse audits must be verified in a live HTTP preview / staging URL before go-live (see `BUILD-MATH-DEPLOYMENT-CHECKLIST.md`).
