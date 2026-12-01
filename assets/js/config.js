@@ -17,9 +17,9 @@ window.BuildMathConfig = Object.freeze({
   // Google Search Console: set your HTML meta verification token inside page <head> or DNS TXT record
   gscVerificationNote: "Configure via DNS TXT or meta tag when domain is live.",
 
-  // Google AdSense: remains disabled until publisher account is approved and real IDs are set
+  // Google AdSense: remains disabled until site is approved and numeric slot IDs are configured
   adsEnabled: false,
-  adsensePublisherId: "", // format: "ca-pub-XXXXXXXXXXXXXXXX"
+  adsensePublisherId: "ca-pub-6752564026312576", // format: "ca-pub-XXXXXXXXXXXXXXXX"
   adSlots: {
     homeTop: "",
     homeBottom: "",

@@ -155,11 +155,13 @@ for (const loc of locs) {
 // 9. Config & ads.txt safety check
 const configJs = fs.readFileSync(path.join(ROOT, "assets", "js", "config.js"), "utf8");
 assert.ok(configJs.includes("adsEnabled: false"), "adsEnabled must default to false in config.js");
-assert.ok(!/ca-pub-\d{6,}/.test(configJs), "No real/fake ca-pub digits should be hardcoded in config.js");
+assert.ok(!/adsensePublisherId:\s*"ca-pub-(?:X+|0{6,}|123456)/i.test(configJs), "No placeholder ca-pub digits should appear in config.js");
+assert.match(configJs, /adsensePublisherId:\s*"(?:ca-pub-\d{16})?"/, "adsensePublisherId must be empty or a valid 16-digit ca-pub ID");
 assert.ok(!/G-[A-Z0-9]{6,}"/.test(configJs) || configJs.includes('ga4MeasurementId: ""'), "GA4 ID must remain empty placeholder in config.js");
 
 const adsTxt = fs.readFileSync(path.join(ROOT, "ads.txt"), "utf8");
-assert.ok(!/^[^#]*pub-\d{6,}/m.test(adsTxt), "ads.txt must not contain active fabricated publisher IDs");
+assert.ok(!/^[^#]*pub-(?:X+|0{6,}|123456)/im.test(adsTxt), "ads.txt must not contain placeholder publisher IDs");
+assert.match(adsTxt, /^google\.com,\s*pub-\d{16},\s*DIRECT,\s*f08c47fec0942fa0\s*$/m, "ads.txt must contain a valid Google AdSense record");
 
 // 10. RTL CSS & localization engine sanity check
 const baseCss = fs.readFileSync(path.join(ROOT, "assets", "css", "base.css"), "utf8");
