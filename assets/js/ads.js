@@ -37,7 +37,13 @@
   }
 
   function loadAdSenseScript() {
-    if (scriptRequested) return;
+    if (
+      scriptRequested ||
+      document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')
+    ) {
+      scriptRequested = true;
+      return;
+    }
     scriptRequested = true;
 
     const script = document.createElement("script");

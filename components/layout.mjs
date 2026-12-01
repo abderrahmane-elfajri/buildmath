@@ -15,6 +15,9 @@ const adsensePubMatch = adsTxtContent.match(/^google\.com,\s*pub-(\d{10,})/m);
 const adsenseAccountMeta = adsensePubMatch
   ? `  <meta name="google-adsense-account" content="ca-pub-${adsensePubMatch[1]}">\n`
   : "";
+const adsenseHeadScript = adsensePubMatch
+  ? `  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-${adsensePubMatch[1]}" crossorigin="anonymous"></script>\n`
+  : "";
 
 export function renderAdSlot(slotKey, extraClass = "") {
   let html = adSlotTemplate.replace("{{SLOT_KEY}}", slotKey);
@@ -180,7 +183,7 @@ export function renderDocument({
   <meta name="viewport" content="width=device-width, initial-scale=1">
 ${baseTag404}  <meta name="theme-color" content="#09182b">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-${adsenseAccountMeta}  <title>${escapeHtml(title)}</title>
+${adsenseAccountMeta}${noindex ? "" : adsenseHeadScript}  <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
 ${robotsMeta}  <link rel="canonical" href="${canonicalUrl}">
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
