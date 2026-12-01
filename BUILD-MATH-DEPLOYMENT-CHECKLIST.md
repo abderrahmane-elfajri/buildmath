@@ -7,7 +7,7 @@ Follow this checklist before pointing production DNS or applying for Google AdSe
 ## 1. Local Server & Browser Verification (Manual Pre-Deploy)
 
 1. Serve the project root via a local HTTP server (for example `npx serve .` or `python -m http.server 8080`):
-   - Confirm `index.html`, `/calculators/`, `/guides/`, `/about/`, `/contact/`, `/legal/privacy/`, `/legal/terms/`, `/legal/disclaimer/`, `/legal/cookies/`, and `/404.html` load cleanly with zero console errors or 404 network failures.
+   - Confirm `index.html`, `/calculators/`, `/guides/`, `/about/`, `/contact/`, `/legal/privacy-policy/`, `/legal/terms-of-use/`, `/legal/disclaimer/`, `/legal/cookies/`, and `/404.html` load cleanly with zero console errors or 404 network failures.
 2. Test responsive rendering at `320px`, `375px`, `768px`, and `1280px`:
    - Confirm zero horizontal overflow on calculator results cards, comparison tables (`.table-wrap`), and category grids.
    - Verify `.mn-ad-zone--sidebar` renders hidden below `900px` and visible on desktop without shifting layout.

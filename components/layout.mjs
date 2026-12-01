@@ -8,6 +8,13 @@ const headerHtml = fs.readFileSync(path.join(ROOT, "components", "header.html"),
 const footerHtml = fs.readFileSync(path.join(ROOT, "components", "footer.html"), "utf8").trim();
 const consentHtml = fs.readFileSync(path.join(ROOT, "components", "consent-banner.html"), "utf8").trim();
 const adSlotTemplate = fs.readFileSync(path.join(ROOT, "components", "ad-slot.html"), "utf8").trim();
+const adsTxtContent = fs.existsSync(path.join(ROOT, "ads.txt"))
+  ? fs.readFileSync(path.join(ROOT, "ads.txt"), "utf8")
+  : "";
+const adsensePubMatch = adsTxtContent.match(/^google\.com,\s*pub-(\d{10,})/m);
+const adsenseAccountMeta = adsensePubMatch
+  ? `  <meta name="google-adsense-account" content="ca-pub-${adsensePubMatch[1]}">\n`
+  : "";
 
 export function renderAdSlot(slotKey, extraClass = "") {
   let html = adSlotTemplate.replace("{{SLOT_KEY}}", slotKey);
@@ -163,7 +170,7 @@ export function renderDocument({
   const robotsMeta = noindex ? '  <meta name="robots" content="noindex, follow">\n' : "";
   const baseTag404 =
     canonicalPath === "/404.html"
-      ? '  <script>if(location.protocol.indexOf("http")===0){var b=document.createElement("base");b.href="/";document.head.appendChild(b);}</script>\n'
+      ? '  <script>if(location.protocol.indexOf("http")===0){var b=document.createElement("base");b.href=location.origin+"/";document.head.appendChild(b);}</script>\n'
       : "";
 
   return `<!DOCTYPE html>
@@ -173,7 +180,7 @@ export function renderDocument({
   <meta name="viewport" content="width=device-width, initial-scale=1">
 ${baseTag404}  <meta name="theme-color" content="#09182b">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>${escapeHtml(title)}</title>
+${adsenseAccountMeta}  <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
 ${robotsMeta}  <link rel="canonical" href="${canonicalUrl}">
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
