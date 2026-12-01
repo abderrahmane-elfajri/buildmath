@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09182b">
+  <title>BuildMath — Free Construction Calculators &amp; Material Estimators</title>
+  <meta name="description" content="Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use calculators in Imperial and Metric units.">
+  <link rel="canonical" href="https://buildmath.site/">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+
+  <meta property="og:site_name" content="BuildMath.site">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BuildMath — Free Construction Calculators &amp; Material Estimators">
+  <meta property="og:description" content="Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use calculators in Imperial and Metric units.">
+  <meta property="og:url" content="https://buildmath.site/">
+  <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BuildMath — Free Construction Calculators &amp; Material Estimators">
+  <meta name="twitter:description" content="Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use calculators in Imperial and Metric units.">
+  <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/ads.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://buildmath.site/#organization",
+      "name": "BuildMath.site",
+      "url": "https://buildmath.site",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://buildmath.site/assets/images/logo-mark.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://buildmath.site/#website",
+      "url": "https://buildmath.site",
+      "name": "BuildMath.site",
+      "description": "Free international home improvement calculators and DIY measurement tutorials.",
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://buildmath.site/#webpage",
+      "url": "https://buildmath.site/",
+      "name": "BuildMath — Free Construction Calculators & Material Estimators",
+      "description": "Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use calculators in Imperial and Metric units.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://buildmath.site/#website"
+      }
+    }
+  ]
+}
+  </script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/consent.js" defer></script>
+  <script src="assets/js/ads.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/directory.js" defer></script>
+</head>
+<body data-root=".">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="index.html">
+      <img src="assets/images/logo-mark.webp" alt="" aria-hidden="true" width="56" height="38">
+      <span>
+        Build<span style="color: var(--color-amber-700);">Math</span>.site
+        <span class="brand-tagline">Measure Smarter. Build Better.</span>
+      </span>
+    </a>
+
+    <button id="mn-nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mn-primary-nav">
+      Menu
+    </button>
+
+    <nav id="mn-primary-nav" class="primary-nav" aria-label="Primary Navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="calculators/index.html">Calculators</a></li>
+        <li><a href="categories/flooring-and-surfaces/index.html">Flooring</a></li>
+        <li><a href="categories/paint-and-walls/index.html">Paint &amp; Walls</a></li>
+        <li><a href="categories/concrete-and-outdoor/index.html">Concrete &amp; Outdoor</a></li>
+        <li><a href="guides/index.html">Guides</a></li>
+        <li><a href="about/index.html">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang-btn="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang-btn="es" aria-pressed="false">ES</button>
+        <button type="button" data-lang-btn="ar" aria-pressed="false">AR</button>
+      </div>
+      <a class="btn btn--primary btn--sm header-cta" href="calculators/index.html">All 12 Tools</a>
+    </div>
+  </div>
+</header>
+
+<main id="main-content" tabindex="-1">
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-eyebrow">BuildMath &bull; Construction &amp; DIY Calculators</span>
+      <h1>Construction Calculators That Make <span class="hero-accent">Every Project Easier.</span></h1>
+      <p class="hero-lead">Calculate materials, estimate quantities and plan your construction projects with free, practical and easy-to-use tools.</p>
+
+      <div class="hero-cta-group">
+        <a class="btn btn--primary" href="calculators/index.html">Explore Calculators</a>
+        <a class="btn btn--ghost" href="guides/index.html">Explore Guides</a>
+      </div>
+
+      <div class="hero-search-wrap">
+        <form id="mn-hero-search-form" class="hero-search" role="search" aria-label="Find a calculator">
+          <label class="sr-only" for="mn-hero-search-input">Search calculators</label>
+          <input id="mn-hero-search-input" type="search" placeholder="Search calculators (e.g., tile, concrete, paint, cubic yard)..." autocomplete="off" aria-autocomplete="list" aria-controls="mn-hero-search-results">
+          <button class="btn btn--secondary" type="submit">Find Tool</button>
+        </form>
+        <div id="mn-hero-search-results" class="hero-search-results" role="listbox" aria-label="Matching calculators" hidden></div>
+      </div>
+
+      <div class="hero-quick-links" aria-label="Popular calculators">
+        <span class="small muted">Quick jump:</span>
+        <a class="pill" href="calculators/tile-calculator/index.html">Tile</a>
+        <a class="pill" href="calculators/paint-calculator/index.html">Paint</a>
+        <a class="pill" href="calculators/concrete-calculator/index.html">Concrete</a>
+        <a class="pill" href="calculators/flooring-calculator/index.html">Flooring</a>
+        <a class="pill" href="calculators/cubic-yard-calculator/index.html">Cubic Yard</a>
+      </div>
+    </div>
+
+    <aside class="hero-estimator" id="bm-hero-estimator" aria-label="Interactive Quick Room Takeoff Studio">
+      <div class="hero-estimator-head">
+        <span class="hero-estimator-badge">Live Quick Takeoff Studio</span>
+        <div class="hero-unit-toggle" role="group" aria-label="Hero unit system">
+          <button type="button" data-hero-unit="imperial" aria-pressed="true">Imperial (ft)</button>
+          <button type="button" data-hero-unit="metric" aria-pressed="false">Metric (m)</button>
+        </div>
+      </div>
+
+      <div class="hero-presets" role="group" aria-label="Quick room size presets">
+        <button type="button" class="hero-preset-btn" data-hero-preset-l="8" data-hero-preset-w="6" data-hero-preset-ml="2.4" data-hero-preset-mw="1.8">8&times;6 Bath</button>
+        <button type="button" class="hero-preset-btn" data-hero-preset-l="12" data-hero-preset-w="10" data-hero-preset-ml="3.6" data-hero-preset-mw="3.0">12&times;10 Room</button>
+        <button type="button" class="hero-preset-btn" data-hero-preset-l="18" data-hero-preset-w="14" data-hero-preset-ml="5.5" data-hero-preset-mw="4.2">18&times;14 Living</button>
+        <button type="button" class="hero-preset-btn" data-hero-preset-l="16" data-hero-preset-w="12" data-hero-preset-ml="4.8" data-hero-preset-mw="3.6">16&times;12 Patio</button>
+      </div>
+
+      <div id="bm-hero-svg" class="hero-blueprint-svg"></div>
+
+      <div class="hero-est-inputs">
+        <div class="hero-est-field">
+          <label for="bm-hero-len">Length</label>
+          <input id="bm-hero-len" type="number" inputmode="decimal" min="0.5" step="0.5" value="14">
+        </div>
+        <div class="hero-est-field">
+          <label for="bm-hero-wid">Width</label>
+          <input id="bm-hero-wid" type="number" inputmode="decimal" min="0.5" step="0.5" value="12">
+        </div>
+      </div>
+
+      <div class="hero-est-readout">
+        <strong id="bm-hero-area-primary">168.0 sq ft</strong>
+        <span id="bm-hero-area-alt">15.6 m&sup2;</span>
+      </div>
+
+      <div id="bm-hero-est-pills" class="hero-est-pills">
+        <span class="hero-est-pill">Flooring (~20 ft&sup2;/box): ~10 boxes</span>
+        <span class="hero-est-pill">Tile (~15 ft&sup2;/box): ~13 boxes</span>
+        <span class="hero-est-pill">4&Prime; Concrete Slab: ~98 (80 lb bags)</span>
+      </div>
+
+      <div class="hero-est-launch">
+        <a id="bm-launch-tile" href="calculators/tile-calculator/index.html"><span>Tile Estimator</span><span aria-hidden="true">&rarr;</span></a>
+        <a id="bm-launch-flooring" href="calculators/flooring-calculator/index.html"><span>Flooring Boxes</span><span aria-hidden="true">&rarr;</span></a>
+        <a id="bm-launch-concrete" href="calculators/concrete-calculator/index.html"><span>Concrete Slab</span><span aria-hidden="true">&rarr;</span></a>
+        <a id="bm-launch-paint" href="calculators/paint-calculator/index.html"><span>Wall Paint</span><span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<div class="trust-bar">
+  <div class="container trust-bar-grid">
+    <div class="trust-bar-item">
+      <span class="trust-bar-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></span>
+      <div><strong>12 Trade-Tested Calculators</strong><span>Zero sign-up or paywalls</span></div>
+    </div>
+    <div class="trust-bar-item">
+      <span class="trust-bar-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 10h18M9 5v14"/><path d="M13 14h4"/></svg></span>
+      <div><strong>Real-Time SVG Blueprints</strong><span>Live visual cut &amp; pour scale</span></div>
+    </div>
+    <div class="trust-bar-item">
+      <span class="trust-bar-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h12M12 3l4 4-4 4"/><path d="M20 17H8M12 13l-4 4 4 4"/></svg></span>
+      <div><strong>Imperial &amp; Metric Engine</strong><span>Instant ft/in &harr; m/cm conversion</span></div>
+    </div>
+    <div class="trust-bar-item">
+      <span class="trust-bar-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg></span>
+      <div><strong>Print, Share URL &amp; Takeoff</strong><span>Save multi-room project lists</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="bm-home-takeoff-banner" class="home-takeoff-strip" hidden>
+  <div class="container home-takeoff-inner">
+    <div class="home-takeoff-meta">
+      <span class="pill pill--amber">Saved Project List</span>
+      <strong id="bm-home-takeoff-count">0 saved items in your Job Takeoff List</strong>
+    </div>
+    <div class="home-takeoff-actions">
+      <button id="bm-home-copy-takeoff" type="button" class="btn btn--secondary btn--sm">Copy All Items</button>
+      <button id="bm-home-clear-takeoff" type="button" class="btn btn--ghost btn--sm">Clear List</button>
+      <a class="btn btn--primary btn--sm" href="calculators/tile-calculator/index.html">Open Workbench</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Popular Construction Calculators</h2>
+        <p>Start with the most frequently used material estimators for interior remodeling and concrete work.</p>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="calculators/index.html">Browse All 12 Tools</a>
+    </div>
+    <div class="grid grid-2">
+      <article class="card card--interactive" data-calc-card data-category="flooring-and-surfaces" data-search="Tile Calculator Flooring &amp; Surfaces Calculate total tiles, box quantities, and net area with customizable waste factors for floors and walls. tile ceramic porcelain grout backsplash floor tile boxes waste">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Flooring &amp; Surfaces</span>
+      <span class="pill pill--amber">Imperial &amp; Metric</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="calculators/tile-calculator/index.html">Tile Calculator</a></h3>
+  <p class="card-desc">Calculate total tiles, box quantities, and net area with customizable waste factors for floors and walls.</p>
+  <p class="card-output-line">Tiles · Boxes · Waste %</p>
+  <div class="card-footer">
+    <a href="calculators/tile-calculator/index.html">Open Calculator</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive" data-calc-card data-category="paint-and-walls" data-search="Paint Calculator Paint &amp; Walls Estimate gallons or liters of paint for walls and ceilings with multiple coats and door or window deductions. paint gallons liters coats walls ceiling primer deduction">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="6" rx="1.5"/><path d="M17 6h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-7v3"/><rect x="10" y="15" width="4" height="6" rx="1"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Paint &amp; Walls</span>
+      <span class="pill pill--amber">Imperial &amp; Metric</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="calculators/paint-calculator/index.html">Paint Calculator</a></h3>
+  <p class="card-desc">Estimate gallons or liters of paint for walls and ceilings with multiple coats and door or window deductions.</p>
+  <p class="card-output-line">Gallons / L · Coats · Openings</p>
+  <div class="card-footer">
+    <a href="calculators/paint-calculator/index.html">Open Calculator</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive" data-calc-card data-category="concrete-and-outdoor" data-search="Concrete Calculator Concrete &amp; Outdoor Calculate cubic yards, cubic meters, and pre-mixed bag counts (40, 50, 60, 80 lb or 20, 25 kg) for slabs, footings, and columns. concrete slab footing column bags 80 lb 60 lb 25 kg cubic yards">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L3 7.5v9L12 21l9-4.5v-9L12 3z"/><path d="M3 7.5L12 12l9-4.5M12 12v9"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Concrete &amp; Outdoor</span>
+      <span class="pill pill--amber">Imperial &amp; Metric</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="calculators/concrete-calculator/index.html">Concrete Calculator</a></h3>
+  <p class="card-desc">Calculate cubic yards, cubic meters, and pre-mixed bag counts (40, 50, 60, 80 lb or 20, 25 kg) for slabs, footings, and columns.</p>
+  <p class="card-output-line">yd³ / m³ · Pre-Mixed Bags</p>
+  <div class="card-footer">
+    <a href="calculators/concrete-calculator/index.html">Open Calculator</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive" data-calc-card data-category="flooring-and-surfaces" data-search="Flooring Calculator Flooring &amp; Surfaces Determine hardwood, laminate, or vinyl plank area, wastage allowance, and number of cartons needed. flooring hardwood laminate vinyl lvp boxes planks">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 9.33h18M3 14.67h18M11 4v5.33M15 9.33v5.34M9 14.67V20"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Flooring &amp; Surfaces</span>
+      <span class="pill pill--amber">Imperial &amp; Metric</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="calculators/flooring-calculator/index.html">Flooring Calculator</a></h3>
+  <p class="card-desc">Determine hardwood, laminate, or vinyl plank area, wastage allowance, and number of cartons needed.</p>
+  <p class="card-output-line">Planks · Cartons · Allowance</p>
+  <div class="card-footer">
+    <a href="calculators/flooring-calculator/index.html">Open Calculator</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Calculator Categories</h2>
+        <p>Organized by trade and renovation stage so you can find every related tool and guide together.</p>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="categories/flooring-and-surfaces/index.html">Explore Categories</a>
+    </div>
+    <div class="grid grid-3">
+      <article class="card card--interactive cat-card">
+  <div class="card-media">
+    <img src="assets/images/cat-flooring.webp" alt="Diagram comparing straight tile grids and staggered flooring planks with waste percentages" width="640" height="400" loading="lazy">
+  </div>
+  <div class="cat-card-head">
+    <h3 class="card-title" style="margin-bottom: 0;"><a href="categories/flooring-and-surfaces/index.html">Flooring &amp; Surfaces</a></h3>
+    <span class="pill">4 tools</span>
+  </div>
+  <p class="card-desc">Calculate tile boxes, hardwood or vinyl planks, multi-zone room square footage, and exact metric-imperial area conversions.</p>
+  <div class="cat-chip-links" aria-label="Flooring &amp; Surfaces tools">
+    <a class="cat-chip" href="calculators/tile-calculator/index.html">undefined</a>
+    <a class="cat-chip" href="calculators/flooring-calculator/index.html">undefined</a>
+    <a class="cat-chip" href="calculators/room-area-calculator/index.html">undefined</a>
+    <a class="cat-chip" href="calculators/square-feet-to-square-meters/index.html">undefined</a>
+  </div>
+  <div class="card-footer">
+    <a href="categories/flooring-and-surfaces/index.html">Explore Flooring &amp; Surfaces</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive cat-card">
+  <div class="card-media">
+    <img src="assets/images/cat-paint.webp" alt="Wall elevation diagram showing door and window cutouts subtracted from gross wall area" width="640" height="400" loading="lazy">
+  </div>
+  <div class="cat-card-head">
+    <h3 class="card-title" style="margin-bottom: 0;"><a href="categories/paint-and-walls/index.html">Paint &amp; Walls</a></h3>
+    <span class="pill">4 tools</span>
+  </div>
+  <p class="card-desc">Estimate interior and exterior paint gallons or liters, wallpaper rolls with pattern repeats, house siding panels, and wall or attic insulation.</p>
+  <div class="cat-chip-links" aria-label="Paint &amp; Walls tools">
+    <a class="cat-chip" href="calculators/paint-calculator/index.html">undefined</a>
+    <a class="cat-chip" href="calculators/wallpaper-calculator/index.html">undefined</a>
+    <a class="cat-chip" href="calculators/siding-calculator/index.html">undefined</a>
+    <a class="cat-chip" href="calculators/insulation-calculator/index.html">undefined</a>
+  </div>
+  <div class="card-footer">
+    <a href="categories/paint-and-walls/index.html">Explore Paint &amp; Walls</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive cat-card">
+  <div class="card-media">
+    <img src="assets/images/cat-concrete.webp" alt="Cross-section diagram showing concrete slab, compacted gravel subbase, and landscape soil layers" width="640" height="400" loading="lazy">
+  </div>
+  <div class="cat-card-head">
+    <h3 class="card-title" style="margin-bottom: 0;"><a href="categories/concrete-and-outdoor/index.html">Concrete &amp; Outdoor</a></h3>
+    <span class="pill">4 tools</span>
+  </div>
+  <p class="card-desc">Plan concrete slabs, footings, and bag counts alongside crushed gravel, garden mulch, and bulk cubic yard or cubic meter deliveries.</p>
+  <div class="cat-chip-links" aria-label="Concrete &amp; Outdoor tools">
+    <a class="cat-chip" href="calculators/concrete-calculator/index.html">undefined</a>
+    <a class="cat-chip" href="calculators/gravel-calculator/index.html">undefined</a>
+    <a class="cat-chip" href="calculators/mulch-calculator/index.html">undefined</a>
+    <a class="cat-chip" href="calculators/cubic-yard-calculator/index.html">undefined</a>
+  </div>
+  <div class="card-footer">
+    <a href="categories/concrete-and-outdoor/index.html">Explore Concrete &amp; Outdoor</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone" data-ad-slot-key="homeTop" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
+</div>
+
+<section class="section">
+  <div class="container" data-directory="calculators">
+    <div class="section-head">
+      <div>
+        <h2>Explore All 12 Construction Tools</h2>
+        <p>Filter by trade category or keyword—every tool includes instant validation, Imperial/Metric units, and live SVG blueprints.</p>
+      </div>
+      <a class="btn btn--secondary btn--sm" href="calculators/index.html">Full Directory View</a>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-tabs" role="group" aria-label="Filter homepage calculators by trade">
+        <button type="button" class="filter-tab" data-filter-cat="all" aria-pressed="true">All (12)</button>
+        <button type="button" class="filter-tab" data-filter-cat="flooring-and-surfaces" aria-pressed="false">Flooring &amp; Surfaces</button>
+        <button type="button" class="filter-tab" data-filter-cat="paint-and-walls" aria-pressed="false">Paint &amp; Walls</button>
+        <button type="button" class="filter-tab" data-filter-cat="concrete-and-outdoor" aria-pressed="false">Concrete &amp; Outdoor</button>
+      </div>
+      <div class="filter-search">
+        <label class="sr-only" for="home-calc-search">Filter tools on homepage</label>
+        <input id="home-calc-search" type="search" data-filter-search placeholder="Filter by material or unit..." autocomplete="off">
+      </div>
+    </div>
+    <p class="small muted" data-filter-count>12 tools shown</p>
+
+    <div class="tool-matrix">
+      <a class="tool-tile" href="calculators/tile-calculator/index.html" data-calc-card data-category="flooring-and-surfaces" data-search="Tile Calculator Flooring &amp; Surfaces Calculate total tiles, box quantities, and net area with customizable waste factors for floors and walls. tile ceramic porcelain grout backsplash floor tile boxes waste">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Tile Calculator</strong>
+    <span class="tool-tile-sub">Tiles · Boxes · Waste %</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/paint-calculator/index.html" data-calc-card data-category="paint-and-walls" data-search="Paint Calculator Paint &amp; Walls Estimate gallons or liters of paint for walls and ceilings with multiple coats and door or window deductions. paint gallons liters coats walls ceiling primer deduction">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="6" rx="1.5"/><path d="M17 6h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-7v3"/><rect x="10" y="15" width="4" height="6" rx="1"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Paint Calculator</strong>
+    <span class="tool-tile-sub">Gallons / L · Coats · Openings</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/flooring-calculator/index.html" data-calc-card data-category="flooring-and-surfaces" data-search="Flooring Calculator Flooring &amp; Surfaces Determine hardwood, laminate, or vinyl plank area, wastage allowance, and number of cartons needed. flooring hardwood laminate vinyl lvp boxes planks">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 9.33h18M3 14.67h18M11 4v5.33M15 9.33v5.34M9 14.67V20"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Flooring Calculator</strong>
+    <span class="tool-tile-sub">Planks · Cartons · Allowance</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/concrete-calculator/index.html" data-calc-card data-category="concrete-and-outdoor" data-search="Concrete Calculator Concrete &amp; Outdoor Calculate cubic yards, cubic meters, and pre-mixed bag counts (40, 50, 60, 80 lb or 20, 25 kg) for slabs, footings, and columns. concrete slab footing column bags 80 lb 60 lb 25 kg cubic yards">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L3 7.5v9L12 21l9-4.5v-9L12 3z"/><path d="M3 7.5L12 12l9-4.5M12 12v9"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Concrete Calculator</strong>
+    <span class="tool-tile-sub">yd³ / m³ · Pre-Mixed Bags</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/wallpaper-calculator/index.html" data-calc-card data-category="paint-and-walls" data-search="Wallpaper Calculator Paint &amp; Walls Estimate wallpaper rolls based on wall perimeter, ceiling height, roll dimensions, and pattern repeat. wallpaper rolls pattern repeat drop match walls trim">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h10a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M16 3v18M8.5 8l1.5 1.5L11.5 8M8.5 14l1.5 1.5L11.5 14"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Wallpaper Calculator</strong>
+    <span class="tool-tile-sub">Rolls · Drops · Repeat Math</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/gravel-calculator/index.html" data-calc-card data-category="concrete-and-outdoor" data-search="Gravel Calculator Concrete &amp; Outdoor Compute crushed stone, pea gravel, and driveway base volume in cubic yards, cubic meters, tons, and metric tonnes. gravel crushed stone driveway base tons tonnes cubic yards">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18"/><path d="M5 18l3-5h8l3 5"/><circle cx="9.5" cy="11" r="1.5"/><circle cx="14.5" cy="10.5" r="1.5"/><circle cx="12" cy="7.5" r="1.5"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Gravel Calculator</strong>
+    <span class="tool-tile-sub">yd³ / m³ · US Tons / Tonnes</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/mulch-calculator/index.html" data-calc-card data-category="concrete-and-outdoor" data-search="Mulch Calculator Concrete &amp; Outdoor Find how many cubic yards, cubic meters, or 2 cu ft / 50 L bags of mulch your garden beds need. mulch wood chips garden landscaping bags cubic yards depth">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M12 19V9"/><path d="M12 13c-4 0-6-3-6-6 3 0 6 2 6 6z"/><path d="M12 11c4 0 6-3 6-6-3 0-6 2-6 6z"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Mulch Calculator</strong>
+    <span class="tool-tile-sub">yd³ / m³ · 2 ft³ / 50 L Bags</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/room-area-calculator/index.html" data-calc-card data-category="flooring-and-surfaces" data-search="Room Area Calculator Flooring &amp; Surfaces Calculate total square footage and square meters for rectangular, L-shaped, or multi-section rooms. room area square footage l-shaped perimeter floor plan zones">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v8h-7v8H4V4z"/><path d="M4 12h9" stroke-dasharray="2 2"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Room Area Calculator</strong>
+    <span class="tool-tile-sub">Multi-Zone sq ft &amp; m²</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/square-feet-to-square-meters/index.html" data-calc-card data-category="flooring-and-surfaces" data-search="Square Feet to Square Meters Converter Flooring &amp; Surfaces Convert accurately between square feet (sq ft) and square meters (m²), plus quick reference steps. square feet square meters sq ft m2 sqm convert area conversion">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="9" height="9" rx="1"/><rect x="12" y="10" width="9" height="9" rx="1"/><path d="M15 4l3 3-3 3M9 20l-3-3 3-3"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Square Feet to Square Meters Converter</strong>
+    <span class="tool-tile-sub">Exact sq ft ↔ m² · Acres</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/cubic-yard-calculator/index.html" data-calc-card data-category="concrete-and-outdoor" data-search="Cubic Yard Calculator Concrete &amp; Outdoor Calculate bulk volume in cubic yards, cubic feet, and cubic meters for rectangular or circular excavations and fills. cubic yard volume cubic feet cubic meters topsoil sand fill">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="12" height="12" rx="1"/><path d="M4 8l4-4h12v12l-4 4"/><path d="M16 8l4-4"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Cubic Yard Calculator</strong>
+    <span class="tool-tile-sub">yd³ · ft³ · m³ · Liters</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/siding-calculator/index.html" data-calc-card data-category="paint-and-walls" data-search="Siding Calculator Paint &amp; Walls Estimate exterior wall and gable siding area in roofing/siding squares (100 sq ft) or m², with opening deductions. siding vinyl siding cladding gable squares exterior facade">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5z"/><path d="M4 14h16M4 17.5h16"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Siding Calculator</strong>
+    <span class="tool-tile-sub">Wall + Gables · Squares</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="tool-tile" href="calculators/insulation-calculator/index.html" data-calc-card data-category="paint-and-walls" data-search="Insulation Calculator Paint &amp; Walls Estimate fiberglass or mineral wool batts, rolls, or loose-fill bags by wall/attic area and framing spacing. insulation batts rolls attic r-value stud spacing bags">
+  <span class="card-icon-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M12 4v16"/><path d="M6.5 7c2 1 2 2.5 0 3.5s2 2.5 0 3.5 2 2.5 0 3"/><path d="M14.5 7c2 1 2 2.5 0 3.5s2 2.5 0 3.5 2 2.5 0 3"/></svg></span>
+  <span class="tool-tile-body">
+    <strong class="tool-tile-title">Insulation Calculator</strong>
+    <span class="tool-tile-sub">Batts / Rolls · Stud Bays</span>
+  </span>
+  <span class="tool-tile-arrow" aria-hidden="true">&rarr;</span>
+</a>
+    </div>
+
+    <div class="callout callout--amber" data-filter-empty hidden>
+      No tools matched your filter. Click <strong>All</strong> or clear the search input.
+    </div>
+  </div>
+</section>
+
+<section class="section section--obsidian">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>How BuildMath Works &amp; Why Builders Trust It</h2>
+        <p>Engineered for field speed, formula transparency, and accurate material ordering.</p>
+      </div>
+    </div>
+    <div class="workflow-steps" style="margin-bottom: 1.5rem;">
+      <article class="card card--obsidian step-card">
+        <span class="step-badge">STEP 01</span>
+        <h3>Select Your Tool &amp; Units</h3>
+        <p class="card-desc">Choose any calculator and switch seamlessly between Imperial (ft, in, yd&sup3;, gal) and Metric (m, cm, m&sup3;, L) with one tap.</p>
+      </article>
+      <article class="card card--obsidian step-card">
+        <span class="step-badge">STEP 02</span>
+        <h3>Preview Live Blueprint Math</h3>
+        <p class="card-desc">Adjust length, width, thickness, openings, and preset waste factors while watching the scaled SVG blueprint and totals update live.</p>
+      </article>
+      <article class="card card--obsidian step-card">
+        <span class="step-badge">STEP 03</span>
+        <h3>Save, Print, or Share URL</h3>
+        <p class="card-desc">Pin rooms into your multi-trade Job Takeoff List, estimate material cost, print clean reports, or copy a pre-filled link.</p>
+      </article>
+    </div>
+    <div class="grid grid-3" style="margin-bottom: 1.5rem;">
+      <article class="card card--obsidian">
+        <span class="step-badge">DUAL UNITS</span>
+        <h3>Native Imperial &amp; Metric</h3>
+        <p class="card-desc">No manual conversion tables needed, plus a collapsible Feet &amp; Inches Decimal Helper right inside each workbench.</p>
+      </article>
+      <article class="card card--obsidian">
+        <span class="step-badge">PACKAGING MATH</span>
+        <h3>Container &amp; Waste Rounding</h3>
+        <p class="card-desc">See net quantities beside cut-waste buffers and rounded retail cartons, bags, rolls, gallons, or cubic yards.</p>
+      </article>
+      <article class="card card--obsidian">
+        <span class="step-badge">TRANSPARENCY</span>
+        <h3>Visible Formulas &amp; Limits</h3>
+        <p class="card-desc">Every calculator shows its exact equation, a worked example, and clear notes on field approximations.</p>
+      </article>
+    </div>
+
+    <div class="ref-strip">
+      <div class="ref-strip-head">
+        <h3>Quick Jobsite Conversion Reference</h3>
+        <a href="calculators/square-feet-to-square-meters/index.html">Open Unit Converter &rarr;</a>
+      </div>
+      <div class="ref-strip-grid">
+        <div class="ref-cell"><code>1 yd&sup3; = 27 ft&sup3;</code><span>0.7646 m&sup3; bulk volume</span></div>
+        <div class="ref-cell"><code>1 sq ft = 0.0929 m&sup2;</code><span>10.764 sq ft per m&sup2;</span></div>
+        <div class="ref-cell"><code>80 lb Bag = 0.60 ft&sup3;</code><span>~45 bags per cubic yard</span></div>
+        <div class="ref-cell"><code>1 Square = 100 sq ft</code><span>9.29 m&sup2; siding / roofing</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Educational Construction Guides</h2>
+        <p>Step-by-step measurement tutorials explaining waste factors, spread rates, concrete bag yield, and compaction.</p>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="guides/index.html">All 16 Guides</a>
+    </div>
+    <div class="grid grid-3">
+      <article class="card card--interactive" data-guide-card data-category="flooring-and-surfaces" data-search="How to Measure a Room Accurately for Flooring, Tile, and Paint Flooring &amp; Surfaces Break irregular, L-shaped, and alcove rooms into clean rectangles, verify diagonal squareness, and record wall heights without missing closets.">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Flooring &amp; Surfaces</span>
+      <span>6 min read</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="guides/how-to-measure-a-room-accurately/index.html">How to Measure a Room Accurately for Flooring, Tile, and Paint</a></h3>
+  <p class="card-desc">Break irregular, L-shaped, and alcove rooms into clean rectangles, verify diagonal squareness, and record wall heights without missing closets.</p>
+  <div class="card-footer">
+    <a href="guides/how-to-measure-a-room-accurately/index.html">Read Tutorial</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive" data-guide-card data-category="flooring-and-surfaces" data-search="Understanding Tile Waste Factors by Layout Pattern Flooring &amp; Surfaces Why 10% waste works for straight grids while diagonal, herringbone, and large-format layouts often require 15% to 20% extra tile.">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Flooring &amp; Surfaces</span>
+      <span>7 min read</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="guides/understanding-tile-waste-factors/index.html">Understanding Tile Waste Factors by Layout Pattern</a></h3>
+  <p class="card-desc">Why 10% waste works for straight grids while diagonal, herringbone, and large-format layouts often require 15% to 20% extra tile.</p>
+  <div class="card-footer">
+    <a href="guides/understanding-tile-waste-factors/index.html">Read Tutorial</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive" data-guide-card data-category="paint-and-walls" data-search="How Much Paint Do I Need? Coverage Math, Coats, and Surface Porosity Paint &amp; Walls Use standard 350–400 sq ft per gallon (9–10 m²/L) spread rates properly, account for bare drywall absorption, and plan two-coat coverage.">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Paint &amp; Walls</span>
+      <span>6 min read</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="guides/how-much-paint-do-i-need/index.html">How Much Paint Do I Need? Coverage Math, Coats, and Surface Porosity</a></h3>
+  <p class="card-desc">Use standard 350–400 sq ft per gallon (9–10 m²/L) spread rates properly, account for bare drywall absorption, and plan two-coat coverage.</p>
+  <div class="card-footer">
+    <a href="guides/how-much-paint-do-i-need/index.html">Read Tutorial</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive" data-guide-card data-category="concrete-and-outdoor" data-search="Calculating Concrete Bags for a Slab: Volume, Yield, and Mixing Margins Concrete &amp; Outdoor Compare 40 lb, 50 lb, 60 lb, 80 lb, and 20–25 kg bag yields, understand when ready-mix delivery makes more sense, and avoid short-pouring.">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Concrete &amp; Outdoor</span>
+      <span>7 min read</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="guides/calculating-concrete-bags-for-a-slab/index.html">Calculating Concrete Bags for a Slab: Volume, Yield, and Mixing Margins</a></h3>
+  <p class="card-desc">Compare 40 lb, 50 lb, 60 lb, 80 lb, and 20–25 kg bag yields, understand when ready-mix delivery makes more sense, and avoid short-pouring.</p>
+  <div class="card-footer">
+    <a href="guides/calculating-concrete-bags-for-a-slab/index.html">Read Tutorial</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive" data-guide-card data-category="paint-and-walls" data-search="Wallpaper Pattern Repeat Explained: Straight Match vs. Drop Match Math Paint &amp; Walls Learn why pattern repeat shortens usable drops per roll and how to compute exact strip lengths before ordering designer wallpaper.">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Paint &amp; Walls</span>
+      <span>6 min read</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="guides/wallpaper-pattern-repeat-explained/index.html">Wallpaper Pattern Repeat Explained: Straight Match vs. Drop Match Math</a></h3>
+  <p class="card-desc">Learn why pattern repeat shortens usable drops per roll and how to compute exact strip lengths before ordering designer wallpaper.</p>
+  <div class="card-footer">
+    <a href="guides/wallpaper-pattern-repeat-explained/index.html">Read Tutorial</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+<article class="card card--interactive" data-guide-card data-category="concrete-and-outdoor" data-search="Gravel Depth, Compaction Ratios, and Tonnage Estimates for Driveways Concrete &amp; Outdoor Choose practical base depths for walkways, patios, and driveways, and convert loose cubic yards to tons using realistic crushed-stone density.">
+  <div class="card-top-row">
+    <span class="card-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+    <div class="card-meta" style="margin-bottom: 0;">
+      <span class="pill">Concrete &amp; Outdoor</span>
+      <span>6 min read</span>
+    </div>
+  </div>
+  <h3 class="card-title"><a href="guides/gravel-depth-and-compaction-guide/index.html">Gravel Depth, Compaction Ratios, and Tonnage Estimates for Driveways</a></h3>
+  <p class="card-desc">Choose practical base depths for walkways, patios, and driveways, and convert loose cubic yards to tons using realistic crushed-stone density.</p>
+  <div class="card-footer">
+    <a href="guides/gravel-depth-and-compaction-guide/index.html">Read Tutorial</a>
+    <span aria-hidden="true">&rarr;</span>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="faq-split">
+      <div class="faq-intro">
+        <h2>Frequently Asked Questions</h2>
+        <p>Quick answers about measurement accuracy, waste percentages, and how BuildMath handles data.</p>
+        <div class="faq-intro-actions">
+          <a class="btn btn--primary btn--sm" href="calculators/index.html">Explore Calculators</a>
+          <a class="btn btn--ghost btn--sm" href="contact/index.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Are BuildMath calculators free to use for commercial contractors and DIY homeowners?</summary>
+          <div class="faq-answer">
+            <p>Yes. Every calculator and measurement guide on BuildMath.site is completely free to use with no account, login, or subscription required.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I switch between feet/inches and metric meters/centimeters?</summary>
+          <div class="faq-answer">
+            <p>Yes. Every tool includes an instant Imperial and Metric unit switcher at the top of the workbench, along with a collapsible feet-and-inches decimal helper for tape-measure conversions.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Why do the calculators include waste percentages and round up container counts?</summary>
+          <div class="faq-answer">
+            <p>Real construction installs incur perimeter cuts, diagonal scrap, pattern repeats, and irregular subgrades. BuildMath lets you configure the waste percentage and rounds material units up to whole boxes, cans, bags, or bundles so you are less likely to run short mid-project.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Should I rely solely on these estimates when ordering structural materials?</summary>
+          <div class="faq-answer">
+            <p>Use BuildMath results for practical planning and budgeting, then confirm final quantities against manufacturer coverage labels, structural drawings, and local building codes before placing bulk orders.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Build<span style="color: var(--color-amber-500);">Math</span>.site</div>
+        <p class="small">Measure Smarter. Build Better. Free, transparent home improvement calculators and DIY measurement guides in Imperial and Metric units.</p>
+        <p class="small">All material calculations are planning estimates. Always verify manufacturer coverage specifications and local building codes before purchasing.</p>
+      </div>
+
+      <div>
+        <h2>Calculators</h2>
+        <ul class="footer-links">
+          <li><a href="calculators/index.html">All 12 Calculators</a></li>
+          <li><a href="calculators/tile-calculator/index.html">Tile Calculator</a></li>
+          <li><a href="calculators/paint-calculator/index.html">Paint Calculator</a></li>
+          <li><a href="calculators/flooring-calculator/index.html">Flooring Calculator</a></li>
+          <li><a href="calculators/concrete-calculator/index.html">Concrete Calculator</a></li>
+          <li><a href="calculators/cubic-yard-calculator/index.html">Cubic Yard Calculator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Explore</h2>
+        <ul class="footer-links">
+          <li><a href="categories/flooring-and-surfaces/index.html">Flooring &amp; Surfaces</a></li>
+          <li><a href="categories/paint-and-walls/index.html">Paint &amp; Walls</a></li>
+          <li><a href="categories/concrete-and-outdoor/index.html">Concrete &amp; Outdoor</a></li>
+          <li><a href="guides/index.html">Guides &amp; Tutorials</a></li>
+          <li><a href="about/index.html">About BuildMath.site</a></li>
+          <li><a href="contact/index.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Legal &amp; Privacy</h2>
+        <ul class="footer-links">
+          <li><a href="legal/privacy-policy/index.html">Privacy Policy</a></li>
+          <li><a href="legal/terms-of-use/index.html">Terms of Use</a></li>
+          <li><a href="legal/disclaimer/index.html">Estimate Disclaimer</a></li>
+          <li><a href="legal/cookies/index.html">Cookie Information</a></li>
+          <li><button type="button" class="footer-link-btn" data-consent-manage>Cookie Preferences</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span data-current-year>2026</span> BuildMath.site. All rights reserved.</span>
+      <span>Built for international homeowners, DIYers, and contractors.</span>
+    </div>
+  </div>
+</footer>
+<aside id="mn-consent-banner" class="consent-banner" role="dialog" aria-labelledby="mn-consent-title" aria-describedby="mn-consent-desc" hidden>
+  <h2 id="mn-consent-title" style="font-size: 1.05rem; margin-bottom: 0.35rem;">Cookie &amp; Privacy Preferences</h2>
+  <p id="mn-consent-desc" class="small muted" style="margin-bottom: 0;">
+    BuildMath.site uses essential browser storage to remember your consent choice and unit preferences. Optional analytics and advertising remain disabled unless you allow them.
+    <a href="legal/cookies/index.html">Read our Cookie Policy</a>.
+  </p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn--primary btn--sm" data-consent-accept>Accept All</button>
+    <button type="button" class="btn btn--ghost btn--sm" data-consent-reject>Reject Non-Essential</button>
+    <button type="button" class="btn btn--ghost btn--sm" data-consent-manage>Manage Preferences</button>
+  </div>
+</aside>
+
+<div id="mn-consent-modal" class="consent-modal" role="dialog" aria-modal="true" aria-labelledby="mn-modal-title" hidden>
+  <div class="consent-dialog">
+    <h2 id="mn-modal-title">Manage Privacy Preferences</h2>
+    <p class="small muted">Choose which optional technologies BuildMath.site may load. Calculators work identically regardless of your selection.</p>
+
+    <div class="consent-option">
+      <div>
+        <strong>Essential Storage</strong>
+        <p class="small muted" style="margin: 0;">Required to store your privacy decision and basic site usability.</p>
+      </div>
+      <input type="checkbox" checked disabled aria-label="Essential Storage always active">
+    </div>
+
+    <div class="consent-option">
+      <div>
+        <label for="mn-consent-analytics"><strong>Analytics (Google Analytics 4)</strong></label>
+        <p class="small muted" style="margin: 0;">Helps measure aggregate page usefulness when GA4 is configured.</p>
+      </div>
+      <input id="mn-consent-analytics" type="checkbox">
+    </div>
+
+    <div class="consent-option">
+      <div>
+        <label for="mn-consent-ads"><strong>Advertising (Google AdSense)</strong></label>
+        <p class="small muted" style="margin: 0;">Controls personalized advertising preferences when AdSense is enabled.</p>
+      </div>
+      <input id="mn-consent-ads" type="checkbox">
+    </div>
+
+    <div class="consent-actions">
+      <button type="button" class="btn btn--primary btn--sm" data-consent-save>Save Preferences</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-consent-accept>Accept All</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-consent-reject>Reject Non-Essential</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-consent-close>Close</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+# BuildMath.site ads.txt placeholder
+# Add your verified Google AdSense publisher record only AFTER your site is approved:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

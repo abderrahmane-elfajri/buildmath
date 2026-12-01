@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09182b">
+  <title>Tile Calculator (Imperial &amp; Metric) — Boxes, Tiles &amp; Waste | BuildMath.site</title>
+  <meta name="description" content="Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.">
+  <link rel="canonical" href="https://buildmath.site/calculators/tile-calculator/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="../../assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/images/favicon.png">
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+
+  <meta property="og:site_name" content="BuildMath.site">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tile Calculator (Imperial &amp; Metric) — Boxes, Tiles &amp; Waste | BuildMath.site">
+  <meta property="og:description" content="Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.">
+  <meta property="og:url" content="https://buildmath.site/calculators/tile-calculator/">
+  <meta property="og:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tile Calculator (Imperial &amp; Metric) — Boxes, Tiles &amp; Waste | BuildMath.site">
+  <meta name="twitter:description" content="Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.">
+  <meta name="twitter:image" content="https://buildmath.site/assets/images/hero-blueprint.webp">
+
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/ads.css">
+  <link rel="stylesheet" href="../../assets/css/calculator.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://buildmath.site/calculators/tile-calculator/#webapp",
+      "name": "Tile Calculator — BuildMath.site",
+      "url": "https://buildmath.site/calculators/tile-calculator/",
+      "description": "Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://buildmath.site/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://buildmath.site/calculators/tile-calculator/#webpage",
+      "url": "https://buildmath.site/calculators/tile-calculator/",
+      "name": "Tile Calculator (Imperial & Metric) — Boxes, Tiles & Waste | BuildMath.site",
+      "description": "Calculate exact tiles, cartons needed, and waste margins for floors, walls, and backsplashes in feet/inches or meters/centimeters.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://buildmath.site/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://buildmath.site/calculators/tile-calculator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://buildmath.site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculators",
+          "item": "https://buildmath.site/calculators/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Flooring & Surfaces",
+          "item": "https://buildmath.site/categories/flooring-and-surfaces/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Tile Calculator",
+          "item": "https://buildmath.site/calculators/tile-calculator/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script src="../../assets/js/config.js" defer></script>
+  <script src="../../assets/js/consent.js" defer></script>
+  <script src="../../assets/js/ads.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/site.js" defer></script>
+  <script src="../../assets/js/calc-formulas.js" defer></script>
+  <script src="../../assets/js/calc-diagrams.js" defer></script>
+  <script src="../../assets/js/calc-core.js" defer></script>
+  <script src="../../assets/js/calculators/tile-calculator.js" defer></script>
+</head>
+<body data-root="../..">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="../../index.html">
+      <img src="../../assets/images/logo-mark.webp" alt="" aria-hidden="true" width="56" height="38">
+      <span>
+        Build<span style="color: var(--color-amber-700);">Math</span>.site
+        <span class="brand-tagline">Measure Smarter. Build Better.</span>
+      </span>
+    </a>
+
+    <button id="mn-nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mn-primary-nav">
+      Menu
+    </button>
+
+    <nav id="mn-primary-nav" class="primary-nav" aria-label="Primary Navigation">
+      <ul class="nav-list">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../calculators/index.html">Calculators</a></li>
+        <li><a href="../../categories/flooring-and-surfaces/index.html">Flooring</a></li>
+        <li><a href="../../categories/paint-and-walls/index.html">Paint &amp; Walls</a></li>
+        <li><a href="../../categories/concrete-and-outdoor/index.html">Concrete &amp; Outdoor</a></li>
+        <li><a href="../../guides/index.html">Guides</a></li>
+        <li><a href="../../about/index.html">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang-btn="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang-btn="es" aria-pressed="false">ES</button>
+        <button type="button" data-lang-btn="ar" aria-pressed="false">AR</button>
+      </div>
+      <a class="btn btn--primary btn--sm header-cta" href="../../calculators/index.html">All 12 Tools</a>
+    </div>
+  </div>
+</header>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><ol><li><a href="../../index.html">Home</a></li><li><a href="../../calculators/index.html">Calculators</a></li><li><a href="../../categories/flooring-and-surfaces/index.html">Flooring &amp; Surfaces</a></li><li aria-current="page">Tile Calculator</li></ol></div></nav>
+<main id="main-content" tabindex="-1">
+
+<section class="page-header page-header--compact">
+  <div class="container">
+    <span class="pill" style="margin-bottom: 0.45rem;">Flooring &amp; Surfaces</span>
+    <h1>Tile Calculator</h1>
+    <p class="hero-lead">Estimate total tiles, boxes to buy, and spare pieces with grout-joint and pattern waste allowances.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="calc-workbench">
+      <div class="calc-panel">
+        <div class="calc-toolbar">
+          <div class="unit-switch" role="group" aria-label="Measurement unit system">
+            <button type="button" data-unit-btn="imperial" aria-pressed="true">Imperial (ft / in)</button>
+            <button type="button" data-unit-btn="metric" aria-pressed="false">Metric (m / cm)</button>
+          </div>
+          <button id="mn-calc-reset" type="button" class="btn btn--ghost btn--sm">Reset Defaults</button>
+        </div>
+
+        <form id="mn-calc-form" data-calc-slug="tile-calculator" class="calc-fields" novalidate autocomplete="off">
+          
+      <div class="calc-row calc-row--2">
+        <div class="calc-field">
+          <label for="area-length">Area Length</label>
+          <div class="input-group">
+            <input id="area-length" type="number" inputmode="decimal" step="any" min="0.01" required>
+            <span class="input-unit" data-unit-label="len">ft</span>
+          </div>
+        </div>
+        <div class="calc-field">
+          <label for="area-width">Area Width</label>
+          <div class="input-group">
+            <input id="area-width" type="number" inputmode="decimal" step="any" min="0.01" required>
+            <span class="input-unit" data-unit-label="len">ft</span>
+          </div>
+        </div>
+      </div>
+      <div class="calc-row calc-row--3">
+        <div class="calc-field">
+          <label for="tile-length">Tile Length</label>
+          <div class="input-group">
+            <input id="tile-length" type="number" inputmode="decimal" step="any" min="0.1" required>
+            <span class="input-unit" data-unit-label="tile">in</span>
+          </div>
+        </div>
+        <div class="calc-field">
+          <label for="tile-width">Tile Width</label>
+          <div class="input-group">
+            <input id="tile-width" type="number" inputmode="decimal" step="any" min="0.1" required>
+            <span class="input-unit" data-unit-label="tile">in</span>
+          </div>
+        </div>
+        <div class="calc-field">
+          <label for="grout-gap">Grout Joint</label>
+          <div class="input-group">
+            <input id="grout-gap" type="number" inputmode="decimal" step="any" min="0" required>
+            <span class="input-unit" data-unit-label="grout">in</span>
+          </div>
+          <div class="field-hint">Typical: 1/8" (0.125) or 3 mm</div>
+        </div>
+      </div>
+      <div class="calc-row calc-row--2">
+        <div class="calc-field">
+          <label for="tiles-per-box">Tiles per Box / Carton</label>
+          <div class="input-group">
+            <input id="tiles-per-box" type="number" inputmode="decimal" step="1" min="1" required>
+            <span class="input-unit">tiles</span>
+          </div>
+        </div>
+        <div class="calc-field">
+          <label for="waste-pct">Waste Margin</label>
+          <div class="input-group">
+            <input id="waste-pct" type="number" inputmode="decimal" step="1" min="0" max="100" required>
+            <span class="input-unit">%</span>
+          </div>
+          <div class="preset-row" role="group" aria-label="Quick presets for waste-pct"><button type="button" class="preset-chip" data-set-target="waste-pct" data-set-val="0" aria-pressed="false">0%</button><button type="button" class="preset-chip" data-set-target="waste-pct" data-set-val="10" aria-pressed="false">10% Straight</button><button type="button" class="preset-chip" data-set-target="waste-pct" data-set-val="15" aria-pressed="false">15% Diagonal</button><button type="button" class="preset-chip" data-set-target="waste-pct" data-set-val="20" aria-pressed="false">20% Pattern</button></div>
+          <div class="field-hint">10% grid, 15% diagonal/herringbone</div>
+        </div>
+      </div>
+    
+          <div id="mn-calc-error" class="calc-error-summary" role="alert" hidden></div>
+          <div class="calc-actions">
+            <button type="submit" class="btn btn--primary">Calculate Estimate</button>
+          </div>
+        </form>
+
+        <details class="ft-in-helper">
+          <summary>Feet &amp; Inches Quick Decimal Helper (ft' in&quot; &rarr; Decimal ft)</summary>
+          <div class="ft-in-grid">
+            <div class="calc-field">
+              <label for="mn-ftin-ft">Feet</label>
+              <input id="mn-ftin-ft" type="number" inputmode="decimal" min="0" value="12" aria-label="Whole feet">
+            </div>
+            <div class="calc-field">
+              <label for="mn-ftin-in">Inches</label>
+              <input id="mn-ftin-in" type="number" inputmode="decimal" min="0" max="11.99" step="0.25" value="6" aria-label="Remaining inches">
+            </div>
+            <div class="calc-field">
+              <span class="small muted">Decimal Feet</span>
+              <strong id="mn-ftin-out" style="display:block;padding-block:0.45rem;color:var(--color-navy-950);">12.5 ft</strong>
+            </div>
+            <div>
+              <button id="mn-ftin-copy" type="button" class="btn btn--ghost btn--sm">Copy ft</button>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <aside class="calc-results" aria-live="polite" aria-label="Calculation Results">
+        <div class="calc-results-head">
+          <h2>Estimated Materials</h2>
+          <div class="calc-result-actions">
+            <button id="mn-save-job" type="button" class="btn-copy-result">+ Save to Job</button>
+            <button id="mn-copy-result" type="button" class="btn-copy-result">Copy Summary</button>
+            <button id="mn-share-result" type="button" class="btn-share-result">Share Link</button>
+            <button id="mn-print-result" type="button" class="btn-print-result">Print Report</button>
+          </div>
+        </div>
+        <div class="result-hero">
+          <div class="result-hero-label">Recommended Quantity</div>
+          <div id="mn-result-hero" class="result-hero-value">—</div>
+          <div id="mn-result-sub" class="result-hero-sub">Adjust measurements to update live.</div>
+        </div>
+        <div id="mn-calc-schematic" class="calc-schematic-box"></div>
+        <div id="mn-result-metrics" class="result-metrics"></div>
+        <details class="result-budget">
+          <summary>Optional Material Cost Estimator</summary>
+          <div class="result-budget-body">
+            <div>
+              <label for="mn-unit-price">Unit Price ($ / &euro; / &pound; per recommended unit)</label>
+              <input id="mn-unit-price" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 42.50">
+            </div>
+            <div class="result-budget-total">
+              <span>Estimated Material Cost</span>
+              <strong id="mn-budget-total">0.00</strong>
+            </div>
+          </div>
+        </details>
+        <details class="job-takeoff-box">
+          <summary class="job-takeoff-head">Saved Job Takeoff List (<span id="mn-job-count">0</span>)</summary>
+          <ul id="mn-job-list" class="job-takeoff-items"></ul>
+          <div class="job-takeoff-footer">
+            <button id="mn-job-copy-all" type="button" class="btn-copy-result">Copy All Items</button>
+            <button id="mn-job-clear" type="button" class="btn-print-result">Clear List</button>
+          </div>
+        </details>
+        <p id="mn-result-note" class="result-note">
+          Planning estimate only: actual quantities vary with site conditions, cut patterns, and product packaging. Verify manufacturer coverage before purchasing.
+        </p>
+      </aside>
+    </div>
+
+    <!-- Canonical AdSense-ready container (stays collapsed while config.adsEnabled is false) -->
+<aside class="mn-ad-zone" data-ad-slot-key="calculatorBottom" data-ad-format="auto" data-ad-state="disabled" aria-label="Advertisement" hidden>
+  <div class="mn-ad-frame">
+    <span class="mn-ad-label">Advertisement</span>
+    <div class="mn-ad-inner"></div>
+  </div>
+</aside>
+
+    <div class="article-layout" style="margin-top: 2rem;">
+      <article class="prose">
+        <h2>Formula &amp; Calculation Method</h2>
+        
+      <div class="formula-box">Net Area = Area Length &times; Area Width
+Total Area = Net Area &times; (1 + Waste% / 100)
+Effective Tile Area = (Tile Length + Grout Gap) &times; (Tile Width + Grout Gap)
+Tiles Needed = ceil(Total Area / Effective Tile Area)
+Boxes Needed = ceil(Tiles Needed / Tiles per Box)</div>
+    
+
+        <h2>Worked Practical Example</h2>
+        
+      <p>Suppose you are tiling a <strong>12 ft &times; 10 ft</strong> bathroom floor (<code>120 sq ft</code>) with <strong>12 &times; 12 in</strong> porcelain tiles, a <strong>0.125 in</strong> grout gap, <strong>10 tiles per box</strong>, and a <strong>10% waste margin</strong>:</p>
+      <ol>
+        <li>Total area with waste: <code>120 &times; 1.10 = 132 sq ft</code>.</li>
+        <li>Effective single-tile footprint: <code>(12.125 / 12) &times; (12.125 / 12) = 1.021 sq ft</code>.</li>
+        <li>Tiles required: <code>ceil(132 / 1.021) = 130 tiles</code>.</li>
+        <li>Cartons to buy: <code>ceil(130 / 10) = 13 boxes</code>.</li>
+      </ol>
+    
+
+        <h2>Practical Tips Before You Buy</h2>
+        <ul>
+          <li>Always buy an extra box or keep spare tiles from the same dye lot for future repairs.</li>
+          <li>Large-format planks (such as 24 &times; 48 in) create larger offcuts in narrow rooms—consider 15% waste.</li>
+        </ul>
+
+        <div class="callout callout--amber">
+          <strong>Approximate Estimate Notice:</strong> All calculations assume standard rectangular/cylindrical geometry and uniform site conditions. Read our <a href="../../legal/disclaimer/index.html">Estimate Disclaimer</a> for full details.
+        </div>
+      </article>
+
+      <aside>
+        <div class="sidebar-panel">
+          <h3>Related Calculators</h3>
+          <ul class="sidebar-links">
+            <li><a href="../../calculators/flooring-calculator/index.html">Flooring Calculator</a></li>
+            <li><a href="../../calculators/room-area-calculator/index.html">Room Area Calculator</a></li>
+            <li><a href="../../calculators/square-feet-to-square-meters/index.html">Square Feet to Square Meters Converter</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-panel">
+          <h3>Related Guides</h3>
+          <ul class="sidebar-links">
+            <li><a href="../../guides/understanding-tile-waste-factors/index.html">Understanding Tile Waste Factors by Layout Pattern</a></li>
+            <li><a href="../../guides/how-to-measure-a-room-accurately/index.html">How to Measure a Room Accurately for Flooring, Tile, and Paint</a></li>
+            <li><a href="../../guides/preparing-accurate-material-takeoffs-for-contractors/index.html">Preparing Clean Material Takeoffs for Multi-Room Renovations</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Build<span style="color: var(--color-amber-500);">Math</span>.site</div>
+        <p class="small">Measure Smarter. Build Better. Free, transparent home improvement calculators and DIY measurement guides in Imperial and Metric units.</p>
+        <p class="small">All material calculations are planning estimates. Always verify manufacturer coverage specifications and local building codes before purchasing.</p>
+      </div>
+
+      <div>
+        <h2>Calculators</h2>
+        <ul class="footer-links">
+          <li><a href="../../calculators/index.html">All 12 Calculators</a></li>
+          <li><a href="../../calculators/tile-calculator/index.html">Tile Calculator</a></li>
+          <li><a href="../../calculators/paint-calculator/index.html">Paint Calculator</a></li>
+          <li><a href="../../calculators/flooring-calculator/index.html">Flooring Calculator</a></li>
+          <li><a href="../../calculators/concrete-calculator/index.html">Concrete Calculator</a></li>
+          <li><a href="../../calculators/cubic-yard-calculator/index.html">Cubic Yard Calculator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Explore</h2>
+        <ul class="footer-links">
+          <li><a href="../../categories/flooring-and-surfaces/index.html">Flooring &amp; Surfaces</a></li>
+          <li><a href="../../categories/paint-and-walls/index.html">Paint &amp; Walls</a></li>
+          <li><a href="../../categories/concrete-and-outdoor/index.html">Concrete &amp; Outdoor</a></li>
+          <li><a href="../../guides/index.html">Guides &amp; Tutorials</a></li>
+          <li><a href="../../about/index.html">About BuildMath.site</a></li>
+          <li><a href="../../contact/index.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Legal &amp; Privacy</h2>
+        <ul class="footer-links">
+          <li><a href="../../legal/privacy-policy/index.html">Privacy Policy</a></li>
+          <li><a href="../../legal/terms-of-use/index.html">Terms of Use</a></li>
+          <li><a href="../../legal/disclaimer/index.html">Estimate Disclaimer</a></li>
+          <li><a href="../../legal/cookies/index.html">Cookie Information</a></li>
+          <li><button type="button" class="footer-link-btn" data-consent-manage>Cookie Preferences</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span data-current-year>2026</span> BuildMath.site. All rights reserved.</span>
+      <span>Built for international homeowners, DIYers, and contractors.</span>
+    </div>
+  </div>
+</footer>
+<aside id="mn-consent-banner" class="consent-banner" role="dialog" aria-labelledby="mn-consent-title" aria-describedby="mn-consent-desc" hidden>
+  <h2 id="mn-consent-title" style="font-size: 1.05rem; margin-bottom: 0.35rem;">Cookie &amp; Privacy Preferences</h2>
+  <p id="mn-consent-desc" class="small muted" style="margin-bottom: 0;">
+    BuildMath.site uses essential browser storage to remember your consent choice and unit preferences. Optional analytics and advertising remain disabled unless you allow them.
+    <a href="../../legal/cookies/index.html">Read our Cookie Policy</a>.
+  </p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn--primary btn--sm" data-consent-accept>Accept All</button>
+    <button type="button" class="btn btn--ghost btn--sm" data-consent-reject>Reject Non-Essential</button>
+    <button type="button" class="btn btn--ghost btn--sm" data-consent-manage>Manage Preferences</button>
+  </div>
+</aside>
+
+<div id="mn-consent-modal" class="consent-modal" role="dialog" aria-modal="true" aria-labelledby="mn-modal-title" hidden>
+  <div class="consent-dialog">
+    <h2 id="mn-modal-title">Manage Privacy Preferences</h2>
+    <p class="small muted">Choose which optional technologies BuildMath.site may load. Calculators work identically regardless of your selection.</p>
+
+    <div class="consent-option">
+      <div>
+        <strong>Essential Storage</strong>
+        <p class="small muted" style="margin: 0;">Required to store your privacy decision and basic site usability.</p>
+      </div>
+      <input type="checkbox" checked disabled aria-label="Essential Storage always active">
+    </div>
+
+    <div class="consent-option">
+      <div>
+        <label for="mn-consent-analytics"><strong>Analytics (Google Analytics 4)</strong></label>
+        <p class="small muted" style="margin: 0;">Helps measure aggregate page usefulness when GA4 is configured.</p>
+      </div>
+      <input id="mn-consent-analytics" type="checkbox">
+    </div>
+
+    <div class="consent-option">
+      <div>
+        <label for="mn-consent-ads"><strong>Advertising (Google AdSense)</strong></label>
+        <p class="small muted" style="margin: 0;">Controls personalized advertising preferences when AdSense is enabled.</p>
+      </div>
+      <input id="mn-consent-ads" type="checkbox">
+    </div>
+
+    <div class="consent-actions">
+      <button type="button" class="btn btn--primary btn--sm" data-consent-save>Save Preferences</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-consent-accept>Accept All</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-consent-reject>Reject Non-Essential</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-consent-close>Close</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

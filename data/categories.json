@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "flooring-and-surfaces",
+    "name": "Flooring & Surfaces",
+    "shortName": "Flooring & Surfaces",
+    "url": "/categories/flooring-and-surfaces/",
+    "description": "Calculate tile boxes, hardwood or vinyl planks, multi-zone room square footage, and exact metric-imperial area conversions.",
+    "calculators": [
+      "tile-calculator",
+      "flooring-calculator",
+      "room-area-calculator",
+      "square-feet-to-square-meters"
+    ]
+  },
+  {
+    "slug": "paint-and-walls",
+    "name": "Paint & Walls",
+    "shortName": "Paint & Walls",
+    "url": "/categories/paint-and-walls/",
+    "description": "Estimate interior and exterior paint gallons or liters, wallpaper rolls with pattern repeats, house siding panels, and wall or attic insulation.",
+    "calculators": [
+      "paint-calculator",
+      "wallpaper-calculator",
+      "siding-calculator",
+      "insulation-calculator"
+    ]
+  },
+  {
+    "slug": "concrete-and-outdoor",
+    "name": "Concrete & Outdoor",
+    "shortName": "Concrete & Outdoor",
+    "url": "/categories/concrete-and-outdoor/",
+    "description": "Plan concrete slabs, footings, and bag counts alongside crushed gravel, garden mulch, and bulk cubic yard or cubic meter deliveries.",
+    "calculators": [
+      "concrete-calculator",
+      "gravel-calculator",
+      "mulch-calculator",
+      "cubic-yard-calculator"
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+/* BuildMath AdSense-Compliant Container Styles
+   - Strict separation from interactive calculator controls (>= 2rem vertical spacing)
+   - Explicit "Advertisement" labeling
+   - Reserved dimensions only when active; collapsed cleanly when disabled or blocked
+*/
+
+.mn-ad-zone {
+  margin-block: var(--space-8);
+  clear: both;
+}
+
+.mn-ad-zone[data-ad-state="disabled"],
+.mn-ad-zone[hidden] {
+  display: none;
+}
+
+@media (max-width: 959px) {
+  .mn-ad-zone--sidebar {
+    display: none;
+  }
+}
+
+.mn-ad-frame {
+  background: var(--color-surface-muted);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3) var(--space-4);
+  text-align: center;
+  overflow: hidden;
+}
+
+.mn-ad-label {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+  margin-bottom: var(--space-2);
+}
+
+.mn-ad-inner {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mn-ad-zone--sidebar .mn-ad-inner {
+  min-height: 250px;
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "how-to-measure-a-room-accurately",
+    "title": "How to Measure a Room Accurately for Flooring, Tile, and Paint",
+    "category": "flooring-and-surfaces",
+    "categoryName": "Flooring & Surfaces",
+    "url": "/guides/how-to-measure-a-room-accurately/",
+    "readTime": "6 min read",
+    "published": "2026-11-12",
+    "excerpt": "Break irregular, L-shaped, and alcove rooms into clean rectangles, verify diagonal squareness, and record wall heights without missing closets.",
+    "calculators": ["room-area-calculator", "flooring-calculator", "tile-calculator"]
+  },
+  {
+    "slug": "understanding-tile-waste-factors",
+    "title": "Understanding Tile Waste Factors by Layout Pattern",
+    "category": "flooring-and-surfaces",
+    "categoryName": "Flooring & Surfaces",
+    "url": "/guides/understanding-tile-waste-factors/",
+    "readTime": "7 min read",
+    "published": "2026-11-12",
+    "excerpt": "Why 10% waste works for straight grids while diagonal, herringbone, and large-format layouts often require 15% to 20% extra tile.",
+    "calculators": ["tile-calculator", "room-area-calculator"]
+  },
+  {
+    "slug": "how-much-paint-do-i-need",
+    "title": "How Much Paint Do I Need? Coverage Math, Coats, and Surface Porosity",
+    "category": "paint-and-walls",
+    "categoryName": "Paint & Walls",
+    "url": "/guides/how-much-paint-do-i-need/",
+    "readTime": "6 min read",
+    "published": "2026-11-12",
+    "excerpt": "Use standard 350–400 sq ft per gallon (9–10 m²/L) spread rates properly, account for bare drywall absorption, and plan two-coat coverage.",
+    "calculators": ["paint-calculator", "room-area-calculator"]
+  },
+  {
+    "slug": "calculating-concrete-bags-for-a-slab",
+    "title": "Calculating Concrete Bags for a Slab: Volume, Yield, and Mixing Margins",
+    "category": "concrete-and-outdoor",
+    "categoryName": "Concrete & Outdoor",
+    "url": "/guides/calculating-concrete-bags-for-a-slab/",
+    "readTime": "7 min read",
+    "published": "2026-11-12",
+    "excerpt": "Compare 40 lb, 50 lb, 60 lb, 80 lb, and 20–25 kg bag yields, understand when ready-mix delivery makes more sense, and avoid short-pouring.",
+    "calculators": ["concrete-calculator", "cubic-yard-calculator"]
+  },
+  {
+    "slug": "wallpaper-pattern-repeat-explained",
+    "title": "Wallpaper Pattern Repeat Explained: Straight Match vs. Drop Match Math",
+    "category": "paint-and-walls",
+    "categoryName": "Paint & Walls",
+    "url": "/guides/wallpaper-pattern-repeat-explained/",
+    "readTime": "6 min read",
+    "published": "2026-11-12",
+    "excerpt": "Learn why pattern repeat shortens usable drops per roll and how to compute exact strip lengths before ordering designer wallpaper.",
+    "calculators": ["wallpaper-calculator", "paint-calculator"]
+  },
+  {
+    "slug": "gravel-depth-and-compaction-guide",
+    "title": "Gravel Depth, Compaction Ratios, and Tonnage Estimates for Driveways",
+    "category": "concrete-and-outdoor",
+    "categoryName": "Concrete & Outdoor",
+    "url": "/guides/gravel-depth-and-compaction-guide/",
+    "readTime": "6 min read",
+    "published": "2026-11-12",
+    "excerpt": "Choose practical base depths for walkways, patios, and driveways, and convert loose cubic yards to tons using realistic crushed-stone density.",
+    "calculators": ["gravel-calculator", "cubic-yard-calculator"]
+  },
+  {
+    "slug": "how-deep-should-mulch-be",
+    "title": "How Deep Should Mulch Be? Seasonal Coverage and Bag vs. Bulk Math",
+    "category": "concrete-and-outdoor",
+    "categoryName": "Concrete & Outdoor",
+    "url": "/guides/how-deep-should-mulch-be/",
+    "readTime": "5 min read",
+    "published": "2026-11-12",
+    "excerpt": "Balance weed suppression and root oxygen at 2 to 3 inches (5 to 7.5 cm), and find the break-even point between 2 cu ft bags and bulk yards.",
+    "calculators": ["mulch-calculator", "cubic-yard-calculator"]
+  },
+  {
+    "slug": "flooring-expansion-gaps-and-waste",
+    "title": "Flooring Expansion Gaps, Direction, and Waste Allowance Explained",
+    "category": "flooring-and-surfaces",
+    "categoryName": "Flooring & Surfaces",
+    "url": "/guides/flooring-expansion-gaps-and-waste/",
+    "readTime": "6 min read",
+    "published": "2026-11-12",
+    "excerpt": "How plank length, staggered joints, perimeter expansion gaps, and diagonal hallways change carton counts for LVP, laminate, and hardwood.",
+    "calculators": ["flooring-calculator", "room-area-calculator"]
+  },
+  {
+    "slug": "estimating-siding-with-gable-walls",
+    "title": "Estimating Exterior Siding Including Gable Triangles and Window Openings",
+    "category": "paint-and-walls",
+    "categoryName": "Paint & Walls",
+    "url": "/guides/estimating-siding-with-gable-walls/",
+    "readTime": "6 min read",
+    "published": "2026-11-12",
+    "excerpt": "Measure rectangular wall elevations, calculate triangular gable peaks with base × height ÷ 2, and convert net area into siding squares.",
+    "calculators": ["siding-calculator", "paint-calculator"]
+  },
+  {
+    "slug": "home-insulation-coverage-and-r-value-basics",
+    "title": "Home Insulation Coverage, Framing Spacing, and R-Value Basics",
+    "category": "paint-and-walls",
+    "categoryName": "Paint & Walls",
+    "url": "/guides/home-insulation-coverage-and-r-value-basics/",
+    "readTime": "7 min read",
+    "published": "2026-11-12",
+    "excerpt": "Match batt widths to 16-inch or 24-inch on-center framing (400 or 600 mm), avoid compression losses, and estimate attic roll coverage.",
+    "calculators": ["insulation-calculator", "room-area-calculator"]
+  },
+  {
+    "slug": "imperial-vs-metric-home-improvement-conversions",
+    "title": "Imperial vs. Metric Home Improvement Conversions: A Practical Field Reference",
+    "category": "flooring-and-surfaces",
+    "categoryName": "Flooring & Surfaces",
+    "url": "/guides/imperial-vs-metric-home-improvement-conversions/",
+    "readTime": "5 min read",
+    "published": "2026-11-12",
+    "excerpt": "Exact conversion factors for square feet to square meters, cubic yards to cubic meters, gallons to liters, and nominal vs. actual lumber.",
+    "calculators": ["square-feet-to-square-meters", "cubic-yard-calculator"]
+  },
+  {
+    "slug": "how-to-deduct-doors-and-windows-accurately",
+    "title": "When and How to Deduct Doors and Windows in Wall Material Estimates",
+    "category": "paint-and-walls",
+    "categoryName": "Paint & Walls",
+    "url": "/guides/how-to-deduct-doors-and-windows-accurately/",
+    "readTime": "5 min read",
+    "published": "2026-11-12",
+    "excerpt": "Know when subtracting openings prevents overbuying paint or siding, and when keeping small windows as cut-waste margin protects wallpaper runs.",
+    "calculators": ["paint-calculator", "wallpaper-calculator", "siding-calculator"]
+  },
+  {
+    "slug": "bulk-materials-vs-bagged-materials",
+    "title": "Bulk Delivery vs. Bagged Materials: Cost and Volume Comparison",
+    "category": "concrete-and-outdoor",
+    "categoryName": "Concrete & Outdoor",
+    "url": "/guides/bulk-materials-vs-bagged-materials/",
+    "readTime": "6 min read",
+    "published": "2026-11-12",
+    "excerpt": "Use cubic yard and cubic meter math to decide whether concrete, gravel, or mulch should be bought in individual bags or delivered in bulk.",
+    "calculators": ["concrete-calculator", "gravel-calculator", "mulch-calculator", "cubic-yard-calculator"]
+  },
+  {
+    "slug": "preparing-accurate-material-takeoffs-for-contractors",
+    "title": "Preparing Clean Material Takeoffs for Multi-Room Renovations",
+    "category": "flooring-and-surfaces",
+    "categoryName": "Flooring & Surfaces",
+    "url": "/guides/preparing-accurate-material-takeoffs-for-contractors/",
+    "readTime": "6 min read",
+    "published": "2026-11-12",
+    "excerpt": "Structure room-by-room measurement sheets, separate net areas from waste factors, and round up to whole manufacturer cartons or containers.",
+    "calculators": ["room-area-calculator", "flooring-calculator", "tile-calculator", "insulation-calculator"]
+  },
+  {
+    "slug": "common-diy-measurement-mistakes",
+    "title": "7 Common DIY Measurement Mistakes That Cause Material Shortages",
+    "category": "concrete-and-outdoor",
+    "categoryName": "Concrete & Outdoor",
+    "url": "/guides/common-diy-measurement-mistakes/",
+    "readTime": "5 min read",
+    "published": "2026-11-12",
+    "excerpt": "Avoid mixing inches with decimal feet, ignoring slab depth variations, skipping primer coats, and rounding down partial boxes.",
+    "calculators": ["paint-calculator", "mulch-calculator", "insulation-calculator"]
+  },
+  {
+    "slug": "subbase-and-drainage-calculations-for-patios",
+    "title": "Subbase and Drainage Layer Calculations for Patios and Pavers",
+    "category": "concrete-and-outdoor",
+    "categoryName": "Concrete & Outdoor",
+    "url": "/guides/subbase-and-drainage-calculations-for-patios/",
+    "readTime": "6 min read",
+    "published": "2026-11-12",
+    "excerpt": "Calculate separate excavation volume, compacted crushed-gravel base, and top concrete or bedding sand layers in a single workflow.",
+    "calculators": ["gravel-calculator", "concrete-calculator", "cubic-yard-calculator"]
+  }
+]

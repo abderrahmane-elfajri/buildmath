@@ -1,0 +1,50 @@
+<aside id="mn-consent-banner" class="consent-banner" role="dialog" aria-labelledby="mn-consent-title" aria-describedby="mn-consent-desc" hidden>
+  <h2 id="mn-consent-title" style="font-size: 1.05rem; margin-bottom: 0.35rem;">Cookie &amp; Privacy Preferences</h2>
+  <p id="mn-consent-desc" class="small muted" style="margin-bottom: 0;">
+    BuildMath.site uses essential browser storage to remember your consent choice and unit preferences. Optional analytics and advertising remain disabled unless you allow them.
+    <a href="/legal/cookies/">Read our Cookie Policy</a>.
+  </p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn--primary btn--sm" data-consent-accept>Accept All</button>
+    <button type="button" class="btn btn--ghost btn--sm" data-consent-reject>Reject Non-Essential</button>
+    <button type="button" class="btn btn--ghost btn--sm" data-consent-manage>Manage Preferences</button>
+  </div>
+</aside>
+
+<div id="mn-consent-modal" class="consent-modal" role="dialog" aria-modal="true" aria-labelledby="mn-modal-title" hidden>
+  <div class="consent-dialog">
+    <h2 id="mn-modal-title">Manage Privacy Preferences</h2>
+    <p class="small muted">Choose which optional technologies BuildMath.site may load. Calculators work identically regardless of your selection.</p>
+
+    <div class="consent-option">
+      <div>
+        <strong>Essential Storage</strong>
+        <p class="small muted" style="margin: 0;">Required to store your privacy decision and basic site usability.</p>
+      </div>
+      <input type="checkbox" checked disabled aria-label="Essential Storage always active">
+    </div>
+
+    <div class="consent-option">
+      <div>
+        <label for="mn-consent-analytics"><strong>Analytics (Google Analytics 4)</strong></label>
+        <p class="small muted" style="margin: 0;">Helps measure aggregate page usefulness when GA4 is configured.</p>
+      </div>
+      <input id="mn-consent-analytics" type="checkbox">
+    </div>
+
+    <div class="consent-option">
+      <div>
+        <label for="mn-consent-ads"><strong>Advertising (Google AdSense)</strong></label>
+        <p class="small muted" style="margin: 0;">Controls personalized advertising preferences when AdSense is enabled.</p>
+      </div>
+      <input id="mn-consent-ads" type="checkbox">
+    </div>
+
+    <div class="consent-actions">
+      <button type="button" class="btn btn--primary btn--sm" data-consent-save>Save Preferences</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-consent-accept>Accept All</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-consent-reject>Reject Non-Essential</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-consent-close>Close</button>
+    </div>
+  </div>
+</div>
